@@ -1,6 +1,6 @@
 # Remixers
 
-Alphabetical index of remixers, including aliases, so every name can be found either way. Each one has their own page with every documented participation.
+Alphabetical index of remixers, including aliases, so every name can be found either way. Each one has their own page with every documented participation. Click a column header to sort by name or by number of participations.
 
 | Remixer | Participations |
 |---|---|
