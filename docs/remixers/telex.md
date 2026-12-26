@@ -1,5 +1,7 @@
 # Telex
 
+Belgian electronic pioneers Marc Moulin, Dan Lacksman and Michel Moers, active since the late 1970s.
+
 **2 participations**
 
 | Song | Version | Year | Notes |

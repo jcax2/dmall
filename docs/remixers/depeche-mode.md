@@ -1,6 +1,6 @@
 # Depeche Mode
 
-Original producers, credited where a remix or edit carries no remix credit.
+English electronic band formed in Basildon in 1980: Dave Gahan, Martin L. Gore and Andy Fletcher, with Vince Clarke and Alan Wilder in earlier line-ups.
 
 **2 participations**
 

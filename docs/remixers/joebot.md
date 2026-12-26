@@ -1,6 +1,6 @@
 # Joebot
 
-Joe Harbinson.
+[Joe Harbinson](joe-harbinson.md), American DJ and remixer.
 
 **1 participation**
 

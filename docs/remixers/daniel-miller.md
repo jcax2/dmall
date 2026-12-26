@@ -1,6 +1,6 @@
 # Daniel Miller
 
-Original producer, credited where a remix or edit carries no remix credit.
+Founder of Mute Records and producer of Depeche Mode's early albums; also recorded as The Normal and Silicon Teens.
 
 **2 participations**
 

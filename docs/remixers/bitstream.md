@@ -1,5 +1,7 @@
 # Bitstream
 
+British electronic duo of brothers Steve and Dave Conner, releasing on Modern Love and Touchin' Bass.
+
 **2 participations**
 
 | Song | Version | Year | Notes |

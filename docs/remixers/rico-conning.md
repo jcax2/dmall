@@ -1,5 +1,7 @@
 # Rico Conning
 
+British remixer and producer known for Depeche Mode, Erasure, Coil and Renegade Soundwave.
+
 **2 participations**
 
 | Song | Version | Year | Notes |

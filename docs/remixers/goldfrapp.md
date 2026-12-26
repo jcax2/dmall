@@ -1,5 +1,7 @@
 # Goldfrapp
 
+English electronic duo of Alison Goldfrapp and Will Gregory, known for *Felt Mountain*, *Black Cherry* and *Supernature*.
+
 **1 participation**
 
 | Song | Version | Year | Notes |

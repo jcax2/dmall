@@ -1,6 +1,6 @@
 # Gareth Jones
 
-Original producer, credited where a remix or edit carries no remix credit.
+British producer and engineer known for Depeche Mode, Erasure, Nick Cave, Wire and Interpol.
 
 **2 participations**
 

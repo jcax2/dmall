@@ -1,6 +1,6 @@
 # Phil Harding
 
-Also credited as Mr. Mix Master Phil Harding.
+British remixer and producer from the PWL team, known for Kylie Minogue, Rick Astley, Erasure and Depeche Mode.
 
 **2 participations**
 

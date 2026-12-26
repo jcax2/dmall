@@ -1,6 +1,6 @@
 # Ben Hillier
 
-Original producer and co-mixer, credited where a remix or edit carries no remix credit.
+British producer and mixer known for his work with Depeche Mode (*Playing The Angel*, *Sounds Of The Universe*, *Delta Machine*), Blur, Elbow, Doves and Editors.
 
 **2 participations**
 

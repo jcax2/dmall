@@ -1,6 +1,6 @@
 # Steve Fitzmaurice
 
-Original co-mixer, credited where a remix or edit carries no remix credit.
+British mixer and engineer known for Depeche Mode, U2, Seal, Sam Smith and Ian Brown.
 
 **2 participations**
 

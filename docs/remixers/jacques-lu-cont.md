@@ -1,6 +1,6 @@
 # Jacques Lu Cont
 
-Alias of Stuart Price.
+Jacques Lu Cont is an alias of British producer [Stuart Price](stuart-price.md), known for Madonna, The Killers, Dua Lipa, Pet Shop Boys and Depeche Mode.
 
 **3 participations**
 

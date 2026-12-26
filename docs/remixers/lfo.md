@@ -1,6 +1,6 @@
 # LFO
 
-Mark Bell.
+LFO was the project of [Mark Bell](mark-bell.md), British techno pioneer who produced Björk and Depeche Mode's *Exciter*.
 
 **1 participation**
 

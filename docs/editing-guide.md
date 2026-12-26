@@ -19,3 +19,5 @@ Each remixer has their own page; joint credits link to each person separately.
 Remixer pages include links to Discogs and official social profiles where they exist.
 
 External links open in a new tab. Only direct artist profiles are linked, not representatives or agencies.
+
+Aliases get their own page, cross-linked with the main name, with the same participations. Each remixer page starts with a short biography naming their main collaborations.
