@@ -11,5 +11,7 @@ Belgian electronic pioneers Marc Moulin, Dan Lacksman and Michel Moers, active s
 
 ## Links
 
-- [Discogs](https://www.discogs.com/artist/9221-Telex){: target="_blank" rel="noopener"}
+- [Wikipedia](https://en.wikipedia.org/wiki/Telex_(band)){: target="_blank" rel="noopener"}
+- [Discogs](https://www.discogs.com/artist/9221){: target="_blank" rel="noopener"}
 - [Bandcamp](https://thisistelex.bandcamp.com){: target="_blank" rel="noopener"}
+- [Instagram](https://www.instagram.com/this_is_telex){: target="_blank" rel="noopener"}

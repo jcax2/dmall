@@ -1,6 +1,8 @@
 ---
 prev_title: "Addiction"
 prev_url: "../addiction/"
+next_title: "Agent Orange"
+next_url: "../agent-orange/"
 ---
 
 ## Aftermaths
@@ -20,4 +22,4 @@ Reference: [dmlive.wiki](https://dmlive.wiki/wiki/Aftermaths){: target="_blank" 
 
 ---
 
-← Previous song: [Addiction](addiction.md)
+← Previous song: [Addiction](addiction.md) · Next song: [Agent Orange](agent-orange.md) →

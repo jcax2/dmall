@@ -11,4 +11,5 @@ British mixer and engineer known for Depeche Mode, U2, Seal, Sam Smith and Ian B
 
 ## Links
 
+- [Wikipedia](https://en.wikipedia.org/wiki/Steve_Fitzmaurice){: target="_blank" rel="noopener"}
 - [Discogs](https://www.discogs.com/artist/43356-Steve-Fitzmaurice){: target="_blank" rel="noopener"}

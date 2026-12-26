@@ -12,5 +12,5 @@ Jacques Lu Cont is an alias of British producer [Stuart Price](stuart-price.md),
 
 ## Links
 
-- [Discogs](https://www.discogs.com/artist/41389-Jacques-Lu-Cont){: target="_blank" rel="noopener"}
+- [Discogs](https://www.discogs.com/artist/41389){: target="_blank" rel="noopener"}
 - [Instagram](https://www.instagram.com/stuartpriceofficial){: target="_blank" rel="noopener"}

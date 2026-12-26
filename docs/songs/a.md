@@ -1,6 +1,6 @@
 # Songs — A
 
-Alphabetical index. Each song has its own page with its studio and remix versions.
+Alphabetical index. Each song has its own page with its studio and remix versions. The letter A is complete: 23 songs.
 
 - [A Little Lie](a/a-little-lie.md)
 - [A Little Piece](a/a-little-piece.md)
@@ -12,7 +12,16 @@ Alphabetical index. Each song has its own page with its studio and remix version
 - [A Song For Europe](a/a-song-for-europe.md)
 - [Addiction](a/addiction.md)
 - [Aftermaths](a/aftermaths.md)
-
-## Pending in this letter
-
-Agent Orange · All By Themselves · All Of This And Nothing · All That's Mine · Allelujah · Alone · Always · Always On My Mind · Always You · And Then... · Angel · Any Second Now · Are People People?
+- [Agent Orange](a/agent-orange.md)
+- [All By Themselves](a/all-by-themselves.md)
+- [All Of This And Nothing](a/all-of-this-and-nothing.md)
+- [All That's Mine](a/all-thats-mine.md)
+- [Allelujah](a/allelujah.md)
+- [Alone](a/alone.md)
+- [Always](a/always.md)
+- [Always On My Mind](a/always-on-my-mind.md)
+- [Always You](a/always-you.md)
+- [And Then...](a/and-then.md)
+- [Angel](a/angel.md)
+- [Any Second Now](a/any-second-now.md)
+- [Are People People?](a/are-people-people.md)

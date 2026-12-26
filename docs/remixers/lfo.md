@@ -7,3 +7,8 @@ LFO was the project of [Mark Bell](mark-bell.md), British techno pioneer who pro
 | Song | Version | Year | Notes |
 |---|---|---|---|
 | [Aftermaths](../songs/a/aftermaths.md) | LFO Remix | 2012 |  |
+
+## Links
+
+- [Wikipedia](https://en.wikipedia.org/wiki/LFO_(British_band)){: target="_blank" rel="noopener"}
+- [Discogs](https://www.discogs.com/artist/751-LFO){: target="_blank" rel="noopener"}

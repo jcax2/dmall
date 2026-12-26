@@ -8,3 +8,9 @@ British remixer and producer from the PWL team, known for Kylie Minogue, Rick As
 |---|---|---|---|
 | [A Question Of Time](../songs/a/a-question-of-time.md) | Remix | 1986 |  |
 | [A Question Of Time](../songs/a/a-question-of-time.md) | Extended Remix | 1986 |  |
+
+## Links
+
+- [Official website](https://philhardingmusic.com/){: target="_blank" rel="noopener"}
+- [Wikipedia](https://en.wikipedia.org/wiki/Phil_Harding_(producer)){: target="_blank" rel="noopener"}
+- [Discogs](https://www.discogs.com/artist/26839-Phil-Harding){: target="_blank" rel="noopener"}

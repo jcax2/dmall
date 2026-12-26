@@ -54,8 +54,23 @@ nav:
       - "A Song For Europe": songs/a/a-song-for-europe.md
       - "Addiction": songs/a/addiction.md
       - "Aftermaths": songs/a/aftermaths.md
+      - "Agent Orange": songs/a/agent-orange.md
+      - "All By Themselves": songs/a/all-by-themselves.md
+      - "All Of This And Nothing": songs/a/all-of-this-and-nothing.md
+      - "All That's Mine": songs/a/all-thats-mine.md
+      - "Allelujah": songs/a/allelujah.md
+      - "Alone": songs/a/alone.md
+      - "Always": songs/a/always.md
+      - "Always On My Mind": songs/a/always-on-my-mind.md
+      - "Always You": songs/a/always-you.md
+      - "And Then...": songs/a/and-then.md
+      - "Angel": songs/a/angel.md
+      - "Any Second Now": songs/a/any-second-now.md
+      - "Are People People?": songs/a/are-people-people.md
   - Remixers:
       - Overview: remixers/index.md
+      - Adrian Sherwood: remixers/adrian-sherwood.md
+      - Alan Wilder: remixers/alan-wilder.md
       - Alva Noto: remixers/alva-noto.md
       - Ben Hillier: remixers/ben-hillier.md
       - Bitstream: remixers/bitstream.md
@@ -63,6 +78,7 @@ nav:
       - Christoffer Berg: remixers/christoffer-berg.md
       - Daniel Miller: remixers/daniel-miller.md
       - Depeche Mode: remixers/depeche-mode.md
+      - Djedjotronic: remixers/djedjotronic.md
       - Flood: remixers/flood.md
       - Gareth Jones: remixers/gareth-jones.md
       - Gesaffelstein: remixers/gesaffelstein.md
@@ -73,6 +89,8 @@ nav:
       - LFO: remixers/lfo.md
       - Mark Bell: remixers/mark-bell.md
       - Mark Ellis: remixers/mark-ellis.md
+      - Parkerlab: remixers/parkerlab.md
+      - Paul Kendall: remixers/paul-kendall.md
       - Phil Harding: remixers/phil-harding.md
       - Rico Conning: remixers/rico-conning.md
       - Robert Margouleff: remixers/robert-margouleff.md
