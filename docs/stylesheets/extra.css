@@ -14,3 +14,19 @@
 .md-search__form{border-radius:10px;border:1px solid color-mix(in srgb,var(--md-default-fg-color) 14%,transparent)}
 .md-typeset a{font-weight:500;text-underline-offset:3px}
 .md-typeset hr{border-bottom:1px solid color-mix(in srgb,var(--md-default-fg-color) 10%,transparent)}
+/* dmlive.wiki-like tables: full width, wrapped, no horizontal scroll */
+.md-typeset__table{display:block;width:100%}
+.md-typeset__scrollwrap{overflow:visible;margin:0}
+.md-typeset table:not([class]){display:table;width:100%;table-layout:fixed;border-radius:0;box-shadow:none}
+.md-typeset table:not([class]) th,.md-typeset table:not([class]) td{overflow-wrap:break-word;word-break:normal;white-space:normal;padding:.45em .6em;vertical-align:top}
+.md-typeset table:not([class]) th:nth-child(1){width:22%}
+.md-typeset table:not([class]) th:nth-child(2){width:10%}
+.md-typeset table:not([class]) th:nth-child(3){width:18%}
+.md-typeset table:not([class]) th:nth-child(4){width:24%}
+.md-typeset table:not([class]) th:nth-child(5){width:7%}
+.md-typeset table:not([class]) th:nth-child(6){width:8%}
+.md-typeset table:not([class]) th:nth-child(7){width:11%}
+[data-md-color-scheme='default']{--md-default-bg-color:#fff;--md-typeset-a-color:#3366cc;--md-accent-fg-color:#3366cc}
+.md-typeset h1,.md-typeset h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:0;border-bottom:1px solid color-mix(in srgb,var(--md-default-fg-color) 18%,transparent);padding-bottom:.25em}
+.md-typeset a{text-decoration:none}
+.md-typeset a:hover{text-decoration:underline}
