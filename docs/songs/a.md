@@ -62,8 +62,8 @@ No official remixes known.
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|
 | Album Version | Studio | — | *Playing the Angel* | 2005 | 4:11 | Real bass guitar played by Andy Fletcher |
-| Radio Version 1 | Edit | [Ben Hillier / Steve Fitzmaurice](../remixers/ben-hillier-steve-fitzmaurice.md) | Promotional radio CD | 2005 | 3:23 | Slight remix of the album version; no remix credit given, credited to the original mixers |
-| Radio Version 2 | Edit | [Ben Hillier / Steve Fitzmaurice](../remixers/ben-hillier-steve-fitzmaurice.md) | Promotional radio CD | 2005 | 3:27 | Different, more electronic intro and instrumentation; no remix credit given, credited to the original mixers |
+| Radio Version 1 | Edit | [Ben Hillier](../remixers/ben-hillier.md) / [Steve Fitzmaurice](../remixers/steve-fitzmaurice.md) | Promotional radio CD | 2005 | 3:23 | Slight remix of the album version; no remix credit given, credited to the original mixers |
+| Radio Version 2 | Edit | [Ben Hillier](../remixers/ben-hillier.md) / [Steve Fitzmaurice](../remixers/steve-fitzmaurice.md) | Promotional radio CD | 2005 | 3:27 | Different, more electronic intro and instrumentation; no remix credit given, credited to the original mixers |
 | Jacques Lu Cont Remix | Remix | [Jacques Lu Cont](../remixers/jacques-lu-cont.md) | 12" / limited CD single | 2005 | 7:51 | Stuart Price |
 | Jacques Lu Cont Dub | Remix | [Jacques Lu Cont](../remixers/jacques-lu-cont.md) | 12" / limited CD single | 2005 | 8:00 |  |
 | Jacques Lu Cont Remix – Edit | Remix edit | [Jacques Lu Cont](../remixers/jacques-lu-cont.md) | Digital download | 2005 | 4:47 |  |
