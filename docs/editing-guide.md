@@ -10,4 +10,4 @@ Content lives as Markdown files in the `docs/` folder of the repository. The men
 
 ## Song entry format
 
-Each song lists artist, writers, first release, a reference link, and a table of official versions: version name, type (studio / remix / promotional mix), release, year, length and notes.
+Each song lists artist, writers, first release, a reference link, and a table of official versions: version name, type (studio / remix / promotional mix), remixer, release, year, length and notes. The remixer column feeds a future remixer index with participation counts.

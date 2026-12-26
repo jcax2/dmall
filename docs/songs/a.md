@@ -13,11 +13,10 @@ Status: first 5 songs documented for review; the rest of the letter is pending.
 - **First release:** *Hourglass* (2007)
 - **Reference:** [dmlive.wiki](https://dmlive.wiki/wiki/A_Little_Lie)
 
-### Official versions
 
-| Version | Type | Release | Year | Length | Notes |
-|---|---|---|---|---|---|
-| Album Version | Studio | *Hourglass* | 2007 | 4:53 | Guitar by Tony Hoffer |
+| Version | Type | Remixer | Release | Year | Length | Notes |
+|---|---|---|---|---|---|---|
+| Album Version | Studio | — | *Hourglass* | 2007 | 4:53 | Guitar by Tony Hoffer |
 
 No official remixes known. Live recordings are out of scope for this index.
 
@@ -29,11 +28,10 @@ No official remixes known. Live recordings are out of scope for this index.
 - **Writers:** Dave Gahan, Knox Chandler
 - **First release:** *Paper Monsters* (2003)
 
-### Official versions
 
-| Version | Type | Release | Year | Length | Notes |
-|---|---|---|---|---|---|
-| Album Version | Studio | *Paper Monsters* | 2003 | 5:10 |  |
+| Version | Type | Remixer | Release | Year | Length | Notes |
+|---|---|---|---|---|---|---|
+| Album Version | Studio | — | *Paper Monsters* | 2003 | 5:10 |  |
 
 No official remixes known.
 
@@ -45,11 +43,10 @@ No official remixes known.
 - **Writer:** Neil Young (cover)
 - **First release:** *Imposter* (2021)
 
-### Official versions
 
-| Version | Type | Release | Year | Length | Notes |
-|---|---|---|---|---|---|
-| Album Version | Studio | *Imposter* | 2021 | 4:11 | Recorded live in studio with a ten-piece band at Shangri-La, Malibu, November 2019 |
+| Version | Type | Remixer | Release | Year | Length | Notes |
+|---|---|---|---|---|---|---|
+| Album Version | Studio | — | *Imposter* | 2021 | 4:11 | Recorded live in studio with a ten-piece band at Shangri-La, Malibu, November 2019 |
 
 No official remixes known.
 
@@ -61,21 +58,20 @@ No official remixes known.
 - **Writer:** Martin L. Gore
 - **First release:** *Playing the Angel* (2005); second single, 12 December 2005 (Mute, Bong36)
 
-### Official versions
 
-| Version | Type | Release | Year | Length | Notes |
-|---|---|---|---|---|---|
-| Album Version | Studio | *Playing the Angel* | 2005 | 4:11 | Real bass guitar played by Andy Fletcher |
-| Radio Version 1 | Edit | Promotional radio CD | 2005 | 3:23 | Slight remix of the album version |
-| Radio Version 2 | Edit | Promotional radio CD | 2005 | 3:27 | Different, more electronic intro and instrumentation |
-| Jacques Lu Cont Remix | Remix | 12" / limited CD single | 2005 | 7:51 | Stuart Price |
-| Jacques Lu Cont Dub | Remix | 12" / limited CD single | 2005 | 8:00 |  |
-| Jacques Lu Cont Remix – Edit | Remix edit | Digital download | 2005 | 4:47 |  |
-| Goldfrapp Remix | Remix | 7" picture disc / limited CD single | 2005 | 4:39 |  |
-| Bitstream Threshold Mix | Remix | Limited 12" single | 2005 | 6:07 |  |
-| Bitstream Spansule Mix | Remix | Limited 12" / limited CD single | 2005 | 7:22 |  |
-| Telex Remix | Remix | Limited CD single / digital | 2005 | 3:28 |  |
-| Telex Club Mix | Remix | Promotional | 2005 | 5:53 |  |
+| Version | Type | Remixer | Release | Year | Length | Notes |
+|---|---|---|---|---|---|---|
+| Album Version | Studio | — | *Playing the Angel* | 2005 | 4:11 | Real bass guitar played by Andy Fletcher |
+| Radio Version 1 | Edit | — | Promotional radio CD | 2005 | 3:23 | Slight remix of the album version |
+| Radio Version 2 | Edit | — | Promotional radio CD | 2005 | 3:27 | Different, more electronic intro and instrumentation |
+| Jacques Lu Cont Remix | Remix | Jacques Lu Cont | 12" / limited CD single | 2005 | 7:51 | Stuart Price |
+| Jacques Lu Cont Dub | Remix | Jacques Lu Cont | 12" / limited CD single | 2005 | 8:00 |  |
+| Jacques Lu Cont Remix – Edit | Remix edit | Jacques Lu Cont | Digital download | 2005 | 4:47 |  |
+| Goldfrapp Remix | Remix | Goldfrapp | 7" picture disc / limited CD single | 2005 | 4:39 |  |
+| Bitstream Threshold Mix | Remix | Bitstream | Limited 12" single | 2005 | 6:07 |  |
+| Bitstream Spansule Mix | Remix | Bitstream | Limited 12" / limited CD single | 2005 | 7:22 |  |
+| Telex Remix | Remix | Telex | Limited CD single / digital | 2005 | 3:28 |  |
+| Telex Club Mix | Remix | Telex | Promotional | 2005 | 5:53 |  |
 
 
 ---
@@ -87,11 +83,10 @@ No official remixes known.
 - **First release:** *A Broken Frame* (1982)
 - **Reference:** [dmlive.wiki](https://dmlive.wiki/wiki/A_Photograph_Of_You)
 
-### Official versions
 
-| Version | Type | Release | Year | Length | Notes |
-|---|---|---|---|---|---|
-| Album Version | Studio | *A Broken Frame* | 1982 | 3:04 |  |
+| Version | Type | Remixer | Release | Year | Length | Notes |
+|---|---|---|---|---|---|---|
+| Album Version | Studio | — | *A Broken Frame* | 1982 | 3:04 |  |
 
 No official remixes known.
 
