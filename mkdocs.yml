@@ -42,6 +42,11 @@ nav:
   - Song Index:
       - Overview: songs/index.md
       - A: songs/a.md
+      - "A Little Lie": songs/a/a-little-lie.md
+      - "A Little Piece": songs/a/a-little-piece.md
+      - "A Man Needs A Maid": songs/a/a-man-needs-a-maid.md
+      - "A Pain That I'm Used To": songs/a/a-pain-that-im-used-to.md
+      - "A Photograph Of You": songs/a/a-photograph-of-you.md
   - Remixers:
       - Overview: remixers/index.md
       - Ben Hillier: remixers/ben-hillier.md

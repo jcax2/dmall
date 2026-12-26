@@ -4,5 +4,9 @@
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
-| [A Pain That I'm Used To](../songs/a.md#a-pain-that-im-used-to) | Bitstream Threshold Mix | 2005 |  |
-| [A Pain That I'm Used To](../songs/a.md#a-pain-that-im-used-to) | Bitstream Spansule Mix | 2005 |  |
+| [A Pain That I'm Used To](../songs/a/a-pain-that-im-used-to.md) | Bitstream Threshold Mix | 2005 |  |
+| [A Pain That I'm Used To](../songs/a/a-pain-that-im-used-to.md) | Bitstream Spansule Mix | 2005 |  |
+
+## Links
+
+- [Discogs](https://www.discogs.com/artist/30400-Bitstream)

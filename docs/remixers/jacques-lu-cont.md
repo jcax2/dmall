@@ -6,6 +6,11 @@ Alias of Stuart Price.
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
-| [A Pain That I'm Used To](../songs/a.md#a-pain-that-im-used-to) | Jacques Lu Cont Remix | 2005 |  |
-| [A Pain That I'm Used To](../songs/a.md#a-pain-that-im-used-to) | Jacques Lu Cont Dub | 2005 |  |
-| [A Pain That I'm Used To](../songs/a.md#a-pain-that-im-used-to) | Jacques Lu Cont Remix – Edit | 2005 | Digital download |
+| [A Pain That I'm Used To](../songs/a/a-pain-that-im-used-to.md) | Jacques Lu Cont Remix | 2005 |  |
+| [A Pain That I'm Used To](../songs/a/a-pain-that-im-used-to.md) | Jacques Lu Cont Dub | 2005 |  |
+| [A Pain That I'm Used To](../songs/a/a-pain-that-im-used-to.md) | Jacques Lu Cont Remix – Edit | 2005 | Digital download |
+
+## Links
+
+- [Discogs](https://www.discogs.com/artist/41389-Jacques-Lu-Cont)
+- [Instagram](https://www.instagram.com/stuartpriceofficial)

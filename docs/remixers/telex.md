@@ -4,5 +4,10 @@
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
-| [A Pain That I'm Used To](../songs/a.md#a-pain-that-im-used-to) | Telex Remix | 2005 |  |
-| [A Pain That I'm Used To](../songs/a.md#a-pain-that-im-used-to) | Telex Club Mix | 2005 | Promotional |
+| [A Pain That I'm Used To](../songs/a/a-pain-that-im-used-to.md) | Telex Remix | 2005 |  |
+| [A Pain That I'm Used To](../songs/a/a-pain-that-im-used-to.md) | Telex Club Mix | 2005 | Promotional |
+
+## Links
+
+- [Discogs](https://www.discogs.com/artist/9221-Telex)
+- [Bandcamp](https://thisistelex.bandcamp.com)

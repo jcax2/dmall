@@ -4,7 +4,7 @@ Content lives as Markdown files in the `docs/` folder of the repository. The men
 
 ## Add or edit a page
 
-1. Create or edit a `.md` file inside `docs/` (song pages live in `docs/songs/`, one file per letter).
+1. Create or edit a `.md` file inside `docs/` (each song has its own page in `docs/songs/<letter>/`).
 2. If it is a new page, add it to the `nav:` section of `mkdocs.yml`.
 3. Commit and push to `main`. The site republishes automatically in a couple of minutes.
 
@@ -15,3 +15,5 @@ Each song lists artist, writers, first release, a reference link, and a table of
 Live versions are out of scope. Where a remix or edit carries no remix credit, it is credited to the original mixer or producer.
 
 Each remixer has their own page; joint credits link to each person separately.
+
+Remixer pages include links to Discogs and official social profiles where they exist.
