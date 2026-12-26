@@ -15,7 +15,6 @@ next_url: "../allelujah/"
 
 No official remixes are known.
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/All_That's_Mine){: target="_blank" rel="noopener"}
 
 ---
 

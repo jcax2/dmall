@@ -17,7 +17,6 @@ next_url: "../alone/"
 | Noisy Church Mix | Remix | [Parkerlab](../../remixers/parkerlab.md) | *Selected – Remixed* | 2010 | 5:33 |  |
 
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/Allelujah){: target="_blank" rel="noopener"}
 
 ---
 

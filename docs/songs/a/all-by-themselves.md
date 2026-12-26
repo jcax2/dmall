@@ -11,7 +11,6 @@ next_url: "../all-of-this-and-nothing/"
 
 Unreleased track from Gore's home demo tape for *Construction Time Again* (1983). It has never had an official studio or remix release, so there are no versions to list.
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/All_By_Themselves){: target="_blank" rel="noopener"}
 
 ---
 

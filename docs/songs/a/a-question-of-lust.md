@@ -18,7 +18,6 @@ next_url: "../a-question-of-time/"
 | Flood Mix | Remix | [Flood](../../remixers/flood.md) | Cassette single, CBong11 | 1986 | 5:08 | Mute sent Flood only one of the two multitrack tapes, so half the sounds are missing |
 | Robert Margouleff Remix | Remix | [Robert Margouleff](../../remixers/robert-margouleff.md) | US promotional 7" / 12", Sire | 1986 | 3:45 | Promotional; also titled "Remix Edit" |
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/A_Question_Of_Lust){: target="_blank" rel="noopener"}
 
 ---
 

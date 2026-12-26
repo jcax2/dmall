@@ -15,7 +15,6 @@ next_url: "../angel/"
 
 No official remixes are known.
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/And_Then){: target="_blank" rel="noopener"}
 
 ---
 

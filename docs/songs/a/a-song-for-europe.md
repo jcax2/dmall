@@ -15,7 +15,6 @@ next_url: "../addiction/"
 
 No official remixes are known.
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/A_Song_For_Europe){: target="_blank" rel="noopener"}
 
 ---
 

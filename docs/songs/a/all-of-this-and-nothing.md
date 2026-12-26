@@ -15,7 +15,6 @@ next_url: "../all-thats-mine/"
 
 No official remixes are known.
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/All_Of_This_And_Nothing){: target="_blank" rel="noopener"}
 
 ---
 

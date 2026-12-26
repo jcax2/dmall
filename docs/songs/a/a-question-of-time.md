@@ -18,7 +18,6 @@ next_url: "../a-song-for-europe/"
 | Live Remix | Remix | [Rico Conning](../../remixers/rico-conning.md) | Limited 12", L12Bong12 | 1986 | 4:10 | Studio remix, despite the title |
 | Joebot Presents 'Radio Face' Remix | Remix | [Joebot](../../remixers/joebot.md) | *Remixes 2: 81–11* | 2011 | 5:32 |  |
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/A_Question_Of_Time){: target="_blank" rel="noopener"}
 
 ---
 

@@ -16,7 +16,6 @@ next_url: "../are-people-people/"
 | Any Second Now (Altered) | Remix | [Depeche Mode](../../remixers/depeche-mode.md) / [Daniel Miller](../../remixers/daniel-miller.md) | "Just Can't Get Enough" 12", 12Mute16 | 1981 | 5:43 | No remix credit; credited to the original producers |
 
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/Any_Second_Now){: target="_blank" rel="noopener"}
 
 ---
 

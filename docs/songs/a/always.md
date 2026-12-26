@@ -15,7 +15,6 @@ next_url: "../always-on-my-mind/"
 
 No official remixes are known.
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/Always){: target="_blank" rel="noopener"}
 
 ---
 

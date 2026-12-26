@@ -15,7 +15,6 @@ next_url: "../any-second-now/"
 
 No official remixes are known.
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/Angel){: target="_blank" rel="noopener"}
 
 ---
 

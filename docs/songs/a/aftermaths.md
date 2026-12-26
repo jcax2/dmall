@@ -18,7 +18,6 @@ next_url: "../agent-orange/"
 | LFO Remix | Remix | [LFO](../../remixers/lfo.md) | *EP3 / Aftermaths* | 2012 | 6:02 | LFO is Mark Bell, producer of *Exciter* |
 | Vince Clarke Remix | Remix | [Vince Clarke](../../remixers/vince-clarke.md) | *EP3 / Aftermaths* (digital) | 2012 | 6:05 | Digital only |
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/Aftermaths){: target="_blank" rel="noopener"}
 
 ---
 

@@ -16,7 +16,6 @@ next_url: "../all-by-themselves/"
 
 No official remixes are known.
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/Agent_Orange){: target="_blank" rel="noopener"}
 
 ---
 

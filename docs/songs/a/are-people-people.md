@@ -12,7 +12,6 @@ prev_url: "../any-second-now/"
 | Are People People? | Remix | [Adrian Sherwood](../../remixers/adrian-sherwood.md) | "Master And Servant" limited 12", L12Bong6 | 1984 | 4:28 | Later included in *Remixes 81–04* |
 
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/Are_People_People?){: target="_blank" rel="noopener"}
 
 ---
 

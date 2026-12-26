@@ -15,7 +15,6 @@ next_url: "../and-then/"
 
 No official remixes are known.
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/Always_You){: target="_blank" rel="noopener"}
 
 ---
 

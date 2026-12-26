@@ -15,7 +15,6 @@ next_url: "../always/"
 | Djedjotronic Remix | Remix | [Djedjotronic](../../remixers/djedjotronic.md) | *Delta Machine (Boys Noize & Djedjotronic Remixes)* | 2014 | 6:11 | Beatport exclusive |
 
 
-Reference: [dmlive.wiki](https://dmlive.wiki/wiki/Alone){: target="_blank" rel="noopener"}
 
 ---
 

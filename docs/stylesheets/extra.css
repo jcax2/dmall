@@ -24,3 +24,10 @@
 .md-typeset table:not([class]){border-radius:0;box-shadow:none;font-size:.78rem}
 .md-typeset table:not([class]) th,.md-typeset table:not([class]) td{white-space:nowrap;padding:.45em .8em}
 .md-grid{max-width:88rem}
+
+/* header follows scheme */
+.md-header,.md-tabs{background:var(--md-default-bg-color);color:var(--md-default-fg-color)}
+.md-header__title,.md-header__topic,.md-tabs__link{color:var(--md-default-fg-color)}
+.md-search__input{background:color-mix(in srgb,var(--md-default-fg-color) 6%,transparent);color:var(--md-default-fg-color)}
+.md-search__input::placeholder{color:var(--md-default-fg-color--light)}
+.md-typeset table:not([class]) td:first-child{font-weight:700}
