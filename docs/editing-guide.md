@@ -1,0 +1,13 @@
+# Editing Guide
+
+Content lives as Markdown files in the `docs/` folder of the repository. The menu is defined in `mkdocs.yml`.
+
+## Add or edit a page
+
+1. Create or edit a `.md` file inside `docs/` (song pages live in `docs/songs/`, one file per letter).
+2. If it is a new page, add it to the `nav:` section of `mkdocs.yml`.
+3. Commit and push to `main`. The site republishes automatically in a couple of minutes.
+
+## Song entry format
+
+Each song lists artist, writers, first release, a reference link, and a table of official versions: version name, type (studio / remix / promotional mix), release, year, length and notes.

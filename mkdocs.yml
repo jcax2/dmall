@@ -1,9 +1,10 @@
-site_name: Mi Wiki
-site_description: Wiki del proyecto
+site_name: Depeche Mode All
+site_description: Alphabetical index of Depeche Mode, Recoil, Martin Gore and Dave Gahan songs with their official studio and remix versions, including promotional mixes.
 site_author: JC
+repo_url: https://github.com/jcax2/dmall
 theme:
   name: material
-  language: es
+  language: en
   features:
     - navigation.tabs
     - navigation.sections
@@ -14,21 +15,21 @@ theme:
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: deep purple
-      accent: pink
+      primary: black
+      accent: red
       toggle:
-        icon: material/brightness-7
-        name: Cambiar a modo oscuro
+        icon: material/weather-night
+        name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: deep purple
-      accent: pink
+      primary: black
+      accent: red
       toggle:
-        icon: material/brightness-4
-        name: Cambiar a modo claro
+        icon: material/weather-sunny
+        name: Switch to light mode
 plugins:
   - search:
-      lang: es
+      lang: en
 markdown_extensions:
   - admonition
   - attr_list
@@ -37,5 +38,8 @@ markdown_extensions:
   - toc:
       permalink: true
 nav:
-  - Inicio: index.md
-  - Guía de edición: guia-de-edicion.md
+  - Home: index.md
+  - Song Index:
+      - Overview: songs/index.md
+      - A: songs/a.md
+  - Editing Guide: editing-guide.md

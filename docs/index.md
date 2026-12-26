@@ -1,7 +1,10 @@
-# Mi Wiki
+# Depeche Mode All
 
-Bienvenido a la wiki del proyecto.
+An alphabetical index of every song by Depeche Mode, Recoil, Martin Gore, Dave Gahan and related projects, with their **official** studio and remix versions, including promotional mixes.
 
-## Por dónde empezar
+The starting list and live-performance reference is [Songs — Depeche Mode Live Wiki](https://dmlive.wiki/wiki/Songs), which documents 482 songs. This project aims to complement it with a complete index of official versions, and to integrate with it in the future.
 
-- [Guía de edición](guia-de-edicion.md): cómo crear y editar páginas.
+## Start here
+
+- [Song Index](songs/index.md) — status by letter
+- [Songs — A](songs/a.md) — first songs documented
