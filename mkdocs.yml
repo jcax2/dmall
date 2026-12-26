@@ -42,4 +42,5 @@ nav:
   - Song Index:
       - Overview: songs/index.md
       - A: songs/a.md
+  - Remixers: remixers/index.md
   - Editing Guide: editing-guide.md
