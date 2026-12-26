@@ -11,4 +11,4 @@ Original producer and co-mixer, credited where a remix or edit carries no remix 
 
 ## Links
 
-- [Discogs](https://www.discogs.com/artist/95396-Ben-Hillier)
+- [Discogs](https://www.discogs.com/artist/95396-Ben-Hillier){: target="_blank" rel="noopener"}

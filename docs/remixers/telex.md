@@ -9,5 +9,5 @@
 
 ## Links
 
-- [Discogs](https://www.discogs.com/artist/9221-Telex)
-- [Bandcamp](https://thisistelex.bandcamp.com)
+- [Discogs](https://www.discogs.com/artist/9221-Telex){: target="_blank" rel="noopener"}
+- [Bandcamp](https://thisistelex.bandcamp.com){: target="_blank" rel="noopener"}

@@ -1,3 +1,10 @@
+---
+prev_title: "A Man Needs A Maid"
+prev_url: "../a-man-needs-a-maid/"
+next_title: "A Photograph Of You"
+next_url: "../a-photograph-of-you/"
+---
+
 ## A Pain That I'm Used To
 
 - **Artist:** Depeche Mode
@@ -18,3 +25,7 @@
 | Bitstream Spansule Mix | Remix | [Bitstream](../../remixers/bitstream.md) | Limited 12" / limited CD single | 2005 | 7:22 |  |
 | Telex Remix | Remix | [Telex](../../remixers/telex.md) | Limited CD single / digital | 2005 | 3:28 |  |
 | Telex Club Mix | Remix | [Telex](../../remixers/telex.md) | Promotional | 2005 | 5:53 |  |
+
+---
+
+← Previous song: [A Man Needs A Maid](a-man-needs-a-maid.md) · Next song: [A Photograph Of You](a-photograph-of-you.md) →

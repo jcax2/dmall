@@ -1,3 +1,10 @@
+---
+prev_title: "A Little Lie"
+prev_url: "../a-little-lie/"
+next_title: "A Man Needs A Maid"
+next_url: "../a-man-needs-a-maid/"
+---
+
 ## A Little Piece
 
 - **Artist:** Dave Gahan
@@ -10,3 +17,7 @@
 | Album Version | Studio | — | *Paper Monsters* | 2003 | 5:10 |  |
 
 No official remixes known.
+
+---
+
+← Previous song: [A Little Lie](a-little-lie.md) · Next song: [A Man Needs A Maid](a-man-needs-a-maid.md) →

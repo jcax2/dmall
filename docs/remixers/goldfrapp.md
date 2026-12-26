@@ -8,8 +8,8 @@
 
 ## Links
 
-- [Discogs](https://www.discogs.com/artist/2720-Goldfrapp)
-- [Official website](https://www.goldfrapp.com)
-- [Instagram](https://www.instagram.com/goldfrappmusic)
-- [Facebook](https://www.facebook.com/Goldfrapp)
-- [X](https://x.com/goldfrapp)
+- [Discogs](https://www.discogs.com/artist/2720-Goldfrapp){: target="_blank" rel="noopener"}
+- [Official website](https://www.goldfrapp.com){: target="_blank" rel="noopener"}
+- [Instagram](https://www.instagram.com/goldfrappmusic){: target="_blank" rel="noopener"}
+- [Facebook](https://www.facebook.com/Goldfrapp){: target="_blank" rel="noopener"}
+- [X](https://x.com/goldfrapp){: target="_blank" rel="noopener"}

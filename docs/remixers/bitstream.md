@@ -9,4 +9,4 @@
 
 ## Links
 
-- [Discogs](https://www.discogs.com/artist/30400-Bitstream)
+- [Discogs](https://www.discogs.com/artist/30400-Bitstream){: target="_blank" rel="noopener"}

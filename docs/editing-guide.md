@@ -17,3 +17,5 @@ Live versions are out of scope. Where a remix or edit carries no remix credit, i
 Each remixer has their own page; joint credits link to each person separately.
 
 Remixer pages include links to Discogs and official social profiles where they exist.
+
+External links open in a new tab. Only direct artist profiles are linked, not representatives or agencies.

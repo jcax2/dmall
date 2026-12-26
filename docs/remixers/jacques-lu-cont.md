@@ -12,5 +12,5 @@ Alias of Stuart Price.
 
 ## Links
 
-- [Discogs](https://www.discogs.com/artist/41389-Jacques-Lu-Cont)
-- [Instagram](https://www.instagram.com/stuartpriceofficial)
+- [Discogs](https://www.discogs.com/artist/41389-Jacques-Lu-Cont){: target="_blank" rel="noopener"}
+- [Instagram](https://www.instagram.com/stuartpriceofficial){: target="_blank" rel="noopener"}

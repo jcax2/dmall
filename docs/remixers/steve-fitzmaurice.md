@@ -11,5 +11,4 @@ Original co-mixer, credited where a remix or edit carries no remix credit.
 
 ## Links
 
-- [Discogs](https://www.discogs.com/artist/43356-Steve-Fitzmaurice)
-- [365 Artists](https://365artists.com)
+- [Discogs](https://www.discogs.com/artist/43356-Steve-Fitzmaurice){: target="_blank" rel="noopener"}

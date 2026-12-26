@@ -4,6 +4,7 @@ site_author: JC
 repo_url: https://github.com/jcax2/dmall
 theme:
   name: material
+  custom_dir: overrides
   language: en
   features:
     - navigation.tabs
