@@ -4,32 +4,50 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 
 | Remixer | Participations |
 |---|---|
+| [3 Phase](3-phase.md) | 1 |
 | [Adrian Sherwood](adrian-sherwood.md) | 1 |
-| [Alan Wilder](alan-wilder.md) | 2 |
+| [Alan Wilder](alan-wilder.md) | 3 |
+| [Alessandro Cortini](alessandro-cortini.md) | 1 |
 | [Alva Noto](alva-noto.md) | 1 |
+| [Basteroid](basteroid.md) | 1 |
 | [Ben Hillier](ben-hillier.md) | 2 |
 | [Bitstream](bitstream.md) | 2 |
 | [Carsten Nicolai](carsten-nicolai.md) | 1 |
+| [Chris Avantgarde](chris-avantgarde.md) | 2 |
 | [Christoffer Berg](christoffer-berg.md) | 1 |
-| [Daniel Miller](daniel-miller.md) | 3 |
-| [Depeche Mode](depeche-mode.md) | 3 |
+| [Daniel Miller](daniel-miller.md) | 6 |
+| [Depeche Mode](depeche-mode.md) | 5 |
 | [Djedjotronic](djedjotronic.md) | 1 |
 | [Flood](flood.md) | 1 |
-| [Gareth Jones](gareth-jones.md) | 2 |
+| [Gareth Jones](gareth-jones.md) | 4 |
 | [Gesaffelstein](gesaffelstein.md) | 1 |
 | [Goldfrapp](goldfrapp.md) | 1 |
+| [Innellea](innellea.md) | 1 |
+| [Ivan Ivan](ivan-ivan.md) | 3 |
 | [Jacques Lu Cont](jacques-lu-cont.md) | 3 |
 | [Joe Harbinson](joe-harbinson.md) | 1 |
 | [Joebot](joebot.md) | 1 |
 | [LFO](lfo.md) | 1 |
+| [Machine Head](machine-head.md) | 3 |
 | [Mark Bell](mark-bell.md) | 1 |
 | [Mark Ellis](mark-ellis.md) | 1 |
+| [Mark Picchiotti](mark-picchiotti.md) | 2 |
+| [One Inch Punch](one-inch-punch.md) | 2 |
 | [Parkerlab](parkerlab.md) | 1 |
-| [Paul Kendall](paul-kendall.md) | 2 |
+| [Paul Kendall](paul-kendall.md) | 3 |
 | [Phil Harding](phil-harding.md) | 2 |
-| [Rico Conning](rico-conning.md) | 2 |
-| [Robert Margouleff](robert-margouleff.md) | 1 |
+| [Rico Conning](rico-conning.md) | 3 |
+| [Robert Margouleff](robert-margouleff.md) | 5 |
+| [Shep Pettibone](shep-pettibone.md) | 2 |
+| [SiGNL](signl.md) | 1 |
 | [Steve Fitzmaurice](steve-fitzmaurice.md) | 2 |
 | [Stuart Price](stuart-price.md) | 3 |
+| [T. Raumschmiere](t-raumschmiere.md) | 2 |
 | [Telex](telex.md) | 2 |
-| [Vince Clarke](vince-clarke.md) | 1 |
+| [The Beatmasters](the-beatmasters.md) | 1 |
+| [Tim Simenon](tim-simenon.md) | 1 |
+| [Tomcraft](tomcraft.md) | 2 |
+| [Underworld](underworld.md) | 3 |
+| [United](united.md) | 1 |
+| [Vince Clarke](vince-clarke.md) | 4 |
+| [Virgil Enzinger](virgil-enzinger.md) | 1 |

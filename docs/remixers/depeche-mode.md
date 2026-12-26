@@ -2,13 +2,16 @@
 
 English electronic band formed in Basildon in 1980: Dave Gahan, Martin L. Gore and Andy Fletcher, with Vince Clarke and Alan Wilder in earlier line-ups.
 
-**3 participations**
+**5 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
 | [A Question Of Lust](../songs/a/a-question-of-lust.md) | Edit | 1986 | Promotional; credited jointly |
 | [A Question Of Lust](../songs/a/a-question-of-lust.md) | Minimal | 1986 | Credited jointly |
 | [Any Second Now](../songs/a/any-second-now.md) | Any Second Now (Altered) | 1981 | Credited jointly |
+
+| [Blasphemous Rumours](../songs/b/blasphemous-rumours.md) | Single Version | 1984 | No remix credit; credited to the original producers |
+| [Breathing In Fumes](../songs/b/breathing-in-fumes.md) | Breathing In Fumes | 1986 | No remix credit; credited to the original producers |
 
 ## Links
 

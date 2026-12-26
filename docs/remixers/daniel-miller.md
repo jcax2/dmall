@@ -2,13 +2,17 @@
 
 Founder of Mute Records and producer of Depeche Mode's early albums; also recorded as The Normal and Silicon Teens.
 
-**3 participations**
+**6 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
 | [A Question Of Lust](../songs/a/a-question-of-lust.md) | Edit | 1986 | Promotional; credited jointly |
 | [A Question Of Lust](../songs/a/a-question-of-lust.md) | Minimal | 1986 | Credited jointly |
 | [Any Second Now](../songs/a/any-second-now.md) | Any Second Now (Altered) | 1981 | Credited jointly |
+
+| [Behind The Wheel](../songs/b/behind-the-wheel.md) | DJ Bong15 Remix | 1987 | Promotional |
+| [Blasphemous Rumours](../songs/b/blasphemous-rumours.md) | Single Version | 1984 | No remix credit; credited to the original producers |
+| [Breathing In Fumes](../songs/b/breathing-in-fumes.md) | Breathing In Fumes | 1986 | No remix credit; credited to the original producers |
 
 ## Links
 

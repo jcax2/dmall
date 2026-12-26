@@ -1,6 +1,8 @@
 ---
 prev_title: "Any Second Now"
 prev_url: "../any-second-now/"
+next_title: "Backslider"
+next_url: "../../b/backslider/"
 ---
 
 ## Are People People?
@@ -11,8 +13,6 @@ prev_url: "../any-second-now/"
 |---|---|---|---|---|---|---|
 | Are People People? | Remix | [Adrian Sherwood](../../remixers/adrian-sherwood.md) | "Master And Servant" limited 12", L12Bong6 | 1984 | 4:28 | Later included in *Remixes 81–04* |
 
-
-
 ---
 
-← Previous song: [Any Second Now](any-second-now.md)
+← Previous song: [Any Second Now](any-second-now.md) · Next song: [Backslider](../b/backslider.md) →

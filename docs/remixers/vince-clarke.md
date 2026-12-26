@@ -2,11 +2,15 @@
 
 English songwriter and producer, co-founder of Depeche Mode, Yazoo and Erasure.
 
-**1 participation**
+**4 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
 | [Aftermaths](../songs/a/aftermaths.md) | Vince Clarke Remix | 2012 |  |
+
+| [Behind The Wheel](../songs/b/behind-the-wheel.md) | Behind The Wheel 2011 (Vince Clarke Extended Vocal) | 2011 |  |
+| [Behind The Wheel](../songs/b/behind-the-wheel.md) | Behind The Wheel 2011 (Mark Picchiotti Re-Edited Vince Clarke Dub) | 2011 | Promotional |
+| [Behind The Wheel](../songs/b/behind-the-wheel.md) | Behind The Wheel 2011 (Mark Picchiotti Re-Edited Vince Clarke Radio Mix) | 2011 | Promotional |
 
 ## Links
 

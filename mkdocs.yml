@@ -67,10 +67,43 @@ nav:
       - "Angel": songs/a/angel.md
       - "Any Second Now": songs/a/any-second-now.md
       - "Are People People?": songs/a/are-people-people.md
+      - B: songs/b.md
+      - "Backslider": songs/b/backslider.md
+      - "Barrel Of A Gun": songs/b/barrel-of-a-gun.md
+      - "Before We Drown": songs/b/before-we-drown.md
+      - "Behind The Wheel": songs/b/behind-the-wheel.md
+      - "Bendy Bass": songs/b/bendy-bass.md
+      - "Better Days": songs/b/better-days.md
+      - "Big Muff": songs/b/big-muff.md
+      - "Bitter Apple": songs/b/bitter-apple.md
+      - "Bitterman": songs/b/bitterman.md
+      - "Black And Blue Again": songs/b/black-and-blue-again.md
+      - "Black Box (Pt. 1)": songs/b/black-box-pt-1.md
+      - "Black Box (Pt. 2)": songs/b/black-box-pt-2.md
+      - "Black Celebration": songs/b/black-celebration.md
+      - "Black Day": songs/b/black-day.md
+      - "Blade": songs/b/blade.md
+      - "Blasphemous Rumours": songs/b/blasphemous-rumours.md
+      - "Bloodline": songs/b/bloodline.md
+      - "Blue Dress": songs/b/blue-dress.md
+      - "Bottle Living": songs/b/bottle-living.md
+      - "Boys Say Go!": songs/b/boys-say-go.md
+      - "Breath Control": songs/b/breath-control.md
+      - "Breathe": songs/b/breathe.md
+      - "Breathe (Dave Gahan)": songs/b/breathe-dave-gahan.md
+      - "Breathing In Fumes": songs/b/breathing-in-fumes.md
+      - "Brink": songs/b/brink.md
+      - "Broken": songs/b/broken.md
+      - "Brother": songs/b/brother.md
+      - "Brutalism Take 2": songs/b/brutalism-take-2.md
+      - "But Not Tonight": songs/b/but-not-tonight.md
+      - "By This River": songs/b/by-this-river.md
   - Artists:
       - Overview: artists/index.md
       - Dave Gahan: artists/dave-gahan.md
       - Depeche Mode: artists/depeche-mode.md
+      - Humanist: artists/humanist.md
+      - Jean-Michel Jarre: artists/jean-michel-jarre.md
       - Martin L. Gore: artists/martin-l-gore.md
       - Recoil: artists/recoil.md
       - Soulsavers: artists/soulsavers.md
@@ -78,12 +111,16 @@ nav:
       - Vince Clarke: artists/vince-clarke.md
   - Remixers:
       - Overview: remixers/index.md
+      - 3 Phase: remixers/3-phase.md
       - Adrian Sherwood: remixers/adrian-sherwood.md
       - Alan Wilder: remixers/alan-wilder.md
+      - Alessandro Cortini: remixers/alessandro-cortini.md
       - Alva Noto: remixers/alva-noto.md
+      - Basteroid: remixers/basteroid.md
       - Ben Hillier: remixers/ben-hillier.md
       - Bitstream: remixers/bitstream.md
       - Carsten Nicolai: remixers/carsten-nicolai.md
+      - Chris Avantgarde: remixers/chris-avantgarde.md
       - Christoffer Berg: remixers/christoffer-berg.md
       - Daniel Miller: remixers/daniel-miller.md
       - Depeche Mode: remixers/depeche-mode.md
@@ -92,21 +129,35 @@ nav:
       - Gareth Jones: remixers/gareth-jones.md
       - Gesaffelstein: remixers/gesaffelstein.md
       - Goldfrapp: remixers/goldfrapp.md
+      - Innellea: remixers/innellea.md
+      - Ivan Ivan: remixers/ivan-ivan.md
       - Jacques Lu Cont: remixers/jacques-lu-cont.md
       - Joe Harbinson: remixers/joe-harbinson.md
       - Joebot: remixers/joebot.md
       - LFO: remixers/lfo.md
+      - Machine Head: remixers/machine-head.md
       - Mark Bell: remixers/mark-bell.md
       - Mark Ellis: remixers/mark-ellis.md
+      - Mark Picchiotti: remixers/mark-picchiotti.md
+      - One Inch Punch: remixers/one-inch-punch.md
       - Parkerlab: remixers/parkerlab.md
       - Paul Kendall: remixers/paul-kendall.md
       - Phil Harding: remixers/phil-harding.md
       - Rico Conning: remixers/rico-conning.md
       - Robert Margouleff: remixers/robert-margouleff.md
+      - Shep Pettibone: remixers/shep-pettibone.md
+      - SiGNL: remixers/signl.md
       - Steve Fitzmaurice: remixers/steve-fitzmaurice.md
       - Stuart Price: remixers/stuart-price.md
+      - T. Raumschmiere: remixers/t-raumschmiere.md
       - Telex: remixers/telex.md
+      - The Beatmasters: remixers/the-beatmasters.md
+      - Tim Simenon: remixers/tim-simenon.md
+      - Tomcraft: remixers/tomcraft.md
+      - Underworld: remixers/underworld.md
+      - United: remixers/united.md
       - Vince Clarke: remixers/vince-clarke.md
+      - Virgil Enzinger: remixers/virgil-enzinger.md
   - Editing Guide: editing-guide.md
 
 extra_css:
