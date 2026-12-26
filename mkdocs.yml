@@ -42,5 +42,11 @@ nav:
   - Song Index:
       - Overview: songs/index.md
       - A: songs/a.md
-  - Remixers: remixers/index.md
+  - Remixers:
+      - Overview: remixers/index.md
+      - Ben Hillier / Steve Fitzmaurice: remixers/ben-hillier-steve-fitzmaurice.md
+      - Bitstream: remixers/bitstream.md
+      - Goldfrapp: remixers/goldfrapp.md
+      - Jacques Lu Cont: remixers/jacques-lu-cont.md
+      - Telex: remixers/telex.md
   - Editing Guide: editing-guide.md
