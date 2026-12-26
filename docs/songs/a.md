@@ -17,9 +17,8 @@ Status: first 5 songs documented for review; the rest of the letter is pending.
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|
 | Album Version | Studio | — | *Hourglass* | 2007 | 4:53 | Guitar by Tony Hoffer |
-| Live From SoHo | Live performance | — | *Live From SoHo* (iTunes Live EP) | 2007 | 4:58 | Recorded 23 October 2007, Apple Store SoHo, New York; official iTunes exclusive, later on Mute downloads and 7digital |
 
-No official remixes known. Official live performances released as standalone records are included; full concert recordings are out of scope.
+No official remixes known. Live versions are out of scope; this index covers studio and remix versions only.
 
 ---
 
@@ -63,8 +62,8 @@ No official remixes known.
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|
 | Album Version | Studio | — | *Playing the Angel* | 2005 | 4:11 | Real bass guitar played by Andy Fletcher |
-| Radio Version 1 | Edit | — | Promotional radio CD | 2005 | 3:23 | Slight remix of the album version |
-| Radio Version 2 | Edit | — | Promotional radio CD | 2005 | 3:27 | Different, more electronic intro and instrumentation |
+| Radio Version 1 | Edit | [Ben Hillier / Steve Fitzmaurice](../remixers/index.md#ben-hillier--steve-fitzmaurice) | Promotional radio CD | 2005 | 3:23 | Slight remix of the album version; no remix credit given, credited to the original mixers |
+| Radio Version 2 | Edit | [Ben Hillier / Steve Fitzmaurice](../remixers/index.md#ben-hillier--steve-fitzmaurice) | Promotional radio CD | 2005 | 3:27 | Different, more electronic intro and instrumentation; no remix credit given, credited to the original mixers |
 | Jacques Lu Cont Remix | Remix | [Jacques Lu Cont](../remixers/index.md#jacques-lu-cont) | 12" / limited CD single | 2005 | 7:51 | Stuart Price |
 | Jacques Lu Cont Dub | Remix | [Jacques Lu Cont](../remixers/index.md#jacques-lu-cont) | 12" / limited CD single | 2005 | 8:00 |  |
 | Jacques Lu Cont Remix – Edit | Remix edit | [Jacques Lu Cont](../remixers/index.md#jacques-lu-cont) | Digital download | 2005 | 4:47 |  |

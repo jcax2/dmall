@@ -2,6 +2,13 @@
 
 Alphabetical index of remixers, with every documented participation. Counts grow as song entries are completed.
 
+## Ben Hillier / Steve Fitzmaurice
+
+**2 participations** — original producer/mixers, credited where a remix carries no remix credit.
+
+- [A Pain That I'm Used To](../songs/a.md#a-pain-that-im-used-to) — Radio Version 1 (2005, promotional)
+- [A Pain That I'm Used To](../songs/a.md#a-pain-that-im-used-to) — Radio Version 2 (2005, promotional)
+
 ## Bitstream
 
 **2 participations**
