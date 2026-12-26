@@ -48,14 +48,32 @@ nav:
       - "A Man Needs A Maid": songs/a/a-man-needs-a-maid.md
       - "A Pain That I'm Used To": songs/a/a-pain-that-im-used-to.md
       - "A Photograph Of You": songs/a/a-photograph-of-you.md
+      - "A Question Of Lust": songs/a/a-question-of-lust.md
+      - "A Question Of Time": songs/a/a-question-of-time.md
+      - "A Song For Europe": songs/a/a-song-for-europe.md
+      - "Addiction": songs/a/addiction.md
+      - "Aftermaths": songs/a/aftermaths.md
   - Remixers:
       - Overview: remixers/index.md
+      - Alva Noto: remixers/alva-noto.md
       - Ben Hillier: remixers/ben-hillier.md
       - Bitstream: remixers/bitstream.md
+      - Christoffer Berg: remixers/christoffer-berg.md
+      - Daniel Miller: remixers/daniel-miller.md
+      - Depeche Mode: remixers/depeche-mode.md
+      - Flood: remixers/flood.md
+      - Gareth Jones: remixers/gareth-jones.md
+      - Gesaffelstein: remixers/gesaffelstein.md
       - Goldfrapp: remixers/goldfrapp.md
       - Jacques Lu Cont: remixers/jacques-lu-cont.md
+      - Joebot: remixers/joebot.md
+      - LFO: remixers/lfo.md
+      - Phil Harding: remixers/phil-harding.md
+      - Rico Conning: remixers/rico-conning.md
+      - Robert Margouleff: remixers/robert-margouleff.md
       - Steve Fitzmaurice: remixers/steve-fitzmaurice.md
       - Telex: remixers/telex.md
+      - Vince Clarke: remixers/vince-clarke.md
   - Editing Guide: editing-guide.md
 
 extra_css:

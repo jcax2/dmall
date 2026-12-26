@@ -1,6 +1,8 @@
 ---
 prev_title: "A Pain That I'm Used To"
 prev_url: "../a-pain-that-im-used-to/"
+next_title: "A Question Of Lust"
+next_url: "../a-question-of-lust/"
 ---
 
 ## A Photograph Of You
@@ -19,4 +21,4 @@ No official remixes known.
 
 ---
 
-← Previous song: [A Pain That I'm Used To](a-pain-that-im-used-to.md)
+← Previous song: [A Pain That I'm Used To](a-pain-that-im-used-to.md) · Next song: [A Question Of Lust](a-question-of-lust.md) →
