@@ -7,7 +7,7 @@ next_url: "../and-then/"
 
 ## Always You
 
-**Artist:** Depeche Mode · **Writer:** Martin L. Gore · From *Memento Mori* (2023).
+**Artist:** [Depeche Mode](../../artists/depeche-mode.md) · **Writer:** Martin L. Gore · From *Memento Mori* (2023).
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

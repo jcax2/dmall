@@ -7,7 +7,7 @@ next_url: "../agent-orange/"
 
 ## Aftermaths
 
-**Artist:** VCMG (Vince Clarke / Martin L. Gore) · **Writers:** Vince Clarke / Martin L. Gore · **First released:** 2012, on *Ssss*; third single, *EP3 / Aftermaths* (Mute, 20 August 2012).
+**Artist:** [VCMG](../../artists/vcmg.md) / [Vince Clarke](../../artists/vince-clarke.md) / [Martin L. Gore](../../artists/martin-l-gore.md) · **Writers:** Vince Clarke / Martin L. Gore · **First released:** 2012, on *Ssss*; third single, *EP3 / Aftermaths* (Mute, 20 August 2012).
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

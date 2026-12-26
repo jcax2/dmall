@@ -7,7 +7,7 @@ next_url: "../a-pain-that-im-used-to/"
 
 ## A Man Needs A Maid
 
-- **Artist:** Dave Gahan & Soulsavers
+- **Artist:** [Dave Gahan](../../artists/dave-gahan.md) / [Soulsavers](../../artists/soulsavers.md) 
 - **Writer:** Neil Young (cover)
 - **First release:** *Imposter* (2021)
 

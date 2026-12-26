@@ -7,7 +7,7 @@ next_url: "../a-photograph-of-you/"
 
 ## A Pain That I'm Used To
 
-- **Artist:** Depeche Mode
+- **Artist:** [Depeche Mode](../../artists/depeche-mode.md) 
 - **Writer:** Martin L. Gore
 - **First release:** *Playing the Angel* (2005); second single, 12 December 2005 (Mute, Bong36)
 

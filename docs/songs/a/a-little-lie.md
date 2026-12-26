@@ -5,7 +5,7 @@ next_url: "../a-little-piece/"
 
 ## A Little Lie
 
-- **Artist:** Dave Gahan
+- **Artist:** [Dave Gahan](../../artists/dave-gahan.md) 
 - **Writers:** Dave Gahan, Christian Eigner, Andrew Phillpott
 - **First release:** *Hourglass* (2007)
 - **Reference:** [dmlive.wiki](https://dmlive.wiki/wiki/A_Little_Lie){: target="_blank" rel="noopener"}

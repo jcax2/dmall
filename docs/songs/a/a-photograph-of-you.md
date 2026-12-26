@@ -7,7 +7,7 @@ next_url: "../a-question-of-lust/"
 
 ## A Photograph Of You
 
-- **Artist:** Depeche Mode
+- **Artist:** [Depeche Mode](../../artists/depeche-mode.md) 
 - **Writer:** Martin L. Gore
 - **First release:** *A Broken Frame* (1982)
 - **Reference:** [dmlive.wiki](https://dmlive.wiki/wiki/A_Photograph_Of_You){: target="_blank" rel="noopener"}

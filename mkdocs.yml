@@ -67,6 +67,15 @@ nav:
       - "Angel": songs/a/angel.md
       - "Any Second Now": songs/a/any-second-now.md
       - "Are People People?": songs/a/are-people-people.md
+  - Artists:
+      - Overview: artists/index.md
+      - Dave Gahan: artists/dave-gahan.md
+      - Depeche Mode: artists/depeche-mode.md
+      - Martin L. Gore: artists/martin-l-gore.md
+      - Recoil: artists/recoil.md
+      - Soulsavers: artists/soulsavers.md
+      - VCMG: artists/vcmg.md
+      - Vince Clarke: artists/vince-clarke.md
   - Remixers:
       - Overview: remixers/index.md
       - Adrian Sherwood: remixers/adrian-sherwood.md

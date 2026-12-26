@@ -7,7 +7,7 @@ next_url: "../always-on-my-mind/"
 
 ## Always
 
-**Artist:** Depeche Mode · **Writer:** Martin L. Gore · Sung by Martin Gore; bonus track on the *Delta Machine* deluxe edition (2013).
+**Artist:** [Depeche Mode](../../artists/depeche-mode.md) · **Writer:** Martin L. Gore · Sung by Martin Gore; bonus track on the *Delta Machine* deluxe edition (2013).
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

@@ -7,7 +7,7 @@ next_url: "../are-people-people/"
 
 ## Any Second Now
 
-**Artist:** Depeche Mode · **Writer:** Vince Clarke · B-side of "Just Can't Get Enough" (1981); the vocal version on *Speak & Spell* is Martin Gore's first lead vocal.
+**Artist:** [Depeche Mode](../../artists/depeche-mode.md) · **Writer:** Vince Clarke · B-side of "Just Can't Get Enough" (1981); the vocal version on *Speak & Spell* is Martin Gore's first lead vocal.
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

@@ -7,7 +7,7 @@ next_url: "../a-man-needs-a-maid/"
 
 ## A Little Piece
 
-- **Artist:** Dave Gahan
+- **Artist:** [Dave Gahan](../../artists/dave-gahan.md) 
 - **Writers:** Dave Gahan, Knox Chandler
 - **First release:** *Paper Monsters* (2003)
 

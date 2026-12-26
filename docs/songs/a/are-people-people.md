@@ -5,7 +5,7 @@ prev_url: "../any-second-now/"
 
 ## Are People People?
 
-**Artist:** Depeche Mode · **Writer:** Martin L. Gore · Adrian Sherwood's re-remix of "People Are People", B-side of the limited "Master And Servant" 12" (1984). The track itself is the remix; there is no separate studio version under this title.
+**Artist:** [Depeche Mode](../../artists/depeche-mode.md) · **Writer:** Martin L. Gore · Adrian Sherwood's re-remix of "People Are People", B-side of the limited "Master And Servant" 12" (1984). The track itself is the remix; there is no separate studio version under this title.
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

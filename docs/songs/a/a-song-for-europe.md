@@ -7,7 +7,7 @@ next_url: "../addiction/"
 
 ## A Song For Europe
 
-**Artist:** Dave Gahan · **Writers:** Bryan Ferry / Andy Mackay · **First released:** 1997, on the Roxy Music tribute album *Dream Home Heartaches: Remaking/Remodeling Roxy Music*.
+**Artist:** [Dave Gahan](../../artists/dave-gahan.md) · **Writers:** Bryan Ferry / Andy Mackay · **First released:** 1997, on the Roxy Music tribute album *Dream Home Heartaches: Remaking/Remodeling Roxy Music*.
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

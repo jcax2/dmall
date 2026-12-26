@@ -7,7 +7,7 @@ next_url: "../all-by-themselves/"
 
 ## Agent Orange
 
-**Artist:** Depeche Mode · **Writer:** Martin L. Gore · Instrumental, first released as B-side of "Strangelove" in 1987.
+**Artist:** [Depeche Mode](../../artists/depeche-mode.md) · **Writer:** Martin L. Gore · Instrumental, first released as B-side of "Strangelove" in 1987.
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

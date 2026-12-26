@@ -7,7 +7,7 @@ next_url: "../a-question-of-time/"
 
 ## A Question Of Lust
 
-**Artist:** Depeche Mode · **Writer:** Martin L. Gore · **First released:** 1986, second single from *Black Celebration* (Mute Bong11, 14 April 1986), sung by Martin Gore.
+**Artist:** [Depeche Mode](../../artists/depeche-mode.md) · **Writer:** Martin L. Gore · **First released:** 1986, second single from *Black Celebration* (Mute Bong11, 14 April 1986), sung by Martin Gore.
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

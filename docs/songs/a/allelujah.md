@@ -7,7 +7,7 @@ next_url: "../alone/"
 
 ## Allelujah
 
-**Artist:** Recoil · **Writers:** Alan Wilder / Carla Trevaskis · From *subHuman* (2007), lead vocal by Carla Trevaskis.
+**Artist:** [Recoil](../../artists/recoil.md) · **Writers:** Alan Wilder / Carla Trevaskis · From *subHuman* (2007), lead vocal by Carla Trevaskis.
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

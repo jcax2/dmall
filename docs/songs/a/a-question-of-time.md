@@ -7,7 +7,7 @@ next_url: "../a-song-for-europe/"
 
 ## A Question Of Time
 
-**Artist:** Depeche Mode · **Writer:** Martin L. Gore · **First released:** 1986, third single from *Black Celebration* (Mute Bong12, 11 August 1986).
+**Artist:** [Depeche Mode](../../artists/depeche-mode.md) · **Writer:** Martin L. Gore · **First released:** 1986, third single from *Black Celebration* (Mute Bong12, 11 August 1986).
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

@@ -7,7 +7,7 @@ next_url: "../angel/"
 
 ## And Then...
 
-**Artist:** Depeche Mode · **Writer:** Martin L. Gore · Closing track of *Construction Time Again* (1983), followed by the hidden "Everything Counts (Reprise)".
+**Artist:** [Depeche Mode](../../artists/depeche-mode.md) · **Writer:** Martin L. Gore · Closing track of *Construction Time Again* (1983), followed by the hidden "Everything Counts (Reprise)".
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

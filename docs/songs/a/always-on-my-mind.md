@@ -7,7 +7,7 @@ next_url: "../always-you/"
 
 ## Always On My Mind
 
-**Artist:** Dave Gahan & Soulsavers · **Writers:** John Lee Christopher Jr. / Mark James / Wayne Thompson · Closing track of *Imposter* (2021).
+**Artist:** [Dave Gahan](../../artists/dave-gahan.md) / [Soulsavers](../../artists/soulsavers.md) · **Writers:** John Lee Christopher Jr. / Mark James / Wayne Thompson · Closing track of *Imposter* (2021).
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

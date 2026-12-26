@@ -7,7 +7,7 @@ next_url: "../always/"
 
 ## Alone
 
-**Artist:** Depeche Mode · **Writer:** Martin L. Gore · From *Delta Machine* (2013).
+**Artist:** [Depeche Mode](../../artists/depeche-mode.md) · **Writer:** Martin L. Gore · From *Delta Machine* (2013).
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|

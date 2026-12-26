@@ -7,7 +7,7 @@ next_url: "../allelujah/"
 
 ## All That's Mine
 
-**Artist:** Depeche Mode · **Writers:** Dave Gahan / Kurt Uenala · B-side of "Heaven" (2013).
+**Artist:** [Depeche Mode](../../artists/depeche-mode.md) · **Writers:** Dave Gahan / Kurt Uenala · B-side of "Heaven" (2013).
 
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|
