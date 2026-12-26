@@ -57,3 +57,6 @@ nav:
       - Steve Fitzmaurice: remixers/steve-fitzmaurice.md
       - Telex: remixers/telex.md
   - Editing Guide: editing-guide.md
+
+extra_css:
+  - stylesheets/extra.css
