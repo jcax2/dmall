@@ -1,6 +1,6 @@
 # SiGNL
 
-Electronic producer.
+Electronic producer credited on Depeche Mode's *Memento Mori* remixes and remixes for Franz Ferdinand and Chris Liebing.
 
 **1 participation**
 

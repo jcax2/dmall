@@ -1,6 +1,6 @@
 # Paul Kendall
 
-British producer and engineer known for Recoil, Depeche Mode, Nine Inch Nails and Barry Adamson.
+British producer/engineer long associated with Mute Records; work with Recoil, Wire, Erasure, Nitzer Ebb and Laibach.
 
 **3 participations**
 
