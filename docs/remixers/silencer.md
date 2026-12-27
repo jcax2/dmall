@@ -1,5 +1,7 @@
 # Silencer
 
+British progressive-breakbeat duo of Force Mass Motion and Dylan Rhymes.
+
 **1 participation**
 
 | Song | Version | Year | Notes |

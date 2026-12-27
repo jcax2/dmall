@@ -1,5 +1,7 @@
 # Shrubbn!!
 
+German electronic duo of Marco Haas (T. Raumschmiere) and Ulli Bomans, known for noisy, dubby techno improvisations.
+
 **3 participations**
 
 | Song | Version | Year | Notes |
