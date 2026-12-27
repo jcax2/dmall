@@ -10,5 +10,5 @@ LFO was the project of [Mark Bell](mark-bell.md), British techno pioneer who pro
 
 ## Links
 
-- [Wikipedia](https://en.wikipedia.org/wiki/LFO_(British_band)){: target="_blank" rel="noopener"}
-- [Discogs](https://www.discogs.com/artist/751-LFO){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/LFO_(British_band)){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/751-LFO){: target="_blank" rel="noopener"}

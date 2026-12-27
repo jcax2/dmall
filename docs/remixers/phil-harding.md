@@ -11,6 +11,6 @@ British remixer and producer from the PWL team, known for Kylie Minogue, Rick As
 
 ## Links
 
-- [Official website](https://philhardingmusic.com/){: target="_blank" rel="noopener"}
-- [Wikipedia](https://en.wikipedia.org/wiki/Phil_Harding_(producer)){: target="_blank" rel="noopener"}
-- [Discogs](https://www.discogs.com/artist/26839-Phil-Harding){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://philhardingmusic.com/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Phil_Harding_(producer)){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/26839-Phil-Harding){: target="_blank" rel="noopener"}

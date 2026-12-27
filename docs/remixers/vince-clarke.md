@@ -7,15 +7,14 @@ English songwriter and producer, co-founder of Depeche Mode, Yazoo and Erasure.
 | Song | Version | Year | Notes |
 |---|---|---|---|
 | [Aftermaths](../songs/a/aftermaths.md) | Vince Clarke Remix | 2012 |  |
-
 | [Behind The Wheel](../songs/b/behind-the-wheel.md) | Behind The Wheel 2011 (Vince Clarke Extended Vocal) | 2011 |  |
 | [Behind The Wheel](../songs/b/behind-the-wheel.md) | Behind The Wheel 2011 (Mark Picchiotti Re-Edited Vince Clarke Dub) | 2011 | Promotional |
 | [Behind The Wheel](../songs/b/behind-the-wheel.md) | Behind The Wheel 2011 (Mark Picchiotti Re-Edited Vince Clarke Radio Mix) | 2011 | Promotional |
 
 ## Links
 
-- [Wikipedia](https://en.wikipedia.org/wiki/Vince_Clarke){: target="_blank" rel="noopener"}
-- [Discogs](https://www.discogs.com/artist/37365-Vince-Clarke){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Vince_Clarke){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/37365-Vince-Clarke){: target="_blank" rel="noopener"}
 - [Mute artist page](https://mute.com/artists/vince-clarke/){: target="_blank" rel="noopener"}
 - [Erasure website](https://www.erasureinfo.com){: target="_blank" rel="noopener"}
 - [Erasure Instagram](https://www.instagram.com/erasureinfo){: target="_blank" rel="noopener"}

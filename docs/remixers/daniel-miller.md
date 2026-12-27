@@ -9,13 +9,12 @@ Founder of Mute Records and producer of Depeche Mode's early albums; also record
 | [A Question Of Lust](../songs/a/a-question-of-lust.md) | Edit | 1986 | Promotional; credited jointly |
 | [A Question Of Lust](../songs/a/a-question-of-lust.md) | Minimal | 1986 | Credited jointly |
 | [Any Second Now](../songs/a/any-second-now.md) | Any Second Now (Altered) | 1981 | Credited jointly |
-
 | [Behind The Wheel](../songs/b/behind-the-wheel.md) | DJ Bong15 Remix | 1987 | Promotional |
 | [Blasphemous Rumours](../songs/b/blasphemous-rumours.md) | Single Version | 1984 | No remix credit; credited to the original producers |
 | [Breathing In Fumes](../songs/b/breathing-in-fumes.md) | Breathing In Fumes | 1986 | No remix credit; credited to the original producers |
 
 ## Links
 
-- [Wikipedia](https://en.wikipedia.org/wiki/Daniel_Miller_(music_producer)){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Daniel_Miller_(music_producer)){: target="_blank" rel="noopener"}
 - [Mute Records](https://mute.com){: target="_blank" rel="noopener"}
-- [Discogs](https://www.discogs.com/artist/9857-Daniel-Miller){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/9857-Daniel-Miller){: target="_blank" rel="noopener"}

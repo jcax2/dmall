@@ -11,5 +11,5 @@ British electronic duo of brothers Steve and Dave Conner, releasing on Modern Lo
 
 ## Links
 
-- [Discogs](https://www.discogs.com/artist/30400-Bitstream){: target="_blank" rel="noopener"}
-- [Bandcamp](https://bitstream.bandcamp.com){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/30400-Bitstream){: target="_blank" rel="noopener"}
+- :fontawesome-brands-bandcamp: [Bandcamp](https://bitstream.bandcamp.com){: target="_blank" rel="noopener"}

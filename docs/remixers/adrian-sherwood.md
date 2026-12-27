@@ -10,4 +10,4 @@ British producer and founder of On-U Sound, known for dub and industrial work wi
 
 ## Links
 
-- [Wikipedia](https://en.wikipedia.org/wiki/Adrian_Sherwood){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Adrian_Sherwood){: target="_blank" rel="noopener"}

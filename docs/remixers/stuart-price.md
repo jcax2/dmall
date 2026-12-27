@@ -12,5 +12,5 @@ Stuart Price records and remixes as [Jacques Lu Cont](jacques-lu-cont.md).
 
 ## Links
 
-- [Discogs](https://www.discogs.com/artist/125270){: target="_blank" rel="noopener"}
-- [Instagram](https://www.instagram.com/stuartpriceofficial){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/125270){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/stuartpriceofficial){: target="_blank" rel="noopener"}

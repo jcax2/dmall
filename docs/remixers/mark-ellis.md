@@ -10,5 +10,5 @@ Mark Ellis records and remixes as [Flood](flood.md).
 
 ## Links
 
-- [Wikipedia](https://en.wikipedia.org/wiki/Flood_(producer)){: target="_blank" rel="noopener"}
-- [Discogs](https://www.discogs.com/artist/20661-Flood){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Flood_(producer)){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/20661-Flood){: target="_blank" rel="noopener"}

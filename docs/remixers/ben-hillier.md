@@ -11,6 +11,6 @@ British producer and mixer known for his work with Depeche Mode (*Playing The An
 
 ## Links
 
-- [Wikipedia](https://en.wikipedia.org/wiki/Ben_Hillier){: target="_blank" rel="noopener"}
-- [Discogs](https://www.discogs.com/artist/95396){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ben_Hillier){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/95396){: target="_blank" rel="noopener"}
 - [Instagram (studio)](https://www.instagram.com/agriculturalaudio){: target="_blank" rel="noopener"}

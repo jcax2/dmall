@@ -10,5 +10,5 @@ Swedish producer known for Fever Ray, The Knife, Moby and Metronomy.
 
 ## Links
 
-- [Discogs](https://www.discogs.com/artist/133435-Christoffer-Berg){: target="_blank" rel="noopener"}
-- [Instagram](https://www.instagram.com/christofferberg){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/133435-Christoffer-Berg){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/christofferberg){: target="_blank" rel="noopener"}
