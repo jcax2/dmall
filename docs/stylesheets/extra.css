@@ -39,3 +39,5 @@
 .md-typeset table th[role=columnheader]{cursor:pointer}
 .md-typeset table th[aria-sort=ascending]::after{content:' ▲';font-size:.7em}
 .md-typeset table th[aria-sort=descending]::after{content:' ▼';font-size:.7em}
+html{font-size:118%}
+.md-typeset{font-size:.78rem}

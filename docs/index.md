@@ -7,4 +7,5 @@ The starting list and live-performance reference is [Songs — Depeche Mode Live
 ## Start here
 
 - [Song Index](songs/index.md) — status by letter
-- [Songs — A](songs/a.md) — first songs documented
+- [Songs — A](songs/a.md) — 23 songs, complete
+- [Songs — B](songs/b.md) — 30 songs, complete
