@@ -2,7 +2,7 @@
 
 British producer and engineer known for Depeche Mode, Erasure, Nick Cave, Wire and Interpol.
 
-**4 participations**
+**5 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
@@ -10,6 +10,7 @@ British producer and engineer known for Depeche Mode, Erasure, Nick Cave, Wire a
 | [A Question Of Lust](../songs/a/a-question-of-lust.md) | Minimal | 1986 | Credited jointly |
 | [Blasphemous Rumours](../songs/b/blasphemous-rumours.md) | Single Version | 1984 | No remix credit; credited to the original producers |
 | [Breathing In Fumes](../songs/b/breathing-in-fumes.md) | Breathing In Fumes | 1986 | No remix credit; credited to the original producers |
+| [Enjoy The Silence](../songs/e/enjoy-the-silence.md) | The Quad: Final Mix | 1990 | Four-part mix |
 
 ## Links
 

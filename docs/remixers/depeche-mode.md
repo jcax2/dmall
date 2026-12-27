@@ -2,7 +2,7 @@
 
 English electronic band formed in Basildon in 1980: Dave Gahan, Martin L. Gore and Andy Fletcher, with Vince Clarke and Alan Wilder in earlier line-ups.
 
-**6 participations**
+**11 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
@@ -12,6 +12,11 @@ English electronic band formed in Basildon in 1980: Dave Gahan, Martin L. Gore a
 | [Blasphemous Rumours](../songs/b/blasphemous-rumours.md) | Single Version | 1984 | No remix credit; credited to the original producers |
 | [Breathing In Fumes](../songs/b/breathing-in-fumes.md) | Breathing In Fumes | 1986 | No remix credit; credited to the original producers |
 | [Christmas Island](../songs/c/christmas-island.md) | Christmas Island (Extended) | 1986 | No remix credit; credited to the original producers |
+| [Death's Door](../songs/d/death-s-door.md) | Jazz Mix | 1992 | First released to fan club members in 1992 |
+| [Enjoy The Silence](../songs/e/enjoy-the-silence.md) | Harmonium | 1990 | No remix credit; credited to the original producers. **Also titled "Harmonium Mix"** |
+| [Enjoy The Silence](../songs/e/enjoy-the-silence.md) | Single Version | 1990 | No remix credit; credited to the original producers. **Titled "Single Mix" in the US** |
+| [Everything Counts](../songs/e/everything-counts.md) | In Larger Amounts | 1983 | No remix credit; credited to the original producers. **Also titled "Long Version"** |
+| [Everything Counts](../songs/e/everything-counts.md) | Single Version | 1983 | No remix credit; credited to the original producers |
 
 ## Links
 

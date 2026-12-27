@@ -1,6 +1,8 @@
 ---
 prev_title: "Crowly"
 prev_url: "../crowly/"
+next_title: "Damaged People"
+next_url: "../../d/damaged-people/"
 ---
 
 ## Curse
@@ -15,4 +17,4 @@ No official remixes are known.
 
 ---
 
-← Previous song: [Crowly](crowly.md)
+← Previous song: [Crowly](crowly.md) · Next song: [Damaged People](../d/damaged-people.md) →

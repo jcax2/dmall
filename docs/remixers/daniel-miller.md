@@ -2,7 +2,7 @@
 
 Founder of Mute Records and producer of Depeche Mode's early albums; also recorded as The Normal and Silicon Teens.
 
-**6 participations**
+**10 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
@@ -12,6 +12,10 @@ Founder of Mute Records and producer of Depeche Mode's early albums; also record
 | [Behind The Wheel](../songs/b/behind-the-wheel.md) | DJ Bong15 Remix | 1987 | Promotional |
 | [Blasphemous Rumours](../songs/b/blasphemous-rumours.md) | Single Version | 1984 | No remix credit; credited to the original producers |
 | [Breathing In Fumes](../songs/b/breathing-in-fumes.md) | Breathing In Fumes | 1986 | No remix credit; credited to the original producers |
+| [Dangerous](../songs/d/dangerous.md) | Hazchemix | 1989 |  |
+| [Dangerous](../songs/d/dangerous.md) | Hazchemix Edit | 1989 |  |
+| [Everything Counts](../songs/e/everything-counts.md) | In Larger Amounts | 1983 | No remix credit; credited to the original producers. **Also titled "Long Version"** |
+| [Everything Counts](../songs/e/everything-counts.md) | Single Version | 1983 | No remix credit; credited to the original producers |
 
 ## Links
 

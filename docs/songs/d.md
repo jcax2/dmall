@@ -1,0 +1,26 @@
+# Songs — D
+
+Alphabetical index. Each song has its own page with its studio and remix versions. The letter D is complete: 22 songs.
+
+- [Damaged People](d/damaged-people.md)
+- [Dancing Queen](d/dancing-queen.md)
+- [Dangerous](d/dangerous.md)
+- [Das Lied Vom Einsamen Mädchen](d/das-lied-vom-einsamen-madchen.md)
+- [De Nada](d/de-nada.md)
+- [Death's Door](d/death-s-door.md)
+- [Deeper And Deeper](d/deeper-and-deeper.md)
+- [Dirt](d/dirt.md)
+- [Dirty Sticky Floors](d/dirty-sticky-floors.md)
+- [Does That Hurt?](d/does-that-hurt.md)
+- [Dolphins](d/dolphins.md)
+- [Don't Cry](d/don-t-cry.md)
+- [Don't Know Where I Belong](d/don-t-know-where-i-belong.md)
+- [Don't Look Back](d/don-t-look-back.md)
+- [Don't Say You Love Me](d/don-t-say-you-love-me.md)
+- [Down](d/down.md)
+- [Down In The Boondocks](d/down-in-the-boondocks.md)
+- [Dream On](d/dream-on.md)
+- [Dreaming Of Me](d/dreaming-of-me.md)
+- [Dressed In Black](d/dressed-in-black.md)
+- [Drifting](d/drifting.md)
+- [Dum Dum Girl](d/dum-dum-girl.md)

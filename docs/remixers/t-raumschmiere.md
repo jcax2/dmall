@@ -2,12 +2,13 @@
 
 German electropunk producer Marco Haas, founder of Shitkatapult; collaborated with Miss Kittin and Ellen Allien.
 
-**2 participations**
+**3 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
 | [Bottle Living](../songs/b/bottle-living.md) | T. Raumschmiere Vocal Mix | 2003 |  |
 | [Bottle Living](../songs/b/bottle-living.md) | T. Raumschmiere Instrumental | 2003 | Promotional |
+| [Deeper And Deeper](../songs/d/deeper-and-deeper.md) | T. Raumschmiere Remix Extended | 2008 |  |
 
 ## Links
 

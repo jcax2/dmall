@@ -2,7 +2,7 @@
 
 Lead singer of Depeche Mode; solo artist and collaborator with Soulsavers.
 
-**17 songs documented**
+**24 songs documented**
 
 - [A Little Lie](../songs/a/a-little-lie.md)
 - [A Little Piece](../songs/a/a-little-piece.md)
@@ -21,3 +21,10 @@ Lead singer of Depeche Mode; solo artist and collaborator with Soulsavers.
 - [Closer](../songs/c/closer.md)
 - [Cracked Actor](../songs/c/cracked-actor.md)
 - [Cracks Are Showing](../songs/c/cracks-are-showing.md)
+- [Deeper And Deeper](../songs/d/deeper-and-deeper.md)
+- [Dirty Sticky Floors](../songs/d/dirty-sticky-floors.md)
+- [Does That Hurt?](../songs/d/does-that-hurt.md)
+- [Dolphins](../songs/d/dolphins.md)
+- [Don't Cry](../songs/d/don-t-cry.md)
+- [Down](../songs/d/down.md)
+- [Endless](../songs/e/endless.md)

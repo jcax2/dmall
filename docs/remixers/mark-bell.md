@@ -2,11 +2,12 @@
 
 Mark Bell records and remixes as [LFO](lfo.md).
 
-**1 participation**
+**2 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
 | [Aftermaths](../songs/a/aftermaths.md) | LFO Remix | 2012 |  |
+| [Dream On](../songs/d/dream-on.md) | Single Version | 2001 | No remix credit; credited to the original producer |
 
 ## Links
 

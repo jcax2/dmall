@@ -2,7 +2,7 @@
 
 Depeche Mode songwriter and guitarist; solo artist and half of VCMG.
 
-**14 songs documented**
+**21 songs documented**
 
 - [Aftermaths](../songs/a/aftermaths.md)
 - [All By Themselves](../songs/a/all-by-themselves.md)
@@ -18,3 +18,10 @@ Depeche Mode songwriter and guitarist; solo artist and half of VCMG.
 - [Creeper](../songs/c/creeper.md)
 - [Cross Whisper](../songs/c/cross-whisper.md)
 - [Crowly](../songs/c/crowly.md)
+- [Dancing Queen](../songs/d/dancing-queen.md)
+- [Das Lied Vom Einsamen Mädchen](../songs/d/das-lied-vom-einsamen-madchen.md)
+- [De Nada](../songs/d/de-nada.md)
+- [Down In The Boondocks](../songs/d/down-in-the-boondocks.md)
+- [Elk](../songs/e/elk.md)
+- [Europa Hymn](../songs/e/europa-hymn.md)
+- [Exalt](../songs/e/exalt.md)

@@ -2,7 +2,7 @@
 
 English electronic band formed in Basildon in 1980.
 
-**36 songs documented**
+**49 songs documented**
 
 - [A Pain That I'm Used To](../songs/a/a-pain-that-im-used-to.md)
 - [A Photograph Of You](../songs/a/a-photograph-of-you.md)
@@ -40,3 +40,16 @@ English electronic band formed in Basildon in 1980.
 - [Condemnation](../songs/c/condemnation.md)
 - [Corrupt](../songs/c/corrupt.md)
 - [Cover Me](../songs/c/cover-me.md)
+- [Damaged People](../songs/d/damaged-people.md)
+- [Dangerous](../songs/d/dangerous.md)
+- [Death's Door](../songs/d/death-s-door.md)
+- [Dirt](../songs/d/dirt.md)
+- [Don't Say You Love Me](../songs/d/don-t-say-you-love-me.md)
+- [Dream On](../songs/d/dream-on.md)
+- [Dreaming Of Me](../songs/d/dreaming-of-me.md)
+- [Dressed In Black](../songs/d/dressed-in-black.md)
+- [Easy Tiger](../songs/e/easy-tiger.md)
+- [Enjoy The Silence](../songs/e/enjoy-the-silence.md)
+- [Esque](../songs/e/esque.md)
+- [Eternal](../songs/e/eternal.md)
+- [Everything Counts](../songs/e/everything-counts.md)

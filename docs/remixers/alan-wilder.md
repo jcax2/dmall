@@ -2,7 +2,7 @@
 
 Former Depeche Mode member (1982–1995) and the man behind Recoil.
 
-**4 participations**
+**10 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
@@ -10,6 +10,12 @@ Former Depeche Mode member (1982–1995) and the man behind Recoil.
 | [Allelujah](../songs/a/allelujah.md) | Edit | 2010 | Credited jointly |
 | [Backslider](../songs/b/backslider.md) | Ambient Version | 2007 | No remix credit; credited to the original producers |
 | [Condemnation](../songs/c/condemnation.md) | Paris Mix | 1993 | Single version |
+| [Drifting](../songs/d/drifting.md) | Drifting (Selected Edit) | 2010 |  |
+| [Drifting](../songs/d/drifting.md) | Poison Dub | 1997 |  |
+| [Drifting](../songs/d/drifting.md) | Poison Dub (Selected Edit) | 2010 |  |
+| [Drifting](../songs/d/drifting.md) | Single Version | 1997 |  |
+| [Edge To Life](../songs/e/edge-to-life.md) | Edge To Life (Selected Edit) | 2010 |  |
+| [Electro Blues For Bukka White](../songs/e/electro-blues-for-bukka-white.md) | 2000 Mix | 2000 |  |
 
 ## Links
 

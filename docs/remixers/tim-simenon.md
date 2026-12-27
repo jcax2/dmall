@@ -2,11 +2,13 @@
 
 English producer behind Bomb The Bass; produced Depeche Mode's *Ultra*, worked with Neneh Cherry, Seal, Björk and U2.
 
-**1 participation**
+**3 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
 | [Barrel Of A Gun](../songs/b/barrel-of-a-gun.md) | Edit | 1997 | Promotional; no remix credit, credited to the original producer |
+| [Enjoy The Silence](../songs/e/enjoy-the-silence.md) | The Quad: Final Mix | 1990 | Four-part mix |
+| [Everything Counts](../songs/e/everything-counts.md) | Bomb The Bass Mix | 1989 | **Also titled "Tim Simenon / Mark Saunders Remix"** |
 
 ## Links
 
