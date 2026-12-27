@@ -2,7 +2,7 @@
 
 Lead singer of Depeche Mode; solo artist and collaborator with Soulsavers.
 
-**12 songs documented**
+**17 songs documented**
 
 - [A Little Lie](../songs/a/a-little-lie.md)
 - [A Little Piece](../songs/a/a-little-piece.md)
@@ -16,3 +16,8 @@ Lead singer of Depeche Mode; solo artist and collaborator with Soulsavers.
 - [Bottle Living](../songs/b/bottle-living.md)
 - [Breathe (Dave Gahan)](../songs/b/breathe-dave-gahan.md)
 - [Brother](../songs/b/brother.md)
+- [Cat People (Putting Out Fire)](../songs/c/cat-people-putting-out-fire.md)
+- [Chains](../songs/c/chains.md)
+- [Closer](../songs/c/closer.md)
+- [Cracked Actor](../songs/c/cracked-actor.md)
+- [Cracks Are Showing](../songs/c/cracks-are-showing.md)

@@ -2,7 +2,7 @@
 
 Solo project of Alan Wilder.
 
-**6 songs documented**
+**9 songs documented**
 
 - [Allelujah](../songs/a/allelujah.md)
 - [Backslider](../songs/b/backslider.md)
@@ -10,3 +10,6 @@ Solo project of Alan Wilder.
 - [Black Box (Pt. 2)](../songs/b/black-box-pt-2.md)
 - [Bloodline](../songs/b/bloodline.md)
 - [Breath Control](../songs/b/breath-control.md)
+- [Chrome](../songs/c/chrome.md)
+- [Control Freak](../songs/c/control-freak.md)
+- [Curse](../songs/c/curse.md)

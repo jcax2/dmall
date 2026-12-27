@@ -1,6 +1,8 @@
 ---
 prev_title: "But Not Tonight"
 prev_url: "../but-not-tonight/"
+next_title: "Calling The Clock"
+next_url: "../../c/calling-the-clock/"
 ---
 
 ## By This River
@@ -15,4 +17,4 @@ No official remixes are known.
 
 ---
 
-← Previous song: [But Not Tonight](but-not-tonight.md)
+← Previous song: [But Not Tonight](but-not-tonight.md) · Next song: [Calling The Clock](../c/calling-the-clock.md) →

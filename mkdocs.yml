@@ -101,15 +101,49 @@ nav:
       - "Brutalism Take 2": songs/b/brutalism-take-2.md
       - "But Not Tonight": songs/b/but-not-tonight.md
       - "By This River": songs/b/by-this-river.md
+      - C: songs/c.md
+      - "Calling The Clock": songs/c/calling-the-clock.md
+      - "Candy Says": songs/c/candy-says.md
+      - "Capuchin": songs/c/capuchin.md
+      - "Caroline's Monkey": songs/c/caroline-s-monkey.md
+      - "Cat People (Putting Out Fire)": songs/c/cat-people-putting-out-fire.md
+      - "Chains": songs/c/chains.md
+      - "Christmas Island": songs/c/christmas-island.md
+      - "Chrome": songs/c/chrome.md
+      - "Clean": songs/c/clean.md
+      - "Closer": songs/c/closer.md
+      - "Cloud Nine": songs/c/cloud-nine.md
+      - "Coma Idyllique": songs/c/coma-idyllique.md
+      - "Comatose": songs/c/comatose.md
+      - "Come Back": songs/c/come-back.md
+      - "Coming Back To You": songs/c/coming-back-to-you.md
+      - "Compulsion": songs/c/compulsion.md
+      - "Condemnation": songs/c/condemnation.md
+      - "Control Freak": songs/c/control-freak.md
+      - "Corrupt": songs/c/corrupt.md
+      - "Cover Me": songs/c/cover-me.md
+      - "Cracked Actor": songs/c/cracked-actor.md
+      - "Cracks Are Showing": songs/c/cracks-are-showing.md
+      - "Creeper": songs/c/creeper.md
+      - "Cross Whisper": songs/c/cross-whisper.md
+      - "Crowly": songs/c/crowly.md
+      - "Curse": songs/c/curse.md
   - Artists:
       - Overview: artists/index.md
+      - Alan Wilder: artists/alan-wilder.md
       - Dave Gahan: artists/dave-gahan.md
       - Depeche Mode: artists/depeche-mode.md
+      - Dédé: artists/dede.md
       - Humanist: artists/humanist.md
       - Jean-Michel Jarre: artists/jean-michel-jarre.md
+      - Kurt Uenala: artists/kurt-uenala.md
+      - Mark Lanegan: artists/mark-lanegan.md
       - Martin L. Gore: artists/martin-l-gore.md
+      - Onetwo: artists/onetwo.md
       - Recoil: artists/recoil.md
       - Soulsavers: artists/soulsavers.md
+      - The Digital Intervention: artists/the-digital-intervention.md
+      - The Raveonettes: artists/the-raveonettes.md
       - VCMG: artists/vcmg.md
       - Vince Clarke: artists/vince-clarke.md
   - Remixers:
@@ -119,48 +153,74 @@ nav:
       - Alan Wilder: remixers/alan-wilder.md
       - Alessandro Cortini: remixers/alessandro-cortini.md
       - Alva Noto: remixers/alva-noto.md
+      - ANNA: remixers/anna.md
+      - Barry Adamson: remixers/barry-adamson.md
       - Basteroid: remixers/basteroid.md
       - Ben Hillier: remixers/ben-hillier.md
+      - Ben Pearce: remixers/ben-pearce.md
       - Bitstream: remixers/bitstream.md
+      - boothnavy: remixers/boothnavy.md
       - Carsten Nicolai: remixers/carsten-nicolai.md
       - Chris Avantgarde: remixers/chris-avantgarde.md
       - Christoffer Berg: remixers/christoffer-berg.md
+      - Colder: remixers/colder.md
       - Daniel Miller: remixers/daniel-miller.md
       - Depeche Mode: remixers/depeche-mode.md
+      - Dixon: remixers/dixon.md
       - Djedjotronic: remixers/djedjotronic.md
+      - Efdemin: remixers/efdemin.md
+      - Ellen Allien: remixers/ellen-allien.md
+      - Erol Alkan: remixers/erol-alkan.md
+      - Fitness N Hellth: remixers/fitness-n-hellth.md
       - Flood: remixers/flood.md
       - Gareth Jones: remixers/gareth-jones.md
       - Gesaffelstein: remixers/gesaffelstein.md
       - Goldfrapp: remixers/goldfrapp.md
+      - I Hate Models: remixers/i-hate-models.md
       - Innellea: remixers/innellea.md
       - Ivan Ivan: remixers/ivan-ivan.md
       - Jacques Lu Cont: remixers/jacques-lu-cont.md
+      - James Ford: remixers/james-ford.md
+      - Jlin: remixers/jlin.md
       - Joe Harbinson: remixers/joe-harbinson.md
       - Joebot: remixers/joebot.md
+      - Josh T. Pearson: remixers/josh-t-pearson.md
+      - Jónsi: remixers/jonsi.md
       - LFO: remixers/lfo.md
       - Machine Head: remixers/machine-head.md
       - Mark Bell: remixers/mark-bell.md
       - Mark Ellis: remixers/mark-ellis.md
       - Mark Picchiotti: remixers/mark-picchiotti.md
+      - Nicole Moudaber: remixers/nicole-moudaber.md
       - One Inch Punch: remixers/one-inch-punch.md
       - Parkerlab: remixers/parkerlab.md
       - Paul Kendall: remixers/paul-kendall.md
       - Phil Harding: remixers/phil-harding.md
+      - Pye Corner Audio: remixers/pye-corner-audio.md
+      - Regis: remixers/regis.md
       - Rico Conning: remixers/rico-conning.md
       - Robert Margouleff: remixers/robert-margouleff.md
       - Shep Pettibone: remixers/shep-pettibone.md
       - SiGNL: remixers/signl.md
+      - SixToes: remixers/sixtoes.md
+      - Steez: remixers/steez.md
       - Steve Fitzmaurice: remixers/steve-fitzmaurice.md
+      - Steve Lyon: remixers/steve-lyon.md
       - Stuart Price: remixers/stuart-price.md
       - T. Raumschmiere: remixers/t-raumschmiere.md
       - Telex: remixers/telex.md
+      - Texas Gentlemen: remixers/texas-gentlemen.md
       - The Beatmasters: remixers/the-beatmasters.md
+      - The Third Eye Foundation: remixers/the-third-eye-foundation.md
       - Tim Simenon: remixers/tim-simenon.md
       - Tomcraft: remixers/tomcraft.md
       - Underworld: remixers/underworld.md
       - United: remixers/united.md
+      - Vera Grace: remixers/vera-grace.md
       - Vince Clarke: remixers/vince-clarke.md
       - Virgil Enzinger: remixers/virgil-enzinger.md
+      - Warpaint: remixers/warpaint.md
+      - Wehbba: remixers/wehbba.md
   - Editing Guide: editing-guide.md
 
 extra_css:

@@ -2,7 +2,7 @@
 
 English electronic band formed in Basildon in 1980.
 
-**28 songs documented**
+**36 songs documented**
 
 - [A Pain That I'm Used To](../songs/a/a-pain-that-im-used-to.md)
 - [A Photograph Of You](../songs/a/a-photograph-of-you.md)
@@ -32,3 +32,11 @@ English electronic band formed in Basildon in 1980.
 - [Breathing In Fumes](../songs/b/breathing-in-fumes.md)
 - [Broken](../songs/b/broken.md)
 - [But Not Tonight](../songs/b/but-not-tonight.md)
+- [Caroline's Monkey](../songs/c/caroline-s-monkey.md)
+- [Christmas Island](../songs/c/christmas-island.md)
+- [Clean](../songs/c/clean.md)
+- [Comatose](../songs/c/comatose.md)
+- [Come Back](../songs/c/come-back.md)
+- [Condemnation](../songs/c/condemnation.md)
+- [Corrupt](../songs/c/corrupt.md)
+- [Cover Me](../songs/c/cover-me.md)

@@ -2,7 +2,7 @@
 
 English electronic band formed in Basildon in 1980: Dave Gahan, Martin L. Gore and Andy Fletcher, with Vince Clarke and Alan Wilder in earlier line-ups.
 
-**5 participations**
+**6 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
@@ -11,6 +11,7 @@ English electronic band formed in Basildon in 1980: Dave Gahan, Martin L. Gore a
 | [Any Second Now](../songs/a/any-second-now.md) | Any Second Now (Altered) | 1981 | Credited jointly |
 | [Blasphemous Rumours](../songs/b/blasphemous-rumours.md) | Single Version | 1984 | No remix credit; credited to the original producers |
 | [Breathing In Fumes](../songs/b/breathing-in-fumes.md) | Breathing In Fumes | 1986 | No remix credit; credited to the original producers |
+| [Christmas Island](../songs/c/christmas-island.md) | Christmas Island (Extended) | 1986 | No remix credit; credited to the original producers |
 
 ## Links
 
