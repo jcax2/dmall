@@ -1,11 +1,9 @@
 # Song Index
 
-Alphabetical index of songs by Depeche Mode, Recoil, Martin Gore, Dave Gahan and related projects, with their official studio and remix versions, including promotional mixes.
-
-Starting list and live-performance reference: [Songs — Depeche Mode Live Wiki](https://dmlive.wiki/wiki/Songs){: target="_blank" rel="noopener"} (482 songs).
+Alphabetical index of songs by Depeche Mode, Recoil, Martin Gore, Dave Gahan and related projects, with their official studio and remix versions, including promotional mixes. Live versions are out of scope.
 
 | Letter | Status |
 |---|---|
-| # | Pending |
-| [A](a.md) | In progress — first 5 documented |
-| B–Z | Pending |
+| [A](a.md) | Complete — 23 songs |
+| [B](b.md) | Complete — 30 songs |
+| C–Z | Pending |

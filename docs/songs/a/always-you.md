@@ -15,7 +15,6 @@ next_url: "../and-then/"
 
 No official remixes are known.
 
-
 ---
 
 ← Previous song: [Always On My Mind](always-on-my-mind.md) · Next song: [And Then...](and-then.md) →

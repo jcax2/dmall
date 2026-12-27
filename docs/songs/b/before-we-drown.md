@@ -13,10 +13,10 @@ next_url: "../behind-the-wheel/"
 |---|---|---|---|---|---|---|
 | Album Version | Studio | — | *Memento Mori* | 2023 | 4:08 |  |
 | AC Wet Mix | Remix | [Alessandro Cortini](../../remixers/alessandro-cortini.md) | *Before We Drown (Remixes)* digital single | 2024 | 5:03 | Credited as AC |
-| SiGNL Remix | Remix | [SiGNL](../../remixers/signl.md) | *Before We Drown (Remixes)* digital single | 2024 | 7:04 |  |
-| Innellea Remix | Remix | [Innellea](../../remixers/innellea.md) | *Before We Drown (Remixes)* digital single | 2024 | 5:55 |  |
-| Chris Avantgarde Remix | Remix | [Chris Avantgarde](../../remixers/chris-avantgarde.md) | *Before We Drown (Remixes)* digital single | 2024 | 3:51 |  |
 | Chris Avantgarde Extended Remix | Remix | [Chris Avantgarde](../../remixers/chris-avantgarde.md) | Limited 12" with "People Are Good" | 2024 | 5:02 |  |
+| Chris Avantgarde Remix | Remix | [Chris Avantgarde](../../remixers/chris-avantgarde.md) | *Before We Drown (Remixes)* digital single | 2024 | 3:51 |  |
+| Innellea Remix | Remix | [Innellea](../../remixers/innellea.md) | *Before We Drown (Remixes)* digital single | 2024 | 5:55 |  |
+| SiGNL Remix | Remix | [SiGNL](../../remixers/signl.md) | *Before We Drown (Remixes)* digital single | 2024 | 7:04 |  |
 
 ---
 

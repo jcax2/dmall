@@ -15,7 +15,6 @@ next_url: "../always-on-my-mind/"
 
 No official remixes are known.
 
-
 ---
 
 ← Previous song: [Alone](alone.md) · Next song: [Always On My Mind](always-on-my-mind.md) →

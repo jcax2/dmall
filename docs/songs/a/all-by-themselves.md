@@ -11,7 +11,6 @@ next_url: "../all-of-this-and-nothing/"
 
 Unreleased track from Gore's home demo tape for *Construction Time Again* (1983). It has never had an official studio or remix release, so there are no versions to list.
 
-
 ---
 
 ← Previous song: [Agent Orange](agent-orange.md) · Next song: [All Of This And Nothing](all-of-this-and-nothing.md) →

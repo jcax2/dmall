@@ -11,7 +11,6 @@ next_url: "../aftermaths/"
 
 This song was never released in a studio version. The only known recording is an audience recording from 14 November 1980 at the Technical College, Southend-on-Sea, which is out of scope for this index. There are no official studio or remix versions to list.
 
-
 ---
 
 ← Previous song: [A Song For Europe](a-song-for-europe.md) · Next song: [Aftermaths](aftermaths.md) →

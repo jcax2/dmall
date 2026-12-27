@@ -15,8 +15,6 @@ next_url: "../are-people-people/"
 | Any Second Now (Voices) | Studio | — | *Speak & Spell* | 1981 | 2:35 | Vocal album version |
 | Any Second Now (Altered) | Remix | [Depeche Mode](../../remixers/depeche-mode.md) / [Daniel Miller](../../remixers/daniel-miller.md) | "Just Can't Get Enough" 12", 12Mute16 | 1981 | 5:43 | No remix credit; credited to the original producers |
 
-
-
 ---
 
 ← Previous song: [Angel](angel.md) · Next song: [Are People People?](are-people-people.md) →

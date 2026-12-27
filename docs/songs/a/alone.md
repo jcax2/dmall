@@ -14,8 +14,6 @@ next_url: "../always/"
 | Album Version | Studio | — | *Delta Machine* | 2013 | 4:29 |  |
 | Djedjotronic Remix | Remix | [Djedjotronic](../../remixers/djedjotronic.md) | *Delta Machine (Boys Noize & Djedjotronic Remixes)* | 2014 | 6:11 | Beatport exclusive |
 
-
-
 ---
 
 ← Previous song: [Allelujah](allelujah.md) · Next song: [Always](always.md) →

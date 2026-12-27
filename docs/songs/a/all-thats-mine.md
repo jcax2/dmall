@@ -15,7 +15,6 @@ next_url: "../allelujah/"
 
 No official remixes are known.
 
-
 ---
 
 ← Previous song: [All Of This And Nothing](all-of-this-and-nothing.md) · Next song: [Allelujah](allelujah.md) →

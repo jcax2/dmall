@@ -12,9 +12,9 @@ next_url: "../by-this-river/"
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|
 | Album / Single Version | Studio | — | "Stripped" 7", 7Bong10; US *Black Celebration* | 1986 | 4:15 |  |
-| Extended Remix | Remix | [Robert Margouleff](../../remixers/robert-margouleff.md) | "Stripped" 12", 12Bong10 | 1986 | 5:13 |  |
-| US Single Version | Remix | [Robert Margouleff](../../remixers/robert-margouleff.md) | US 7" single, Sire 28564-7 | 1986 | 3:54 |  |
 | Extended Mix | Remix | [Robert Margouleff](../../remixers/robert-margouleff.md) | US 12" single, Sire 20578-0 | 1986 | 6:17 |  |
+| US Single Version | Remix | [Robert Margouleff](../../remixers/robert-margouleff.md) | US 7" single, Sire 28564-7 | 1986 | 3:54 |  |
+| Extended Remix | Remix | [Robert Margouleff](../../remixers/robert-margouleff.md) | "Stripped" 12", 12Bong10 | 1986 | 5:13 |  |
 | Margouleff Dance Mix | Remix | [Robert Margouleff](../../remixers/robert-margouleff.md) | *Remixes 81···04 Rare Tracks* (digital) | 2004 | 6:08 | Edit of the US Extended Mix |
 
 ---

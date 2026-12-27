@@ -15,7 +15,6 @@ next_url: "../angel/"
 
 No official remixes are known.
 
-
 ---
 
 ← Previous song: [Always You](always-you.md) · Next song: [Angel](angel.md) →
