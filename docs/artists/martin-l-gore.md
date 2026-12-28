@@ -34,6 +34,8 @@
 - [Loverman](../songs/l/loverman.md)
 - [Man Made Machine](../songs/m/man-made-machine.md)
 - [Motherless Child](../songs/m/motherless-child.md)
+- [Never Turn Your Back On Mother Earth](../songs/n/never-turn-your-back-on-mother-earth.md)
+- [Oh My Love](../songs/o/oh-my-love.md)
 - [Stardust](../songs/s/stardust.md)
 - [Subterraneans](../songs/s/subterraneans.md)
 - [Tiny Girls](../songs/t/tiny-girls.md)

@@ -1,6 +1,8 @@
 # Technomancer
 
-Norwegian electro project of Roy Digre, associated with Angst Pop and the Alfa Matrix scene.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Once You Say](../songs/o/once-you-say.md) | Angst Pop feat. Technomancer Remix | 2016 |  |
 
 **1 participation**
 

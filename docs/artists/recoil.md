@@ -23,6 +23,8 @@
 - [Last Call For Liquid Courage](../songs/l/last-call-for-liquid-courage.md)
 - [Luscious Apparatus](../songs/l/luscious-apparatus.md)
 - [Missing Piece](../songs/m/missing-piece.md)
+- [New York Nights](../songs/n/new-york-nights.md)
+- [Prey](../songs/p/prey.md)
 - [Red River Cargo](../songs/r/red-river-cargo.md)
 - [Shunt](../songs/s/shunt.md)
 - [Stalker](../songs/s/stalker.md)

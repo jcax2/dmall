@@ -1,6 +1,8 @@
 # Electronic Periodic
 
-Electronic project credited with the Dark Drone Mix of Depeche Mode's Perfect for the Sounds of the Universe deluxe edition.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Perfect](../songs/p/perfect.md) | Electronic Periodic Dark Drone Mix | 2009 |  |
 
 **1 participation**
 

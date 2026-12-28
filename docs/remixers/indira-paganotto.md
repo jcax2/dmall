@@ -1,6 +1,8 @@
 # Indira Paganotto
 
-Spanish techno DJ and producer known for psy-techno sets and remixes for Depeche Mode.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [People Are Good](../songs/p/people-are-good.md) | Indira Paganotto Twilight Remix | 2024 |  |
 
 **1 participation**
 

@@ -1,6 +1,8 @@
 # Komor Kommando
 
-Norwegian industrial project of Sebastian Komor, known for work with Icon of Coil, Zombie Girl and remixes for Nitzer Ebb.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Once You Say](../songs/o/once-you-say.md) | Komor Kommando Mix | 2010 |  |
 
 **1 participation**
 

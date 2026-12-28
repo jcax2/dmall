@@ -1,6 +1,8 @@
 # Essence Of Mind
 
-Norwegian electro-industrial project of Erlend Eilertsen, associated with Alfa Matrix and remixes for Nitzer Ebb.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Once You Say](../songs/o/once-you-say.md) | Essence Of Mind Mix | 2010 |  |
 
 **1 participation**
 

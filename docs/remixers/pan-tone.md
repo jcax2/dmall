@@ -1,6 +1,8 @@
 # Pan/Tone
 
-Canadian techno producer Sheldon Thompson, also recording as Sid LeRock, known for releases on Kompakt and remixes for Depeche Mode.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Peace](../songs/p/peace.md) | Pan/Tone Remix | 2009 |  |
 
 **1 participation**
 

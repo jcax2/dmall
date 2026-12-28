@@ -1,6 +1,8 @@
 # Ladies on Mars
 
-Argentinian electronic producer known for nu-disco and house remixes, including a winning Peace remix for Depeche Mode.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Peace](../songs/p/peace.md) | Ladies on Mars Remix | 2009 |  |
 
 **1 participation**
 

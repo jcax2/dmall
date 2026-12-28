@@ -1,6 +1,8 @@
 # Heartthrob
 
-Alias of American techno producer Jesse Siminski, associated with Richie Hawtin's Minus label.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Personal Jesus](../songs/p/personal-jesus.md) | Heartthrob Rework 2 | 2006 | Heartthrob is Jesse Siminski, credited for remix and additional production. |
 
 **1 participation**
 

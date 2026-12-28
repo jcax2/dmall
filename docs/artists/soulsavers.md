@@ -10,6 +10,7 @@
 - [Just Try](../songs/j/just-try.md)
 - [La Ribera](../songs/l/la-ribera.md)
 - [Longest Day](../songs/l/longest-day.md)
+- [Point Sur Pt. 1](../songs/p/point-sur-pt-1.md)
 - [Revival](../songs/r/revival.md)
 - [Shine (Dave Gahan & Soulsavers)](../songs/s/shine-dave-gahan-and-soulsavers.md)
 - [Shut Me Down](../songs/s/shut-me-down.md)

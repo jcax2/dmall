@@ -1,6 +1,8 @@
 # Håkan Lidbo
 
-Swedish electronic producer and DJ known for a prolific catalogue of techno, house and experimental releases and remixes for Depeche Mode.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Peace](../songs/p/peace.md) | Håkan Lidbo Remix | 2009 |  |
 
 **1 participation**
 
