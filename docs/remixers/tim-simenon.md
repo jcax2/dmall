@@ -1,6 +1,7 @@
 # Tim Simenon
 
-English producer behind Bomb The Bass; produced Depeche Mode's *Ultra*, worked with Neneh Cherry, Seal, Björk and U2.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Bomb_the_Bass){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2730-Tim-Simenon){: target="_blank" rel="noopener"}
 
 **3 participations**
 

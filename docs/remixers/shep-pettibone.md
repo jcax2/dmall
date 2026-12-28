@@ -1,6 +1,8 @@
 # Shep Pettibone
 
-American DJ/producer, prolific remixer for Madonna, Janet Jackson, Prince and Depeche Mode.
+- :fontawesome-solid-globe: [Official website](https://www.sheppettibone.com/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Shep_Pettibone){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2732-Shep-Pettibone){: target="_blank" rel="noopener"}
 
 **2 participations**
 

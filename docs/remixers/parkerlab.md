@@ -1,6 +1,6 @@
 # Parkerlab
 
-Alias of Guy Teixeira, French house producer; remixed Recoil's "Allelujah" for *Selected*.
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/244671-Parkerlab){: target="_blank" rel="noopener"}
 
 **1 participation**
 

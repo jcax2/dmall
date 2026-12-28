@@ -14,10 +14,12 @@ next_url: "../esque/"
 | Album Version | Studio | — | *Violator* | 1990 | 6:12 |  |
 | Bass Line | Remix | [François Kevorkian](../../remixers/francois-kevorkian.md) | Limited 12", L12Bong18 | 1990 | 7:40 | **Also titled "Bassline" / "Bass Line Mix"** |
 | Ecstatic Dub | Remix | [François Kevorkian](../../remixers/francois-kevorkian.md) | 12" single, 12Bong18 | 1990 | 5:54 |  |
+| Ecstatic Dub Edit | Remix | [François Kevorkian](../../remixers/francois-kevorkian.md) | CD single, CDBong18 | 1990 | 5:44 | Edit of the Ecstatic Dub |
 | Ewan Pearson Extended Instrumental | Remix | [Ewan Pearson](../../remixers/ewan-pearson.md) | Promotional double 12", P12Bong34 | 2004 | 8:36 | Promotional |
 | Ewan Pearson Extended Remix | Remix | [Ewan Pearson](../../remixers/ewan-pearson.md) | 12" single, 12Bong34 | 2004 | 8:39 |  |
 | Ewan Pearson Remix (Radio Edit) | Remix | [Ewan Pearson](../../remixers/ewan-pearson.md) | Limited CD, LCDBong34 | 2004 | 3:33 |  |
 | Hands And Feet Mix | Remix | [François Kevorkian](../../remixers/francois-kevorkian.md) | 12" single, 12Bong18 | 1990 | 7:20 |  |
+| Hands And Feet Mix (3" Edit) | Remix | [François Kevorkian](../../remixers/francois-kevorkian.md) | 3" CD single, CDBong18 | 1990 | 6:41 | Edit of the Hands And Feet Mix |
 | Harmonium | Remix | [Depeche Mode](../../remixers/depeche-mode.md) / [Flood](../../remixers/flood.md) | Limited 12", L12Bong18 | 1990 | 2:42 | No remix credit; credited to the original producers. **Also titled "Harmonium Mix"** |
 | Reinterpreted | Remix | [Mike Shinoda](../../remixers/mike-shinoda.md) | CD single, CDBong34; *Remixes 81–04* | 2004 | 3:32 |  |
 | Richard X Extended Mix | Remix | [Richard X](../../remixers/richard-x.md) | Limited CD, XLCDBong34 | 2004 | 8:22 |  |

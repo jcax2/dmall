@@ -1,6 +1,7 @@
 # Andy Stott
 
-Manchester electronic musician on Modern Love; remixed Tricky, Ryuichi Sakamoto and Panda Bear.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Andy_Stott){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/andystottmlove){: target="_blank" rel="noopener"}
 
 **1 participation**
 

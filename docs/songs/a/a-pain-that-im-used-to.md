@@ -25,6 +25,7 @@ next_url: "../a-photograph-of-you/"
 | Jacques Lu Cont Remix – Edit | Remix edit | [Jacques Lu Cont](../../remixers/jacques-lu-cont.md) | Digital download | 2005 | 4:47 |  |
 | Telex Club Mix | Remix | [Telex](../../remixers/telex.md) | Promotional | 2005 | 5:53 |  |
 | Telex Remix | Remix | [Telex](../../remixers/telex.md) | Limited CD single / digital | 2005 | 3:28 |  |
+| Telex Remix 2 | Remix | [Telex](../../remixers/telex.md) | Digital download; *The Complete Depeche Mode* | 2005 | 3:29 |  |
 
 ---
 

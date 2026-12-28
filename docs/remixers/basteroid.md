@@ -1,6 +1,6 @@
 # Basteroid
 
-German techno producer Sebastian Riedl, co-founder of Areal Records.
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/18761-Basteroid){: target="_blank" rel="noopener"}
 
 **1 participation**
 

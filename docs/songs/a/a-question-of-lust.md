@@ -15,7 +15,7 @@ next_url: "../a-question-of-time/"
 | Single Version | Studio | — | 7" / 12" single, 7Bong11 / 12Bong11 | 1986 | 4:29 | Album version without the cross-fade |
 | Edit | Edit | [Depeche Mode](../../remixers/depeche-mode.md) / [Gareth Jones](../../remixers/gareth-jones.md) / [Daniel Miller](../../remixers/daniel-miller.md) | US promotional 7", Sire 7-28697-DJ | 1986 | 4:14 | Faded about 20 seconds earlier; no remix credit, credited to the original producers |
 | Minimal | Remix | [Depeche Mode](../../remixers/depeche-mode.md) / [Gareth Jones](../../remixers/gareth-jones.md) / [Daniel Miller](../../remixers/daniel-miller.md) | 12" single, 12Bong11 | 1986 | 6:49 | **Titled "Extended Version" in the US**; no remix credit, credited to the original producers |
-| Flood Mix | Remix | [Flood](../../remixers/flood.md) | Cassette single, CBong11 | 1986 | 5:08 | Mute sent Flood only one of the two multitrack tapes, so half the sounds are missing |
+| Flood Mix | Remix | [Flood](../../remixers/flood.md) | Cassette single, CBong11; *Remixes 81····04* | 1986 | 5:08 | **Titled "Remix" on *Remixes 81····04***; Mute sent Flood only one of the two multitrack tapes, so half the sounds are missing |
 | Robert Margouleff Remix | Remix | [Robert Margouleff](../../remixers/robert-margouleff.md) | US promotional 7" / 12", Sire | 1986 | 3:45 | Promotional; also titled "Remix Edit" |
 
 ---

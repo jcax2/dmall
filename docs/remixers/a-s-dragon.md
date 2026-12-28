@@ -1,6 +1,6 @@
 # A.S Dragon
 
-French rock group created by Bertrand Burgalat and Tricatel.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/A.S._Dragon){: target="_blank" rel="noopener"}
 
 **1 participation**
 

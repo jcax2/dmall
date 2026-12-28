@@ -1,7 +1,7 @@
 # The Raveonettes
 
+- [Chains](../songs/c/chains.md)
 
-
-**1 song documented**
+**1 songs documented**
 
 - [Chains](../songs/c/chains.md)

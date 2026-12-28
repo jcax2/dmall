@@ -1,6 +1,6 @@
 # Phil Legg
 
-English producer/engineer, known for Terence Trent D'Arby's debut with Martyn Ware; engineered for Erasure, Sade and Heaven 17.
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/34292-Phil-Legg){: target="_blank" rel="noopener"}
 
 **1 participation**
 

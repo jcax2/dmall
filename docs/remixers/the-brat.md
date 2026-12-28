@@ -1,6 +1,6 @@
 # The BRAT
 
-Daniel Barassi, Depeche Mode's webmaster since 1998 and band archivist.
+- :fontawesome-solid-globe: [Official website](https://www.bratproductions.com/){: target="_blank" rel="noopener"}
 
 **1 participation**
 

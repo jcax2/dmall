@@ -1,6 +1,10 @@
 # Ben Pearce
 
-English deep-house DJ/producer known for "What I Might Do"; remixed Le Youth, Kwabs and Rag'n'Bone Man.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ben_Pearce){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/1524350-Ben-Pearce){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/benpearcedj/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/benpearcemusic){: target="_blank" rel="noopener"}
+- :fontawesome-brands-x-twitter: [X](https://twitter.com/BenPearceDJ){: target="_blank" rel="noopener"}
 
 **1 participation**
 

@@ -1,6 +1,8 @@
 # Martin Buttrich
 
-German producer/DJ, partner of Timo Maas and co-founder of Desolat with Loco Dice.
+- :fontawesome-solid-globe: [Official website](http://www.martinbuttrich.com/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/martinbuttrich/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-x-twitter: [X](https://twitter.com/martinbuttrich){: target="_blank" rel="noopener"}
 
 **2 participations**
 

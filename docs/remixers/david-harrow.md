@@ -1,6 +1,9 @@
 # David Harrow
 
-Producer/DJ who worked with Anne Clark, Psychic TV, Jah Wobble and On-U Sound; wrote Billie Ray Martin's "Your Loving Arms".
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/David_Harrow){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://davidharrow.com){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/38973-David-Harrow){: target="_blank" rel="noopener"}
+- :fontawesome-brands-bandcamp: [Bandcamp](https://davidharrow.bandcamp.com){: target="_blank" rel="noopener"}
 
 **1 participation**
 

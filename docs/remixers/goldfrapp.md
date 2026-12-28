@@ -1,6 +1,11 @@
 # Goldfrapp
 
-English electronic duo of Alison Goldfrapp and Will Gregory, known for *Felt Mountain*, *Black Cherry* and *Supernature*.
+- :fontawesome-solid-globe: [Official website](https://www.goldfrapp.com){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Goldfrapp){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2720-goldfrapp){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/goldfrappmusic/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/Goldfrapp/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-x-twitter: [X](https://twitter.com/goldfrapp/){: target="_blank" rel="noopener"}
 
 **1 participation**
 

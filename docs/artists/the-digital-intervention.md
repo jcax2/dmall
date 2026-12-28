@@ -1,7 +1,7 @@
 # The Digital Intervention
 
+- [Coma Idyllique](../songs/c/coma-idyllique.md)
 
-
-**1 song documented**
+**1 songs documented**
 
 - [Coma Idyllique](../songs/c/coma-idyllique.md)

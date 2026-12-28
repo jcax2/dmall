@@ -1,6 +1,9 @@
 # Bertrand Burgalat
 
-French musician and producer, founder of Tricatel; worked with Air, April March and Mick Harvey.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Bertrand_Burgalat){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](http://www.tricatel.com){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](http://www.discogs.com/artist/2276-Bertrand-Burgalat){: target="_blank" rel="noopener"}
+- :fontawesome-brands-bandcamp: [Bandcamp](https://bertrandburgalat1.bandcamp.com){: target="_blank" rel="noopener"}
 
 **1 participation**
 

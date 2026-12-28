@@ -1,6 +1,9 @@
 # Ewan Pearson
 
-English electronic producer; remixed Depeche Mode, Chemical Brothers, Goldfrapp and Ladytron.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ewan_Pearson){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://www.ewanpearson.com){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/ewanp){: target="_blank" rel="noopener"}
+- :fontawesome-brands-x-twitter: [X](https://x.com/ewanpearson){: target="_blank" rel="noopener"}
 
 **3 participations**
 

@@ -1,6 +1,8 @@
 # Silencer
 
-British progressive-breakbeat duo of Force Mass Motion and Dylan Rhymes.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Dirty Sticky Floors](../songs/d/dirty-sticky-floors.md) | Silencer Remix | 2003 |  |
 
 **1 participation**
 

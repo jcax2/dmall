@@ -165,132 +165,135 @@ nav:
       - "Exalt": songs/e/exalt.md
   - Artists:
       - Overview: artists/index.md
-      - Alan Wilder: artists/alan-wilder.md
-      - Chrissie Hynde: artists/chrissie-hynde.md
-      - Compact Space: artists/compact-space.md
-      - Dave Gahan: artists/dave-gahan.md
-      - Depeche Mode: artists/depeche-mode.md
-      - Dédé: artists/dede.md
-      - Humanist: artists/humanist.md
-      - Humpe Humpe: artists/humpe-humpe.md
-      - Jean-Michel Jarre: artists/jean-michel-jarre.md
-      - Kurt Uenala: artists/kurt-uenala.md
-      - Mark Lanegan: artists/mark-lanegan.md
-      - Martin L. Gore: artists/martin-l-gore.md
-      - OLI: artists/oli.md
-      - Onetwo: artists/onetwo.md
-      - Recoil: artists/recoil.md
-      - Soulsavers: artists/soulsavers.md
-      - The Digital Intervention: artists/the-digital-intervention.md
-      - The Raveonettes: artists/the-raveonettes.md
-      - VCMG: artists/vcmg.md
-      - Vince Clarke: artists/vince-clarke.md
+      - "Alan Wilder": artists/alan-wilder.md
+      - "Chrissie Hynde": artists/chrissie-hynde.md
+      - "Compact Space": artists/compact-space.md
+      - "Dave Gahan": artists/dave-gahan.md
+      - "Depeche Mode": artists/depeche-mode.md
+      - "Dédé": artists/dede.md
+      - "Humanist": artists/humanist.md
+      - "Humpe Humpe": artists/humpe-humpe.md
+      - "Jean-Michel Jarre": artists/jean-michel-jarre.md
+      - "Kurt Uenala": artists/kurt-uenala.md
+      - "Mark Lanegan": artists/mark-lanegan.md
+      - "Martin L. Gore": artists/martin-l-gore.md
+      - "OLI": artists/oli.md
+      - "Onetwo": artists/onetwo.md
+      - "Recoil": artists/recoil.md
+      - "Soulsavers": artists/soulsavers.md
+      - "The Digital Intervention": artists/the-digital-intervention.md
+      - "The Raveonettes": artists/the-raveonettes.md
+      - "VCMG": artists/vcmg.md
+      - "Vince Clarke": artists/vince-clarke.md
   - Remixers:
       - Overview: remixers/index.md
-      - 3 Phase: remixers/3-phase.md
-      - A.S Dragon: remixers/a-s-dragon.md
-      - Adrian Sherwood: remixers/adrian-sherwood.md
-      - Alan Moulder: remixers/alan-moulder.md
-      - Alan Wilder: remixers/alan-wilder.md
-      - Alessandro Cortini: remixers/alessandro-cortini.md
-      - Alva Noto: remixers/alva-noto.md
-      - Andy Stott: remixers/andy-stott.md
-      - ANNA: remixers/anna.md
-      - Barry Adamson: remixers/barry-adamson.md
-      - Basteroid: remixers/basteroid.md
-      - Ben Hillier: remixers/ben-hillier.md
-      - Ben Pearce: remixers/ben-pearce.md
-      - Bertrand Burgalat: remixers/bertrand-burgalat.md
-      - Bitstream: remixers/bitstream.md
-      - boothnavy: remixers/boothnavy.md
-      - Bushwacka: remixers/bushwacka.md
-      - Carsten Nicolai: remixers/carsten-nicolai.md
-      - Chris Avantgarde: remixers/chris-avantgarde.md
-      - Christian Eigner: remixers/christian-eigner.md
-      - Christoffer Berg: remixers/christoffer-berg.md
-      - Colder: remixers/colder.md
-      - Daniel Miller: remixers/daniel-miller.md
-      - Dave Clarke: remixers/dave-clarke.md
-      - David Harrow: remixers/david-harrow.md
-      - Depeche Mode: remixers/depeche-mode.md
-      - Dixon: remixers/dixon.md
-      - Djedjotronic: remixers/djedjotronic.md
-      - Efdemin: remixers/efdemin.md
-      - Ellen Allien: remixers/ellen-allien.md
-      - Erol Alkan: remixers/erol-alkan.md
-      - Ewan Pearson: remixers/ewan-pearson.md
-      - Fitness N Hellth: remixers/fitness-n-hellth.md
-      - Flood: remixers/flood.md
-      - François Kevorkian: remixers/francois-kevorkian.md
-      - Gareth Jones: remixers/gareth-jones.md
-      - Gesaffelstein: remixers/gesaffelstein.md
-      - Goldfrapp: remixers/goldfrapp.md
-      - Holger Hiller: remixers/holger-hiller.md
-      - I Hate Models: remixers/i-hate-models.md
-      - Innellea: remixers/innellea.md
-      - Ivan Ivan: remixers/ivan-ivan.md
-      - Jacques Lu Cont: remixers/jacques-lu-cont.md
-      - James Ford: remixers/james-ford.md
-      - Jlin: remixers/jlin.md
-      - Joe Harbinson: remixers/joe-harbinson.md
-      - Joebot: remixers/joebot.md
-      - Josh T. Pearson: remixers/josh-t-pearson.md
-      - Juan MacLean: remixers/juan-maclean.md
-      - Junkie XL: remixers/junkie-xl.md
-      - Jónsi: remixers/jonsi.md
-      - Kid 606: remixers/kid-606.md
-      - Lawrence: remixers/lawrence.md
-      - Lexicon Avenue: remixers/lexicon-avenue.md
-      - LFO: remixers/lfo.md
-      - Machine Head: remixers/machine-head.md
-      - Mark Bell: remixers/mark-bell.md
-      - Mark Ellis: remixers/mark-ellis.md
-      - Mark Picchiotti: remixers/mark-picchiotti.md
-      - Mark Saunders: remixers/mark-saunders.md
-      - Martin Buttrich: remixers/martin-buttrich.md
-      - Mike Shinoda: remixers/mike-shinoda.md
-      - Mimi Izumi Kobayashi: remixers/mimi-izumi-kobayashi.md
-      - Morel: remixers/morel.md
-      - Nicole Moudaber: remixers/nicole-moudaber.md
-      - Octagon Man: remixers/octagon-man.md
-      - One Inch Punch: remixers/one-inch-punch.md
-      - Parkerlab: remixers/parkerlab.md
-      - Paul Kendall: remixers/paul-kendall.md
-      - Phil Harding: remixers/phil-harding.md
-      - Phil Legg: remixers/phil-legg.md
-      - Pye Corner Audio: remixers/pye-corner-audio.md
-      - Regis: remixers/regis.md
-      - Richard X: remixers/richard-x.md
-      - Rico Conning: remixers/rico-conning.md
-      - Robert Margouleff: remixers/robert-margouleff.md
-      - Sebastien Leger: remixers/sebastien-leger.md
-      - Shep Pettibone: remixers/shep-pettibone.md
-      - Shrubbn!!: remixers/shrubbn.md
-      - SiGNL: remixers/signl.md
-      - Silencer: remixers/silencer.md
-      - SixToes: remixers/sixtoes.md
-      - Steez: remixers/steez.md
-      - Steve Fitzmaurice: remixers/steve-fitzmaurice.md
-      - Steve Lyon: remixers/steve-lyon.md
-      - Stuart Price: remixers/stuart-price.md
-      - T. Raumschmiere: remixers/t-raumschmiere.md
-      - Telex: remixers/telex.md
-      - Texas Gentlemen: remixers/texas-gentlemen.md
-      - The Beatmasters: remixers/the-beatmasters.md
-      - The BRAT: remixers/the-brat.md
-      - The Passengerz: remixers/the-passengerz.md
-      - The Third Eye Foundation: remixers/the-third-eye-foundation.md
-      - Tim Simenon: remixers/tim-simenon.md
-      - Timo Maas: remixers/timo-maas.md
-      - Tomcraft: remixers/tomcraft.md
-      - Turner: remixers/turner.md
-      - Underworld: remixers/underworld.md
-      - United: remixers/united.md
-      - Vera Grace: remixers/vera-grace.md
-      - Vince Clarke: remixers/vince-clarke.md
-      - Virgil Enzinger: remixers/virgil-enzinger.md
-      - Warpaint: remixers/warpaint.md
-      - Wehbba: remixers/wehbba.md
+      - "3 Phase": remixers/3-phase.md
+      - "A.S Dragon": remixers/a-s-dragon.md
+      - "Adrian Sherwood": remixers/adrian-sherwood.md
+      - "Alan Moulder": remixers/alan-moulder.md
+      - "Alan Wilder": remixers/alan-wilder.md
+      - "Alessandro Cortini": remixers/alessandro-cortini.md
+      - "Alva Noto": remixers/alva-noto.md
+      - "Andy Stott": remixers/andy-stott.md
+      - "ANNA": remixers/anna.md
+      - "Barry Adamson": remixers/barry-adamson.md
+      - "Basteroid": remixers/basteroid.md
+      - "Ben Hillier": remixers/ben-hillier.md
+      - "Ben Pearce": remixers/ben-pearce.md
+      - "Bertrand Burgalat": remixers/bertrand-burgalat.md
+      - "Bitstream": remixers/bitstream.md
+      - "boothnavy": remixers/boothnavy.md
+      - "Bushwacka": remixers/bushwacka.md
+      - "Carsten Nicolai": remixers/carsten-nicolai.md
+      - "Chris Avantgarde": remixers/chris-avantgarde.md
+      - "Christian Eigner": remixers/christian-eigner.md
+      - "Christoffer Berg": remixers/christoffer-berg.md
+      - "Colder": remixers/colder.md
+      - "Daniel Miller": remixers/daniel-miller.md
+      - "Dave Clarke": remixers/dave-clarke.md
+      - "David Harrow": remixers/david-harrow.md
+      - "Depeche Mode": remixers/depeche-mode.md
+      - "Dixon": remixers/dixon.md
+      - "Djedjotronic": remixers/djedjotronic.md
+      - "Efdemin": remixers/efdemin.md
+      - "Ellen Allien": remixers/ellen-allien.md
+      - "Erol Alkan": remixers/erol-alkan.md
+      - "Ewan Pearson": remixers/ewan-pearson.md
+      - "Fitness N Hellth": remixers/fitness-n-hellth.md
+      - "Flood": remixers/flood.md
+      - "François Kevorkian": remixers/francois-kevorkian.md
+      - "Gareth Jones": remixers/gareth-jones.md
+      - "Gesaffelstein": remixers/gesaffelstein.md
+      - "Goldfrapp": remixers/goldfrapp.md
+      - "Holger Hiller": remixers/holger-hiller.md
+      - "I Hate Models": remixers/i-hate-models.md
+      - "Innellea": remixers/innellea.md
+      - "Ivan Ivan": remixers/ivan-ivan.md
+      - "Jacques Lu Cont": remixers/jacques-lu-cont.md
+      - "James Ford": remixers/james-ford.md
+      - "Jlin": remixers/jlin.md
+      - "Joe Harbinson": remixers/joe-harbinson.md
+      - "Joebot": remixers/joebot.md
+      - "Josh T. Pearson": remixers/josh-t-pearson.md
+      - "Juan MacLean": remixers/juan-maclean.md
+      - "Junkie XL": remixers/junkie-xl.md
+      - "Jónsi": remixers/jonsi.md
+      - "Kid 606": remixers/kid-606.md
+      - "Lawrence": remixers/lawrence.md
+      - "Lexicon Avenue": remixers/lexicon-avenue.md
+      - "LFO": remixers/lfo.md
+      - "Machine Head": remixers/machine-head.md
+      - "Mark Bell": remixers/mark-bell.md
+      - "Mark Ellis": remixers/mark-ellis.md
+      - "Mark Picchiotti": remixers/mark-picchiotti.md
+      - "Mark Saunders": remixers/mark-saunders.md
+      - "Martin Buttrich": remixers/martin-buttrich.md
+      - "Mike Shinoda": remixers/mike-shinoda.md
+      - "Mimi Izumi Kobayashi": remixers/mimi-izumi-kobayashi.md
+      - "Morel": remixers/morel.md
+      - "Nicole Moudaber": remixers/nicole-moudaber.md
+      - "Octagon Man": remixers/octagon-man.md
+      - "Oliver Huntemann": remixers/oliver-huntemann.md
+      - "One Inch Punch": remixers/one-inch-punch.md
+      - "Parkerlab": remixers/parkerlab.md
+      - "Paul Kendall": remixers/paul-kendall.md
+      - "Phil Harding": remixers/phil-harding.md
+      - "Phil Legg": remixers/phil-legg.md
+      - "Pye Corner Audio": remixers/pye-corner-audio.md
+      - "Regis": remixers/regis.md
+      - "Richard X": remixers/richard-x.md
+      - "Rico Conning": remixers/rico-conning.md
+      - "Robert Margouleff": remixers/robert-margouleff.md
+      - "Sebastien Leger": remixers/sebastien-leger.md
+      - "Shep Pettibone": remixers/shep-pettibone.md
+      - "Shrubbn!!": remixers/shrubbn.md
+      - "SiGNL": remixers/signl.md
+      - "Silencer": remixers/silencer.md
+      - "SixToes": remixers/sixtoes.md
+      - "Steez": remixers/steez.md
+      - "Stephan Bodzin": remixers/stephan-bodzin.md
+      - "Steve Fitzmaurice": remixers/steve-fitzmaurice.md
+      - "Steve Lyon": remixers/steve-lyon.md
+      - "Stuart Price": remixers/stuart-price.md
+      - "T. Raumschmiere": remixers/t-raumschmiere.md
+      - "Telex": remixers/telex.md
+      - "Texas Gentlemen": remixers/texas-gentlemen.md
+      - "The Beatmasters": remixers/the-beatmasters.md
+      - "The BRAT": remixers/the-brat.md
+      - "The Passengerz": remixers/the-passengerz.md
+      - "The Third Eye Foundation": remixers/the-third-eye-foundation.md
+      - "Tim Simenon": remixers/tim-simenon.md
+      - "Timo Maas": remixers/timo-maas.md
+      - "Tomcraft": remixers/tomcraft.md
+      - "Troy Pierce": remixers/troy-pierce.md
+      - "Turner": remixers/turner.md
+      - "Underworld": remixers/underworld.md
+      - "United": remixers/united.md
+      - "Vera Grace": remixers/vera-grace.md
+      - "Vince Clarke": remixers/vince-clarke.md
+      - "Virgil Enzinger": remixers/virgil-enzinger.md
+      - "Warpaint": remixers/warpaint.md
+      - "Wehbba": remixers/wehbba.md
   - Editing Guide: editing-guide.md
 
 extra_css:

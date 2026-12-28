@@ -1,6 +1,7 @@
 # Vince Clarke
 
-Co-founder of Depeche Mode, Yazoo and Erasure; half of VCMG.
+- [Aftermaths](../songs/a/aftermaths.md)
+- [Bendy Bass](../songs/b/bendy-bass.md)
 
 **2 songs documented**
 

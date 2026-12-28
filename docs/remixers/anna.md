@@ -1,6 +1,12 @@
 # ANNA
 
-Brazilian techno and ambient DJ/producer Ana Miranda, based in Lisbon; releases on Drumcode, Kompakt and Mute, collaborated with Miss Kittin and Jon Hopkins.
+- :fontawesome-solid-globe: [Official website](https://anna.dj/){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2448782-DJ-Anna){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/djannaofficial/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/djannabr/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-bandcamp: [Bandcamp](https://djanna.bandcamp.com/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-x-twitter: [X](https://x.com/djannamiranda){: target="_blank" rel="noopener"}
+- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/c/annamusic){: target="_blank" rel="noopener"}
 
 **1 participation**
 

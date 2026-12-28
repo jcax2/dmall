@@ -1,6 +1,6 @@
 # Morel
 
-American producer Richard Morel, worked extensively with Deep Dish; remixes as Pink Noise.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Richard_Morel){: target="_blank" rel="noopener"}
 
 **4 participations**
 

@@ -21,7 +21,7 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 | [Bitstream](bitstream.md) | 2 |
 | [boothnavy](boothnavy.md) | 1 |
 | [Bushwacka](bushwacka.md) | 5 |
-| [Carsten Nicolai](carsten-nicolai.md) | 1 |
+| [Carsten Nicolai](carsten-nicolai.md) | 0 |
 | [Chris Avantgarde](chris-avantgarde.md) | 2 |
 | [Christian Eigner](christian-eigner.md) | 1 |
 | [Christoffer Berg](christoffer-berg.md) | 1 |
@@ -38,7 +38,7 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 | [Ewan Pearson](ewan-pearson.md) | 3 |
 | [Fitness N Hellth](fitness-n-hellth.md) | 1 |
 | [Flood](flood.md) | 4 |
-| [François Kevorkian](francois-kevorkian.md) | 3 |
+| [François Kevorkian](francois-kevorkian.md) | 5 |
 | [Gareth Jones](gareth-jones.md) | 5 |
 | [Gesaffelstein](gesaffelstein.md) | 1 |
 | [Goldfrapp](goldfrapp.md) | 1 |
@@ -49,8 +49,8 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 | [Jacques Lu Cont](jacques-lu-cont.md) | 3 |
 | [James Ford](james-ford.md) | 1 |
 | [Jlin](jlin.md) | 1 |
-| [Joe Harbinson](joe-harbinson.md) | 1 |
-| [Joebot](joebot.md) | 1 |
+| [Joe Harbinson](joe-harbinson.md) | 0 |
+| [Joebot](joebot.md) | 2 |
 | [Josh T. Pearson](josh-t-pearson.md) | 1 |
 | [Juan MacLean](juan-maclean.md) | 2 |
 | [Junkie XL](junkie-xl.md) | 2 |
@@ -60,8 +60,8 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 | [Lexicon Avenue](lexicon-avenue.md) | 2 |
 | [LFO](lfo.md) | 1 |
 | [Machine Head](machine-head.md) | 3 |
-| [Mark Bell](mark-bell.md) | 2 |
-| [Mark Ellis](mark-ellis.md) | 1 |
+| [Mark Bell](mark-bell.md) | 1 |
+| [Mark Ellis](mark-ellis.md) | 0 |
 | [Mark Picchiotti](mark-picchiotti.md) | 2 |
 | [Mark Saunders](mark-saunders.md) | 1 |
 | [Martin Buttrich](martin-buttrich.md) | 2 |
@@ -70,6 +70,7 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 | [Morel](morel.md) | 4 |
 | [Nicole Moudaber](nicole-moudaber.md) | 1 |
 | [Octagon Man](octagon-man.md) | 2 |
+| [Oliver Huntemann](oliver-huntemann.md) | 1 |
 | [One Inch Punch](one-inch-punch.md) | 2 |
 | [Parkerlab](parkerlab.md) | 1 |
 | [Paul Kendall](paul-kendall.md) | 7 |
@@ -87,11 +88,12 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 | [Silencer](silencer.md) | 1 |
 | [SixToes](sixtoes.md) | 1 |
 | [Steez](steez.md) | 1 |
+| [Stephan Bodzin](stephan-bodzin.md) | 1 |
 | [Steve Fitzmaurice](steve-fitzmaurice.md) | 2 |
 | [Steve Lyon](steve-lyon.md) | 2 |
-| [Stuart Price](stuart-price.md) | 3 |
+| [Stuart Price](stuart-price.md) | 0 |
 | [T. Raumschmiere](t-raumschmiere.md) | 3 |
-| [Telex](telex.md) | 2 |
+| [Telex](telex.md) | 3 |
 | [Texas Gentlemen](texas-gentlemen.md) | 1 |
 | [The Beatmasters](the-beatmasters.md) | 1 |
 | [The BRAT](the-brat.md) | 1 |
@@ -100,6 +102,7 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 | [Tim Simenon](tim-simenon.md) | 3 |
 | [Timo Maas](timo-maas.md) | 2 |
 | [Tomcraft](tomcraft.md) | 2 |
+| [Troy Pierce](troy-pierce.md) | 2 |
 | [Turner](turner.md) | 1 |
 | [Underworld](underworld.md) | 3 |
 | [United](united.md) | 1 |

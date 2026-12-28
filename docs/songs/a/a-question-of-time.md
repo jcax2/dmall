@@ -13,6 +13,7 @@ next_url: "../a-song-for-europe/"
 |---|---|---|---|---|---|---|
 | Album Version | Studio | — | *Black Celebration* | 1986 | 4:13 |  |
 | Extended Remix | Remix | [Phil Harding](../../remixers/phil-harding.md) | 12" single, 12Bong12 | 1986 | 6:38 |  |
+| Joebot Presents 'Radio Face' Instrumental | Remix | [Joebot](../../remixers/joebot.md) | *Remixes 2: 81–11 (Additional Mixes)* | 2011 | 5:34 |  |
 | Joebot Presents 'Radio Face' Remix | Remix | [Joebot](../../remixers/joebot.md) | *Remixes 2: 81–11* | 2011 | 5:32 |  |
 | Live Remix | Remix | [Rico Conning](../../remixers/rico-conning.md) | Limited 12", L12Bong12 | 1986 | 4:10 | Studio remix, despite the title |
 | New Town Mix | Remix | [Rico Conning](../../remixers/rico-conning.md) | Limited 12", L12Bong12 | 1986 | 6:59 |  |

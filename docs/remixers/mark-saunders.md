@@ -1,6 +1,7 @@
 # Mark Saunders
 
-English producer/mixer known for The Cure, Erasure and Tricky's *Maxinquaye*.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Mark_Saunders_(music_producer)){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://www.marksaunders.com/){: target="_blank" rel="noopener"}
 
 **1 participation**
 

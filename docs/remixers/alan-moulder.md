@@ -1,6 +1,7 @@
 # Alan Moulder
 
-English producer/mixing engineer known for work with the Smashing Pumpkins, U2, Nine Inch Nails and My Bloody Valentine, often with Flood.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Alan_Moulder){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://www.alanmoulder.com/music){: target="_blank" rel="noopener"}
 
 **2 participations**
 

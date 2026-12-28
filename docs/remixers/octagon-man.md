@@ -1,6 +1,6 @@
 # Octagon Man
 
-Electro alias of Jonathan Saul Kane, also known as Depth Charge.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/J._Saul_Kane){: target="_blank" rel="noopener"}
 
 **2 participations**
 

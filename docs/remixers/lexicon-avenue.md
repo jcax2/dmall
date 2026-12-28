@@ -1,6 +1,6 @@
 # Lexicon Avenue
 
-Progressive-house project from Newcastle, with remixes for Dave Gahan and Depeche Mode.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Lexicon_Avenue){: target="_blank" rel="noopener"}
 
 **2 participations**
 

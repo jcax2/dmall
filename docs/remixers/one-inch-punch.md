@@ -1,6 +1,10 @@
 # One Inch Punch
 
-Los Angeles duo of Justin Warfield and Gianni Garofalo; Warfield later formed She Wants Revenge.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/One_Inch_Punch_(band)){: target="_blank" rel="noopener"}
+- :fontawesome-brands-bandcamp: [Bandcamp](https://justinwarfield.bandcamp.com){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/justinwarfield){: target="_blank" rel="noopener"}
+- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/justinwarfieldofficial){: target="_blank" rel="noopener"}
+- :fontawesome-brands-x-twitter: [X](https://x.com/justinwarfield){: target="_blank" rel="noopener"}
 
 **2 participations**
 

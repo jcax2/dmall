@@ -4,7 +4,7 @@ Alphabetical index of songs by Depeche Mode, Recoil, Martin Gore, Dave Gahan and
 
 | Letter | Status |
 |---|---|
-| [A](a.md) | Complete — 22 songs |
+| [A](a.md) | Complete — 23 songs |
 | [B](b.md) | Complete — 30 songs |
 | [C](c.md) | Complete — 26 songs |
 | [D](d.md) | Complete — 22 songs |

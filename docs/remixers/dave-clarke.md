@@ -1,6 +1,10 @@
 # Dave Clarke
 
-English techno DJ/producer, "The Baron of Techno".
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Dave_Clarke_(techno_DJ)){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://daveclarke.com/biography/){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/1000-Dave-Clarke){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/daveclarkeofficial/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/DJDaveClarke/){: target="_blank" rel="noopener"}
 
 **2 participations**
 

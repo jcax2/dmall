@@ -1,6 +1,8 @@
 # Juan MacLean
 
-American electronic musician John MacLean, early DFA Records signing, often with vocalist Nancy Whang.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/The_Juan_MacLean){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](http://www.thejuanmaclean.com/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/thejuanmaclean/){: target="_blank" rel="noopener"}
 
 **2 participations**
 

@@ -1,6 +1,9 @@
 # Vera Grace
 
-Dutch techno DJ/producer based in Amsterdam.
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/5388612-Vera-Grace){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/veragraceb){: target="_blank" rel="noopener"}
+- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/veragraceb/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-bandcamp: [Bandcamp](https://veragrace.bandcamp.com){: target="_blank" rel="noopener"}
 
 **1 participation**
 

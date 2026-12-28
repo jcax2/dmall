@@ -1,6 +1,6 @@
 # Turner
 
-German producer Paul Kominek, also recording as Pawel; co-founder of Dial Records.
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/4622){: target="_blank" rel="noopener"}
 
 **1 participation**
 

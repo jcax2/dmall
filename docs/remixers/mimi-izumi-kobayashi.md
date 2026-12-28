@@ -1,6 +1,6 @@
 # Mimi Izumi Kobayashi
 
-Japanese keyboardist/composer; worked with Swing Out Sister and Depeche Mode in London.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](http://en.wikipedia.org/wiki/Izumi_Kobayashi_(musician)){: target="_blank" rel="noopener"}
 
 **1 participation**
 

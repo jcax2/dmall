@@ -1,6 +1,8 @@
 # boothnavy
 
-Alias of producer Tony Norton, founder of Analog Craftsman, builder of modular synthesizers for clients including Martin Gore.
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/205843-Boothnavy){: target="_blank" rel="noopener"}
+- :fontawesome-brands-bandcamp: [Bandcamp](https://analogcraftsman.bandcamp.com/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/analogcraftsman/){: target="_blank" rel="noopener"}
 
 **1 participation**
 

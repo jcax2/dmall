@@ -1,6 +1,7 @@
 # Christian Eigner
 
-Austrian drummer and producer, Depeche Mode's live drummer since 1997; co-writer with Dave Gahan.
+- :fontawesome-solid-globe: [Official website](http://www.christian-eigner.com/){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/376579-Christian-Eigner){: target="_blank" rel="noopener"}
 
 **1 participation**
 

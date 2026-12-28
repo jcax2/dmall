@@ -1,6 +1,9 @@
 # Alva Noto
 
-Alva Noto is the alias of German artist [Carsten Nicolai](carsten-nicolai.md), co-founder of the Raster-Noton label. His glitch and microsound work includes collaborations with Ryuichi Sakamoto, Blixa Bargeld and Byetone (Diamond Version).
+- :fontawesome-solid-globe: [Official website](https://alvanoto.com/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Carsten_Nicolai){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/3823){: target="_blank" rel="noopener"}
+- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@AlvaNotoOfficial){: target="_blank" rel="noopener"}
 
 **1 participation**
 

@@ -1,6 +1,8 @@
 # Timo Maas
 
-German DJ/producer, long collaboration with Martin Buttrich; remixes for Madonna, Muse and Tori Amos.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Timo_Maas){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/timo.maas/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-bandcamp: [Bandcamp](https://timomaas.bandcamp.com){: target="_blank" rel="noopener"}
 
 **2 participations**
 

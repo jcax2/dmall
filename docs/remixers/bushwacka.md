@@ -1,6 +1,8 @@
 # Bushwacka
 
-London DJ/producer Matthew Benjamin, one half of Layo & Bushwacka!
+- :fontawesome-solid-globe: [Official website](https://bushwacka.live/){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/4507-Bushwacka!){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/bushwacka){: target="_blank" rel="noopener"}
 
 **5 participations**
 

@@ -1,6 +1,7 @@
 # VCMG
 
-Techno project of Vince Clarke and Martin L. Gore.
+- [Aftermaths](../songs/a/aftermaths.md)
+- [Bendy Bass](../songs/b/bendy-bass.md)
 
 **2 songs documented**
 

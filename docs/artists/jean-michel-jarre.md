@@ -1,7 +1,7 @@
 # Jean-Michel Jarre
 
-French electronic music pioneer.
+- [Brutalism Take 2](../songs/b/brutalism-take-2.md)
 
-**1 song documented**
+**1 songs documented**
 
 - [Brutalism Take 2](../songs/b/brutalism-take-2.md)

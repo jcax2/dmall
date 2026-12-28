@@ -1,6 +1,7 @@
 # Holger Hiller
 
-German sampler pioneer, co-founder of Palais Schaumburg; producer/remixer for Mute Records.
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Holger_Hiller){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/11325-Holger-Hiller){: target="_blank" rel="noopener"}
 
 **1 participation**
 

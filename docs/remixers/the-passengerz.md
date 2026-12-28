@@ -1,6 +1,6 @@
 # The Passengerz
 
-New York remix team active in the early 2000s, with club remixes for Madonna, Britney Spears, Seal and Dave Gahan.
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/111025-The-Passengerz){: target="_blank" rel="noopener"}
 
 **1 participation**
 

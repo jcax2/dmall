@@ -1,6 +1,6 @@
 # United
 
-UK remix duo of Marc Waterman and Paul Freegard.
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/33826-United){: target="_blank" rel="noopener"}
 
 **1 participation**
 

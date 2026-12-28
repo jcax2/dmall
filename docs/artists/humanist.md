@@ -1,7 +1,7 @@
 # Humanist
 
-Project of Rob Marshall.
+- [Brother](../songs/b/brother.md)
 
-**1 song documented**
+**1 songs documented**
 
 - [Brother](../songs/b/brother.md)
