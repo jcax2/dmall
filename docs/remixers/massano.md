@@ -1,6 +1,8 @@
 # Massano
 
-British melodic techno DJ/producer, remixer for Depeche Mode.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Ghosts Again](../songs/g/ghosts-again.md) | Massano Remix | 2023 |  |
 
 **1 participation**
 

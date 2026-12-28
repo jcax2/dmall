@@ -1,6 +1,8 @@
 # MoReVoX
 
-Italian producer Sabino Cannone, known for remixes for Martin Gore and other Mute artists.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Mandrill](../songs/m/mandrill.md) | MoReVoX Remix | 2021 |  |
 
 **1 participation**
 

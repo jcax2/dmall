@@ -1,6 +1,8 @@
 # Johnny Dollar
 
-American producer/remixer credited on Depeche Mode promo mixes.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Freelove](../songs/f/freelove.md) | Johnny Dollar Mix | 2001 |  |
 
 **1 participation**
 

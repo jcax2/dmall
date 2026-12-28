@@ -1,6 +1,8 @@
 # Jay
 
-Remixer credited for Jay's Summerdub of Dave Gahan's I Need You.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [I Need You](../songs/i/i-need-you.md) | Jay's Summerdub | 2003 |  |
 
 **1 participation**
 

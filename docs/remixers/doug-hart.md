@@ -1,6 +1,8 @@
 # Doug Hart
 
-Musician and producer credited, with Paul Freegard, for Chamber's Remix of I Feel Loved.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [I Feel Loved](../songs/i/i-feel-loved.md) | Chamber's Remix | 2001 |  |
 
 **1 participation**
 

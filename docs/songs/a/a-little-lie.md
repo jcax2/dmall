@@ -32,3 +32,7 @@ Next song: [A Little Piece](a-little-piece.md) →
 ---
 
 Next song: [A Little Piece](a-little-piece.md) →
+
+---
+
+Next song: [A Little Piece](a-little-piece.md) →

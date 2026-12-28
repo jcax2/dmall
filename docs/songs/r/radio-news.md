@@ -1,6 +1,6 @@
 ---
-prev_title: "My Sun"
-prev_url: "../../m/my-sun/"
+prev_title: "Puppets"
+prev_url: "../../p/puppets/"
 next_title: "Reason Man"
 next_url: "../reason-man/"
 ---
@@ -12,4 +12,4 @@ No official studio or remix version is known; see the note above.
 
 ---
 
-← Previous song: [My Sun](../m/my-sun.md) · Next song: [Reason Man](reason-man.md) →
+← Previous song: [Puppets](../p/puppets.md) · Next song: [Reason Man](reason-man.md) →

@@ -1,6 +1,8 @@
 # Solo Loves Panorama
 
-Remix alias credited on Depeche Mode's Fragile Tension digital single.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Fragile Tension](../songs/f/fragile-tension.md) | Solo Loves Panorama Remix | 2009 |  |
 
 **1 participation**
 

@@ -132,7 +132,7 @@ nav:
       - "Damaged People": songs/d/damaged-people.md
       - "Dancing Queen": songs/d/dancing-queen.md
       - "Dangerous": songs/d/dangerous.md
-      - "Das Lied Vom Einsamen Mädchen": songs/d/das-lied-vom-einsamen-madchen.md
+      - "Das Lied Vom Einsamen M\u00e4dchen": songs/d/das-lied-vom-einsamen-madchen.md
       - "De Nada": songs/d/de-nada.md
       - "Death's Door": songs/d/death-s-door.md
       - "Deeper And Deeper": songs/d/deeper-and-deeper.md
@@ -323,6 +323,57 @@ nav:
       - "My Little Universe": songs/m/my-little-universe.md
       - "My Secret Garden": songs/m/my-secret-garden.md
       - "My Sun": songs/m/my-sun.md
+      - N: songs/n.md
+      - "Never Let Me Down Again": songs/n/never-let-me-down-again.md
+      - "Never Let Me Go": songs/n/never-let-me-go.md
+      - "Never Turn Your Back On Mother Earth": songs/n/never-turn-your-back-on-mother-earth.md
+      - "New Dress": songs/n/new-dress.md
+      - "New Life": songs/n/new-life.md
+      - "New Rose": songs/n/new-rose.md
+      - "New York Nights": songs/n/new-york-nights.md
+      - "Newborn": songs/n/newborn.md
+      - "No Fun": songs/n/no-fun.md
+      - "No More (This Is The Last Time)": songs/n/no-more-this-is-the-last-time.md
+      - "Nodisco": songs/n/nodisco.md
+      - "Nostalgia": songs/n/nostalgia.md
+      - "Not Dark Yet": songs/n/not-dark-yet.md
+      - "Nothing": songs/n/nothing.md
+      - "Nothing Else Matters": songs/n/nothing-else-matters.md
+      - "Nothing To Fear": songs/n/nothing-to-fear.md
+      - "Nothing's Impossible": songs/n/nothings-impossible.md
+      - "Now This Is Fun": songs/n/now-this-is-fun.md
+      - O: songs/o.md
+      - "Oberkorn (It's A Small Town)": songs/o/oberkorn-its-a-small-town.md
+      - "Ocean": songs/o/ocean.md
+      - "Oh My Love": songs/o/oh-my-love.md
+      - "Oh Well": songs/o/oh-well.md
+      - "Once You Say": songs/o/once-you-say.md
+      - "One Caress": songs/o/one-caress.md
+      - "One Thing": songs/o/one-thing.md
+      - "Only When I Lose Myself": songs/o/only-when-i-lose-myself.md
+      - "Only You & You Alone": songs/o/only-you-and-you-alone.md
+      - "Overdrive": songs/o/overdrive.md
+      - P: songs/p.md
+      - "Painkiller": songs/p/painkiller.md
+      - "Peace": songs/p/peace.md
+      - "People Are Good": songs/p/people-are-good.md
+      - "People Are People": songs/p/people-are-people.md
+      - "Perfect": songs/p/perfect.md
+      - "Personal Jesus": songs/p/personal-jesus.md
+      - "Photographic": songs/p/photographic.md
+      - "Pimpf": songs/p/pimpf.md
+      - "Pinking": songs/p/pinking.md
+      - "Pipeline": songs/p/pipeline.md
+      - "Pleasure Little Treasure": songs/p/pleasure-little-treasure.md
+      - "Point Sur Pt. 1": songs/p/point-sur-pt-1.md
+      - "Poison Heart": songs/p/poison-heart.md
+      - "Polaroid": songs/p/polaroid.md
+      - "Policy Of Truth": songs/p/policy-of-truth.md
+      - "Poorman": songs/p/poorman.md
+      - "Precious": songs/p/precious.md
+      - "Presence Of God": songs/p/presence-of-god.md
+      - "Prey": songs/p/prey.md
+      - "Puppets": songs/p/puppets.md
       - R: songs/r.md
       - "Radio News": songs/r/radio-news.md
       - "Reason Man": songs/r/reason-man.md
@@ -380,7 +431,7 @@ nav:
       - "Stardust": songs/s/stardust.md
       - "Stay": songs/s/stay.md
       - "Stealth": songs/s/stealth.md
-      - "Stjärna": songs/s/stjarna.md
+      - "Stj\u00e4rna": songs/s/stjarna.md
       - "Stone": songs/s/stone.md
       - "Stop Speaking": songs/s/stop-speaking.md
       - "Stories Of Old": songs/s/stories-of-old.md
@@ -473,13 +524,15 @@ nav:
       - "Alva Noto": artists/alva-noto.md
       - "Bomb The Bass": artists/bomb-the-bass.md
       - "Chrissie Hynde": artists/chrissie-hynde.md
+      - "Client featuring Martin L. Gore": artists/client-featuring-martin-l-gore.md
       - "Compact Space": artists/compact-space.md
       - "Dave Gahan": artists/dave-gahan.md
       - "Dave Gahan & Soulsavers": artists/dave-gahan-and-soulsavers.md
       - "Depeche Mode": artists/depeche-mode.md
-      - "Dédé": artists/dede.md
+      - "D\u00e9d\u00e9": artists/dede.md
       - "Frank Ocean": artists/frank-ocean.md
       - "frYars": artists/fryars.md
+      - "Goldfrapp featuring Dave Gahan": artists/goldfrapp-featuring-dave-gahan.md
       - "Gwen Stefani": artists/gwen-stefani.md
       - "Humanist": artists/humanist.md
       - "Humpe Humpe": artists/humpe-humpe.md
@@ -490,7 +543,10 @@ nav:
       - "Mark Lanegan": artists/mark-lanegan.md
       - "Martin Gore": artists/martin-gore.md
       - "Martin L. Gore": artists/martin-l-gore.md
+      - "MG": artists/mg.md
+      - "Mirror featuring Dave Gahan": artists/mirror-featuring-dave-gahan.md
       - "MOTOR": artists/motor.md
+      - "Nitzer Ebb featuring Martin L. Gore": artists/nitzer-ebb-featuring-martin-l-gore.md
       - "Null + Void": artists/null-void.md
       - "OLI": artists/oli.md
       - "ON": artists/on.md
@@ -500,8 +556,10 @@ nav:
       - "ReMission International": artists/remission-international.md
       - "SixToes": artists/sixtoes.md
       - "Soulsavers": artists/soulsavers.md
+      - "Soulsavers featuring Dave Gahan": artists/soulsavers-featuring-dave-gahan.md
       - "The Digital Intervention": artists/the-digital-intervention.md
       - "The Jeffrey Lee Pierce Sessions Project": artists/the-jeffrey-lee-pierce-sessions-project.md
+      - "The Mission featuring Martin Gore": artists/the-mission-featuring-martin-gore.md
       - "The Raveonettes": artists/the-raveonettes.md
       - "VCMG": artists/vcmg.md
       - "Vince Clarke": artists/vince-clarke.md
@@ -518,6 +576,7 @@ nav:
       - "Alan Wilder": remixers/alan-wilder.md
       - "Albie Mischenzingerzen": remixers/albie-mischenzingerzen.md
       - "Alessandro Cortini": remixers/alessandro-cortini.md
+      - "Alex Metric": remixers/alex-metric.md
       - "Alex Smoke": remixers/alex-smoke.md
       - "Alexander Kowalski": remixers/alexander-kowalski.md
       - "Algiers": remixers/algiers.md
@@ -525,12 +584,15 @@ nav:
       - "Alva Noto": remixers/alva-noto.md
       - "Andrea Parker": remixers/andrea-parker.md
       - "Andrew Phillpott": remixers/andrew-phillpott.md
+      - "Andrew Wyatt": remixers/andrew-wyatt.md
       - "Andy Stott": remixers/andy-stott.md
+      - "Angst Pop": remixers/angst-pop.md
       - "ANNA": remixers/anna.md
       - "Anne Carruthers": remixers/anne-carruthers.md
       - "Antony Ryan": remixers/antony-ryan.md
+      - "Apoptygma Berzerk": remixers/apoptygma-berzerk.md
       - "Architect": remixers/architect.md
-      - "Atom™": remixers/atomtm.md
+      - "Atom\u2122": remixers/atomtm.md
       - "Audion": remixers/audion.md
       - "Autolux": remixers/autolux.md
       - "Barber": remixers/barber.md
@@ -539,6 +601,7 @@ nav:
       - "Barry Adamson": remixers/barry-adamson.md
       - "Basteroid": remixers/basteroid.md
       - "Ben Hillier": remixers/ben-hillier.md
+      - "Ben Klock": remixers/ben-klock.md
       - "Ben Pearce": remixers/ben-pearce.md
       - "Bergsonist": remixers/bergsonist.md
       - "Bertrand Burgalat": remixers/bertrand-burgalat.md
@@ -546,6 +609,7 @@ nav:
       - "Billy F Gibbons": remixers/billy-f-gibbons.md
       - "Bitstream": remixers/bitstream.md
       - "Black Asteroid": remixers/black-asteroid.md
+      - "Black Light Odyssey": remixers/black-light-odyssey.md
       - "Blawan": remixers/blawan.md
       - "Bola": remixers/bola.md
       - "Bon Harris": remixers/bon-harris.md
@@ -566,6 +630,7 @@ nav:
       - "Chab": remixers/chab.md
       - "Chris Avantgarde": remixers/chris-avantgarde.md
       - "Chris Liebing": remixers/chris-liebing.md
+      - "Chris Tsangarides": remixers/chris-tsangarides.md
       - "Christian Eigner": remixers/christian-eigner.md
       - "Christoffer Berg": remixers/christoffer-berg.md
       - "Cicada": remixers/cicada.md
@@ -578,8 +643,10 @@ nav:
       - "Colder": remixers/colder.md
       - "Console": remixers/console.md
       - "Cosmic Blues": remixers/cosmic-blues.md
+      - "Craig J. Snider": remixers/craig-j-snider.md
       - "Cyrusrex": remixers/cyrusrex.md
       - "D.I.M.": remixers/d-i-m.md
+      - "Dan the Automator": remixers/dan-the-automator.md
       - "Daniel Avery": remixers/daniel-avery.md
       - "Daniel Hunt": remixers/daniel-hunt.md
       - "Daniel Miller": remixers/daniel-miller.md
@@ -589,12 +656,14 @@ nav:
       - "Darren Price": remixers/darren-price.md
       - "Das Shadow": remixers/das-shadow.md
       - "Dave Allen": remixers/dave-allen.md
+      - "Dave Aud\u00e9": remixers/dave-aude.md
       - "Dave Bascombe": remixers/dave-bascombe.md
       - "Dave Clarke": remixers/dave-clarke.md
       - "Dave Dresden": remixers/dave-dresden.md
       - "Dave Gahan": remixers/dave-gahan.md
       - "David Bascombe": remixers/david-bascombe.md
       - "David Harrow": remixers/david-harrow.md
+      - "David Husser": remixers/david-husser.md
       - "Davide Rossi": remixers/davide-rossi.md
       - "Decius": remixers/decius.md
       - "Deep Dish": remixers/deep-dish.md
@@ -603,7 +672,10 @@ nav:
       - "Destructo": remixers/destructo.md
       - "Digitalism": remixers/digitalism.md
       - "Dixon": remixers/dixon.md
+      - "DJ 3000": remixers/dj-3000.md
+      - "DJ Dan": remixers/dj-dan.md
       - "DJ Muggs": remixers/dj-muggs.md
+      - "DJ Shadow": remixers/dj-shadow.md
       - "Djedjotronic": remixers/djedjotronic.md
       - "DJMREX": remixers/djmrex.md
       - "Dom T": remixers/dom-t.md
@@ -617,15 +689,19 @@ nav:
       - "Efdemin": remixers/efdemin.md
       - "Ehron VonAllen": remixers/ehron-vonallen.md
       - "Ela Minus": remixers/ela-minus.md
+      - "Electronic Periodic": remixers/electronic-periodic.md
       - "Ellen Allien": remixers/ellen-allien.md
+      - "Eric Prydz": remixers/eric-prydz.md
       - "Eric Radcliffe": remixers/eric-radcliffe.md
       - "Erol Alkan": remixers/erol-alkan.md
+      - "Essence Of Mind": remixers/essence-of-mind.md
       - "Ewan Pearson": remixers/ewan-pearson.md
+      - "Feindflug": remixers/feindflug.md
       - "Fitness N Hellth": remixers/fitness-n-hellth.md
       - "Flood": remixers/flood.md
       - "FM Radio Gods": remixers/fm-radio-gods.md
       - "Francis Harris": remixers/francis-harris.md
-      - "François Kevorkian": remixers/francois-kevorkian.md
+      - "Fran\u00e7ois Kevorkian": remixers/francois-kevorkian.md
       - "Freemasons": remixers/freemasons.md
       - "Gabe Gurnsey": remixers/gabe-gurnsey.md
       - "Gareth Jones": remixers/gareth-jones.md
@@ -636,12 +712,19 @@ nav:
       - "Grantby": remixers/grantby.md
       - "Gregor Tresher": remixers/gregor-tresher.md
       - "Guido Osorio": remixers/guido-osorio.md
+      - "Gus Gus": remixers/gus-gus.md
       - "Hardfloor": remixers/hardfloor.md
+      - "Headcleanr": remixers/headcleanr.md
+      - "Heartthrob": remixers/heartthrob.md
       - "Henning Baer": remixers/henning-baer.md
+      - "Herv\u00e9": remixers/herve.md
       - "HI-LO": remixers/hi-lo.md
       - "Holger Hiller": remixers/holger-hiller.md
       - "Howie Beno": remixers/howie-beno.md
+      - "H\u00e5kan Lidbo": remixers/hakan-lidbo.md
       - "I Hate Models": remixers/i-hate-models.md
+      - "Implant": remixers/implant.md
+      - "Indira Paganotto": remixers/indira-paganotto.md
       - "Innellea": remixers/innellea.md
       - "ISAN": remixers/isan.md
       - "Ivan Ivan": remixers/ivan-ivan.md
@@ -654,9 +737,10 @@ nav:
       - "Jay": remixers/jay.md
       - "Jedi Knights": remixers/jedi-knights.md
       - "Jeremy Wheatley": remixers/jeremy-wheatley.md
-      - "Jesper Dahlbäck": remixers/jesper-dahlback.md
+      - "Jesper Dahlb\u00e4ck": remixers/jesper-dahlback.md
       - "Jim Sclavunos": remixers/jim-sclavunos.md
       - "Jlin": remixers/jlin.md
+      - "Jody Den Broeder": remixers/jody-den-broeder.md
       - "Joe Harbinson": remixers/joe-harbinson.md
       - "Joe Hardy": remixers/joe-hardy.md
       - "Joebot": remixers/joebot.md
@@ -674,35 +758,45 @@ nav:
       - "Josh Wink": remixers/josh-wink.md
       - "Juan MacLean": remixers/juan-maclean.md
       - "Junkie XL": remixers/junkie-xl.md
-      - "Jónsi": remixers/jonsi.md
+      - "Justin Strauss": remixers/justin-strauss.md
+      - "Justus K\u00f6hncke": remixers/justus-kohncke.md
+      - "J\u00f3nsi": remixers/jonsi.md
+      - "K-Bereit": remixers/k-bereit.md
       - "K10K": remixers/k10k.md
       - "Kangding Ray": remixers/kangding-ray.md
       - "Kap10Kurt": remixers/kap10kurt.md
-      - "Kasper Bjørke": remixers/kasper-bjrke.md
+      - "Kasper Bj\u00f8rke": remixers/kasper-bjrke.md
+      - "Kettel": remixers/kettel.md
       - "Kid 606": remixers/kid-606.md
       - "Kid Moxie": remixers/kid-moxie.md
       - "Kiimi": remixers/kiimi.md
       - "Koen Groeneveld": remixers/koen-groeneveld.md
+      - "Komor Kommando": remixers/komor-kommando.md
       - "Kris Menace": remixers/kris-menace.md
       - "Kurt Uenala": remixers/kurt-uenala.md
+      - "Ladies on Mars": remixers/ladies-on-mars.md
       - "Ladytron": remixers/ladytron.md
       - "Laidback Luke": remixers/laidback-luke.md
       - "Latroit": remixers/latroit.md
       - "Lawrence": remixers/lawrence.md
       - "Lexicon Avenue": remixers/lexicon-avenue.md
+      - "Le\u00e6ther Strip": remixers/lether-strip.md
       - "LFO": remixers/lfo.md
       - "Long Island Sound": remixers/long-island-sound.md
+      - "Ludwig A.F.": remixers/ludwig-a-f.md
       - "Luke Slater": remixers/luke-slater.md
       - "M83": remixers/m83.md
+      - "Mac Quayle": remixers/mac-quayle.md
       - "Machine Head": remixers/machine-head.md
       - "Mad Professor": remixers/mad-professor.md
       - "Magda": remixers/magda.md
       - "Mantra Of Machines": remixers/mantra-of-machines.md
       - "Maps": remixers/maps.md
-      - "Mark "Spike" Stent": remixers/mark-spike-stent.md
+      - "Mark \"Spike\" Stent": remixers/mark-spike-stent.md
       - "Mark Bell": remixers/mark-bell.md
       - "Mark Ellis": remixers/mark-ellis.md
       - "Mark Picchiotti": remixers/mark-picchiotti.md
+      - "Mark Ronson": remixers/mark-ronson.md
       - "Mark Saunders": remixers/mark-saunders.md
       - "Mark Stent": remixers/mark-stent.md
       - "Markus Dravs": remixers/markus-dravs.md
@@ -717,32 +811,41 @@ nav:
       - "Maya Jane Coles": remixers/maya-jane-coles.md
       - "McCracken": remixers/mccracken.md
       - "Metope": remixers/metope.md
+      - "Michael Mayer": remixers/michael-mayer.md
       - "Mike Shinoda": remixers/mike-shinoda.md
       - "Mimi Izumi Kobayashi": remixers/mimi-izumi-kobayashi.md
       - "Minilogue": remixers/minilogue.md
+      - "Misc.": remixers/misc.md
       - "Miss Grit": remixers/miss-grit.md
       - "Monolake": remixers/monolake.md
+      - "Monosurround": remixers/monosurround.md
       - "Morel": remixers/morel.md
       - "MoReVoX": remixers/morevox.md
       - "MOTOR": remixers/motor.md
       - "Motor Bass": remixers/motor-bass.md
       - "MPIA3": remixers/mpia3.md
+      - "MRDTC": remixers/mrdtc.md
       - "Murk": remixers/murk.md
       - "Narcotic Thrust": remixers/narcotic-thrust.md
+      - "Neotek": remixers/neotek.md
+      - "Nick Rhodes": remixers/nick-rhodes.md
       - "Nick Zinner": remixers/nick-zinner.md
       - "Nicole Moudaber": remixers/nicole-moudaber.md
       - "Nik Colk Void": remixers/nik-colk-void.md
       - "Null + Void": remixers/null-void.md
+      - "NZ": remixers/nz.md
+      - "Obsk\u00fcr": remixers/obskur.md
       - "Octagon Man": remixers/octagon-man.md
       - "Oliver Huntemann": remixers/oliver-huntemann.md
       - "One Inch Punch": remixers/one-inch-punch.md
-      - "Onur Özer": remixers/onur-ozer.md
+      - "Onur \u00d6zer": remixers/onur-ozer.md
       - "Owlle": remixers/owlle.md
       - "Pan Sonic": remixers/pan-sonic.md
+      - "Pan/Tone": remixers/pan-tone.md
       - "Pangaea": remixers/pangaea.md
       - "Pantha Du Prince": remixers/pantha-du-prince.md
       - "Parkerlab": remixers/parkerlab.md
-      - "Patrice Bäumel": remixers/patrice-baumel.md
+      - "Patrice B\u00e4umel": remixers/patrice-baumel.md
       - "Paul Freegard": remixers/paul-freegard.md
       - "Paul Kendall": remixers/paul-kendall.md
       - "Paul van Dyk": remixers/paul-van-dyk.md
@@ -761,6 +864,7 @@ nav:
       - "Point Point": remixers/point-point.md
       - "Popof": remixers/popof.md
       - "Portishead": remixers/portishead.md
+      - "Poupp\u00e9e Fabrikk": remixers/pouppee-fabrikk.md
       - "Powder Productions": remixers/powder-productions.md
       - "Pye Corner Audio": remixers/pye-corner-audio.md
       - "Q": remixers/q.md
@@ -770,6 +874,7 @@ nav:
       - "Regis": remixers/regis.md
       - "Renegade Of Noise": remixers/renegade-of-noise.md
       - "Renegade Soundwave": remixers/renegade-soundwave.md
+      - "Rex the Dog": remixers/rex-the-dog.md
       - "Ricardo Villalobos": remixers/ricardo-villalobos.md
       - "Richard Dorfmeister": remixers/richard-dorfmeister.md
       - "Richard Hall": remixers/richard-hall.md
@@ -781,15 +886,20 @@ nav:
       - "Robert Margouleff": remixers/robert-margouleff.md
       - "Robin Saville": remixers/robin-saville.md
       - "Roger Johnson": remixers/roger-johnson.md
+      - "Roger Sanchez": remixers/roger-sanchez.md
       - "Roland Brown": remixers/roland-brown.md
       - "Roland M. Dill": remixers/roland-m-dill.md
       - "Rrose": remixers/rrose.md
       - "RSS": remixers/rss.md
+      - "Sander van Doorn": remixers/sander-van-doorn.md
+      - "Sasha": remixers/sasha.md
       - "Schlammpeitziger": remixers/schlammpeitziger.md
       - "Sean Oliver": remixers/sean-oliver.md
       - "Sebastien Leger": remixers/sebastien-leger.md
       - "Shep Pettibone": remixers/shep-pettibone.md
       - "Shrubbn!!": remixers/shrubbn.md
+      - "Sid LeRock": remixers/sid-lerock.md
+      - "Sie Medway-Smith": remixers/sie-medway-smith.md
       - "SiGNL": remixers/signl.md
       - "Silencer": remixers/silencer.md
       - "Simian Mobile Disco": remixers/simian-mobile-disco.md
@@ -801,6 +911,8 @@ nav:
       - "Solomun": remixers/solomun.md
       - "Speedy J": remixers/speedy-j.md
       - "Spirit Feel": remixers/spirit-feel.md
+      - "Spooky": remixers/spooky.md
+      - "Stargate": remixers/stargate.md
       - "Steez": remixers/steez.md
       - "Stephan Bodzin": remixers/stephan-bodzin.md
       - "Steve Angello": remixers/steve-angello.md
@@ -808,9 +920,11 @@ nav:
       - "Steve Lyon": remixers/steve-lyon.md
       - "Steve Osborne": remixers/steve-osborne.md
       - "Stuart Price": remixers/stuart-price.md
+      - "Subsonic Legacy": remixers/subsonic-legacy.md
       - "Sunken Cages": remixers/sunken-cages.md
       - "Supereal": remixers/supereal.md
       - "T. Raumschmiere": remixers/t-raumschmiere.md
+      - "Technomancer": remixers/technomancer.md
       - "Telex": remixers/telex.md
       - "Terence Fixmer": remixers/terence-fixmer.md
       - "Texas Gentlemen": remixers/texas-gentlemen.md
@@ -820,7 +934,9 @@ nav:
       - "The BRAT": remixers/the-brat.md
       - "The Exaltics": remixers/the-exaltics.md
       - "The Hacker": remixers/the-hacker.md
+      - "The Japanese Popstars": remixers/the-japanese-popstars.md
       - "The Jim Jones Revue": remixers/the-jim-jones-revue.md
+      - "The KLF": remixers/the-klf.md
       - "The Passengerz": remixers/the-passengerz.md
       - "The Third Eye Foundation": remixers/the-third-eye-foundation.md
       - "Thin White Duke": remixers/thin-white-duke.md
@@ -836,17 +952,19 @@ nav:
       - "Tom Furse": remixers/tom-furse.md
       - "Tomcraft": remixers/tomcraft.md
       - "Tony Garcia": remixers/tony-garcia.md
-      - "Trentemøller": remixers/trentemller.md
+      - "Trentem\u00f8ller": remixers/trentemller.md
       - "Troy Pierce": remixers/troy-pierce.md
       - "Truss": remixers/truss.md
       - "Tungsten": remixers/tungsten.md
       - "Turner": remixers/turner.md
       - "Ulrich Schnauss": remixers/ulrich-schnauss.md
       - "Umek": remixers/umek.md
+      - "Underground Resistance": remixers/underground-resistance.md
       - "Underworld": remixers/underworld.md
       - "United": remixers/united.md
       - "UNKLE": remixers/unkle.md
       - "Vera Grace": remixers/vera-grace.md
+      - "Victor Calderone": remixers/victor-calderone.md
       - "Vince Clarke": remixers/vince-clarke.md
       - "Virgil Enzinger": remixers/virgil-enzinger.md
       - "Warpaint": remixers/warpaint.md
@@ -855,8 +973,8 @@ nav:
       - "William Orbit": remixers/william-orbit.md
       - "Wolfgang Voigt": remixers/wolfgang-voigt.md
       - "XOQ": remixers/xoq.md
-      - "Úlfur Eldjárn": remixers/ulfur-eldjarn.md
-      - "Überzone": remixers/uberzone.md
+      - "\u00dalfur Eldj\u00e1rn": remixers/ulfur-eldjarn.md
+      - "\u00dcberzone": remixers/uberzone.md
   - Editing Guide: editing-guide.md
 
 extra_css:

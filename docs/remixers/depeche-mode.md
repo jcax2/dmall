@@ -11,7 +11,7 @@
 - :fontawesome-brands-spotify: [Spotify](https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX){: target="_blank" rel="noopener"}
 - :fontawesome-brands-discord: [Discord](https://discord.com/invite/depechemode){: target="_blank" rel="noopener"}
 
-**41 participations**
+**50 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
@@ -49,6 +49,15 @@
 | [My Joy](../songs/m/my-joy.md) | Slow Slide Mix | 1993 | Alternate name: **12" Mix**; mixed by Steve Lyon and Depeche Mode. |
 | [My Secret Garden](../songs/m/my-secret-garden.md) | Excerpts From | 1982 | No remix credit given; credited to the original producers. Titled **Excerpt From: My Secret Garden** on the original release. |
 | [My Secret Garden](../songs/m/my-secret-garden.md) | Further Excerpts From | 1982 | No remix credit given; credited to the original producers. |
+| [Never Let Me Down Again](../songs/n/never-let-me-down-again.md) | Aggro Mix | 1987 | Uncredited remix, credited here to original producers/mixers David Bascombe and Depeche Mode. |
+| [Never Let Me Down Again](../songs/n/never-let-me-down-again.md) | Split Mix | 1987 | Uncredited remix, credited here to original producers/mixers David Bascombe and Depeche Mode. |
+| [New Life](../songs/n/new-life.md) | Remix | 1981 | Uncredited remix, credited here to original producers Daniel Miller and Depeche Mode. |
+| [Now This Is Fun](../songs/n/now-this-is-fun.md) | Extended Version | 1982 | Uncredited remix, credited here to original producers Daniel Miller and Depeche Mode; **also released as 12-inch Version** |
+| [Oberkorn (It's A Small Town)](../songs/o/oberkorn-its-a-small-town.md) | Development Mix | 1982 | Uncredited remix, credited here to original producers Daniel Miller and Depeche Mode. |
+| [People Are Good](../songs/p/people-are-good.md) | Depeche Mode v SiGNL - The Good People's Mix | 2024 |  |
+| [Pimpf](../songs/p/pimpf.md) | Fpmip | 1987 | **released as “Fpmip”**; uncredited remix, credited here to original producers David Bascombe and Depeche Mode. |
+| [Pleasure Little Treasure](../songs/p/pleasure-little-treasure.md) | Glitter Mix | 1987 |  |
+| [Poison Heart](../songs/p/poison-heart.md) | Tripped Mix | 2017 |  |
 | [Scum](../songs/s/scum.md) | Frenetic Mix | 2017 |  |
 | [See You](../songs/s/see-you.md) | Extended Version | 1982 | No remix credit given; credited to the original producers |
 | [See You](../songs/s/see-you.md) | Single Version | 1982 | No separate mix credit given; credited to the original producers |

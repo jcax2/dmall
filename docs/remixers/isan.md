@@ -1,6 +1,8 @@
 # ISAN
 
-British electronic duo Antony Ryan and Robin Saville on Morr Music.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Goodnight Lovers](../songs/g/goodnight-lovers.md) | Isan Falling Leaf Mix | 2002 |  |
 
 **1 participation**
 

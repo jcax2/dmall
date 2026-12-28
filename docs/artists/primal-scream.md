@@ -1,5 +1,8 @@
 # Primal Scream
 
-**1 songs documented**
+- [Loaded](../songs/l/loaded.md)
+
+**2 songs documented**
 
 - [Loaded](../songs/l/loaded.md)
+- [No Fun](../songs/n/no-fun.md)

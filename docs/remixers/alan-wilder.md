@@ -3,7 +3,7 @@
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Alan_Wilder){: target="_blank" rel="noopener"}
 - :fontawesome-solid-globe: [Official website](https://www.recoil.co.uk){: target="_blank" rel="noopener"}
 
-**23 participations**
+**27 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
@@ -26,6 +26,10 @@
 | [Last Breath](../songs/l/last-breath.md) | Selected Edit | 2010 | Edit made for the Selected compilation; no separate edit credit given, credited to Alan Wilder. |
 | [Luscious Apparatus](../songs/l/luscious-apparatus.md) | Selected Edit | 2010 | Edit made for the Selected compilation; no separate edit credit given, credited to Alan Wilder. |
 | [Missing Piece](../songs/m/missing-piece.md) | Night Dissolves | 1998 | Remix by Wilder and PK (Paul Kendall). |
+| [Prey](../songs/p/prey.md) | Ambient Version (Reduction) | 2007 | From the ambient reduction mix of subHuman on the DVD edition. |
+| [Prey](../songs/p/prey.md) | Reduction | 2007 |  |
+| [Prey](../songs/p/prey.md) | Reduction Edit | 2007 |  |
+| [Prey](../songs/p/prey.md) | Selected Edit | 2010 | Edit prepared for the Selected compilation. |
 | [Stalker](../songs/s/stalker.md) | Punished Mix | 1998 |  |
 | [Stalker](../songs/s/stalker.md) | Punished Mix Edit | 2010 | Edited version of the Punished Mix. |
 | [Strange Hours](../songs/s/strange-hours.md) | Strange Hours '10 | 2010 | New version featuring The Black Ships. |

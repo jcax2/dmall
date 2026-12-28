@@ -9,11 +9,12 @@
 - :fontawesome-brands-x-twitter: [X](https://twitter.com/blindoldfreak){: target="_blank" rel="noopener"}
 - :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@AlessandroCortini){: target="_blank" rel="noopener"}
 
-**1 participation**
+**2 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
 | [Before We Drown](../songs/b/before-we-drown.md) | AC Wet Mix | 2024 | Credited as AC |
+| [People Are Good](../songs/p/people-are-good.md) | AC Fool Mix | 2024 | AC is Alessandro Cortini. |
 
 ## Links
 

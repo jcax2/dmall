@@ -4,7 +4,7 @@
 - [Mute Records](https://mute.com){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/9857-Daniel-Miller){: target="_blank" rel="noopener"}
 
-**43 participations**
+**47 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
@@ -40,6 +40,10 @@
 | [Master And Servant](../songs/m/master-and-servant.md) | Voxless | 1984 | No remix credit given; credited to the original producers. Largely instrumental version. |
 | [My Secret Garden](../songs/m/my-secret-garden.md) | Excerpts From | 1982 | No remix credit given; credited to the original producers. Titled **Excerpt From: My Secret Garden** on the original release. |
 | [My Secret Garden](../songs/m/my-secret-garden.md) | Further Excerpts From | 1982 | No remix credit given; credited to the original producers. |
+| [New Life](../songs/n/new-life.md) | Remix | 1981 | Uncredited remix, credited here to original producers Daniel Miller and Depeche Mode. |
+| [Now This Is Fun](../songs/n/now-this-is-fun.md) | Extended Version | 1982 | Uncredited remix, credited here to original producers Daniel Miller and Depeche Mode; **also released as 12-inch Version** |
+| [Oberkorn (It's A Small Town)](../songs/o/oberkorn-its-a-small-town.md) | Development Mix | 1982 | Uncredited remix, credited here to original producers Daniel Miller and Depeche Mode. |
+| [People Are People](../songs/p/people-are-people.md) | Different Mix | 1984 | Uncredited remix, credited here to original producers/mixers Daniel Miller and Gareth Jones. |
 | [See You](../songs/s/see-you.md) | Extended Version | 1982 | No remix credit given; credited to the original producers |
 | [See You](../songs/s/see-you.md) | Single Version | 1982 | No separate mix credit given; credited to the original producers |
 | [Shake The Disease](../songs/s/shake-the-disease.md) | Fade | 1985 | No remix credit given; credited to the original producers |

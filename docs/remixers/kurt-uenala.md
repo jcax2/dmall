@@ -1,10 +1,14 @@
 # Kurt Uenala
 
-Swiss-American musician and producer, Dave Gahan collaborator and co-writer on Delta Machine and Spirit.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Scum](../songs/s/scum.md) | Frenetic Mix | 2017 |  |
+| [So Much Love](../songs/s/so-much-love.md) | Machine Mix | 2017 |  |
 
-**2 participations**
+**3 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
+| [Poison Heart](../songs/p/poison-heart.md) | Tripped Mix | 2017 |  |
 | [Scum](../songs/s/scum.md) | Frenetic Mix | 2017 |  |
 | [So Much Love](../songs/s/so-much-love.md) | Machine Mix | 2017 |  |

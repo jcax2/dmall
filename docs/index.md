@@ -20,6 +20,9 @@ The starting list and live-performance reference is [Songs — Depeche Mode Live
 - [Songs — K](songs/k.md) — 3 songs, complete
 - [Songs — L](songs/l.md) — 30 songs, complete
 - [Songs — M](songs/m.md) — 26 songs, complete
+- [Songs — N](songs/n.md) — 18 songs, complete
+- [Songs — O](songs/o.md) — 10 songs, complete
+- [Songs — P](songs/p.md) — 20 songs, complete
 - [Songs — R](songs/r.md) — 8 songs, complete
 - [Songs — S](songs/s.md) — 63 songs, complete
 - [Songs — T](songs/t.md) — 36 songs, complete

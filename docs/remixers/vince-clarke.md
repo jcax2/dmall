@@ -10,7 +10,7 @@
 - [Erasure TikTok](https://www.tiktok.com/@erasureinfo){: target="_blank" rel="noopener"}
 - [Erasure YouTube](https://www.youtube.com/erasureinfo){: target="_blank" rel="noopener"}
 
-**4 participations**
+**5 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
@@ -18,6 +18,7 @@
 | [Behind The Wheel](../songs/b/behind-the-wheel.md) | Behind The Wheel 2011 (Mark Picchiotti Re-Edited Vince Clarke Dub) | 2011 | Promotional |
 | [Behind The Wheel](../songs/b/behind-the-wheel.md) | Behind The Wheel 2011 (Mark Picchiotti Re-Edited Vince Clarke Radio Mix) | 2011 | Promotional |
 | [Behind The Wheel](../songs/b/behind-the-wheel.md) | Behind The Wheel 2011 (Vince Clarke Extended Vocal) | 2011 |  |
+| [Once You Say](../songs/o/once-you-say.md) | Vince Clarke Remix | 2016 | **announced as Vince Clark Remix** |
 
 ## Links
 

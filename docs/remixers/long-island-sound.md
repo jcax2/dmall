@@ -1,6 +1,8 @@
 # Long Island Sound
 
-Irish electronic duo known for releases on Signs of Space and a remix of Depeche Mode's My Favourite Stranger.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [My Favourite Stranger](../songs/m/my-favourite-stranger.md) | Long Island Sound Remix | 2023 |  |
 
 **1 participation**
 

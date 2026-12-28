@@ -1,6 +1,8 @@
 # Desert
 
-Remixer credited for the Desert After Hours Dub of I Feel Loved.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [I Feel Loved](../songs/i/i-feel-loved.md) | Desert After Hours Dub | 2001 |  |
 
 **1 participation**
 

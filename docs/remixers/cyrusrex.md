@@ -1,6 +1,8 @@
 # Cyrusrex
 
-American electronic musician who remixed Should Be Higher with DJMREX and Douglas J. McCarthy.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Should Be Higher](../songs/s/should-be-higher.md) | DJMREX Remix | 2013 |  |
 
 **1 participation**
 

@@ -6,7 +6,7 @@
 - :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/garethgeniusjones){: target="_blank" rel="noopener"}
 - :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/garethjonesnoisemaker){: target="_blank" rel="noopener"}
 
-**19 participations**
+**20 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
@@ -22,6 +22,7 @@
 | [Master And Servant](../songs/m/master-and-servant.md) | US 7 Inch Version | 1984 | Alternate name: **Edit**. No remix credit given; credited to the original producers. |
 | [Master And Servant](../songs/m/master-and-servant.md) | Slavery Whip Mix | 1984 | No remix credit given; credited to the original producers. |
 | [Master And Servant](../songs/m/master-and-servant.md) | Voxless | 1984 | No remix credit given; credited to the original producers. Largely instrumental version. |
+| [People Are People](../songs/p/people-are-people.md) | Different Mix | 1984 | Uncredited remix, credited here to original producers/mixers Daniel Miller and Gareth Jones. |
 | [Shake The Disease](../songs/s/shake-the-disease.md) | Fade | 1985 | No remix credit given; credited to the original producers |
 | [Soluble Words (Sublingual Remix)](../songs/s/soluble-words-sublingual-remix.md) | Sublingual Remix | 1999 | Promotional release only |
 | [Somebody](../songs/s/somebody.md) | Remix | 1984 | **Also titled "Single Version"**; no remix credit given, credited to the original producers |

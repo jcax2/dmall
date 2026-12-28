@@ -1,8 +1,8 @@
 ---
 prev_title: "My Secret Garden"
 prev_url: "../my-secret-garden/"
-next_title: "Radio News"
-next_url: "../../r/radio-news/"
+next_title: "Never Let Me Down Again"
+next_url: "../../n/never-let-me-down-again/"
 ---
 ## My Sun
 
@@ -14,4 +14,4 @@ next_url: "../../r/radio-news/"
 
 ---
 
-← Previous song: [My Secret Garden](my-secret-garden.md) · Next song: [Radio News](../r/radio-news.md) →
+← Previous song: [My Secret Garden](my-secret-garden.md) · Next song: [Never Let Me Down Again](../n/never-let-me-down-again.md) →

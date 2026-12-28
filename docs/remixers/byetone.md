@@ -1,6 +1,8 @@
 # Byetone
 
-German electronic musician Olaf Bender, co-founder of Raster-Noton and collaborator of Alva Noto and Frank Bretschneider.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Single Blip](../songs/s/single-blip.md) | Byetone Remix | 2012 |  |
 
 **1 participation**
 

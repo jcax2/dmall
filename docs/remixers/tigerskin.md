@@ -1,6 +1,9 @@
 # Tigerskin
 
-Alias of German producer Alex Krueger known for house and techno productions and remixes for Depeche Mode and others.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [In Chains](../songs/i/in-chains.md) | Tigerskin's No Sleep Alternative Remix | 2011 | Promotional |
+| [In Chains](../songs/i/in-chains.md) | Tigerskin's No Sleep Remix | 2011 |  |
 
 **2 participations**
 

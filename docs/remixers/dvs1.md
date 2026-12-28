@@ -1,6 +1,8 @@
 # DVS1
 
-American techno DJ and producer Zak Khutoretsky, associated with Berghain and the HUSH label.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [Spock](../songs/s/spock.md) | DVS1 Voyage Home Remix | 2011 |  |
 
 **1 participation**
 

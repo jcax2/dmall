@@ -1,6 +1,8 @@
 # Tungsten
 
-Editor credited, with McCracken, for the Extended Instrumental of I Feel Loved.
+| Song | Version | Year | Notes |
+|---|---|---|---|
+| [I Feel Loved](../songs/i/i-feel-loved.md) | Extended Instrumental | 2001 |  |
 
 **1 participation**
 
