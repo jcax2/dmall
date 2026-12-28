@@ -8,11 +8,12 @@
 - :fontawesome-brands-bandcamp: [Bandcamp](https://barryadamson.bandcamp.com/){: target="_blank" rel="noopener"}
 - :fontawesome-brands-x-twitter: [X](https://twitter.com/adamsonbarry){: target="_blank" rel="noopener"}
 
-**1 participation**
+**2 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
 | [Control Freak](../songs/c/control-freak.md) | Barry Adamson Mix | 1997 |  |
+| [Useless](../songs/u/useless.md) | Escape From Wherever: Parts 1 & 2 | 1997 |  |
 
 ## Links
 

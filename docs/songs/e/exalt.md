@@ -1,6 +1,8 @@
 ---
 prev_title: "Everything Counts"
 prev_url: "../everything-counts/"
+next_title: "Fail"
+next_url: "../../f/fail/"
 ---
 
 ## Exalt
@@ -15,4 +17,4 @@ No official remixes are known.
 
 ---
 
-← Previous song: [Everything Counts](everything-counts.md)
+← Previous song: [Everything Counts](everything-counts.md) · Next song: [Fail](../f/fail.md) →

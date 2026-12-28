@@ -5,11 +5,13 @@
 - :fontawesome-brands-facebook: [Facebook](https://facebook.com/sixtoes){: target="_blank" rel="noopener"}
 - :fontawesome-brands-x-twitter: [X](https://x.com/sixtoesmusic){: target="_blank" rel="noopener"}
 
-**1 participation**
+**3 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
 | [Come Back](../songs/c/come-back.md) | SixToes Remix | 2009 |  |
+| [Jezebel (Depeche Mode)](../songs/j/jezebel-depeche-mode.md) | SixToes Remix | 2009 |  |
+| [The Sinner In Me](../songs/t/the-sinner-in-me.md) | SixToes Remix | 2011 |  |
 
 ## Links
 

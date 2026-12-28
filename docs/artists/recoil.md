@@ -14,7 +14,7 @@
 - [Edge To Life](../songs/e/edge-to-life.md)
 - [Electro Blues For Bukka White](../songs/e/electro-blues-for-bukka-white.md)
 
-**13 songs documented**
+**34 songs documented**
 
 - [Allelujah](../songs/a/allelujah.md)
 - [Backslider](../songs/b/backslider.md)
@@ -29,3 +29,24 @@
 - [Dum Dum Girl](../songs/d/dum-dum-girl.md)
 - [Edge To Life](../songs/e/edge-to-life.md)
 - [Electro Blues For Bukka White](../songs/e/electro-blues-for-bukka-white.md)
+- [Faith Healer](../songs/f/faith-healer.md)
+- [Freeze](../songs/f/freeze.md)
+- [Grain](../songs/g/grain.md)
+- [Incubus](../songs/i/incubus.md)
+- [Inheritance](../songs/i/inheritance.md)
+- [Jezebel (Recoil)](../songs/j/jezebel-recoil.md)
+- [Last Breath](../songs/l/last-breath.md)
+- [Last Call For Liquid Courage](../songs/l/last-call-for-liquid-courage.md)
+- [Luscious Apparatus](../songs/l/luscious-apparatus.md)
+- [Missing Piece](../songs/m/missing-piece.md)
+- [Red River Cargo](../songs/r/red-river-cargo.md)
+- [Shunt](../songs/s/shunt.md)
+- [Stalker](../songs/s/stalker.md)
+- [Stone](../songs/s/stone.md)
+- [Strange Hours](../songs/s/strange-hours.md)
+- [Supreme](../songs/s/supreme.md)
+- [The Defector](../songs/t/the-defector.md)
+- [The Killing Ground](../songs/t/the-killing-ground.md)
+- [The Sermon](../songs/t/the-sermon.md)
+- [Vertigen](../songs/v/vertigen.md)
+- [Want](../songs/w/want.md)

@@ -11,7 +11,7 @@
 - :fontawesome-brands-spotify: [Spotify](https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX){: target="_blank" rel="noopener"}
 - :fontawesome-brands-discord: [Discord](https://discord.com/invite/depechemode){: target="_blank" rel="noopener"}
 
-**11 participations**
+**41 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
@@ -26,6 +26,36 @@
 | [Enjoy The Silence](../songs/e/enjoy-the-silence.md) | Single Version | 1990 | No remix credit; credited to the original producers. **Titled "Single Mix" in the US** |
 | [Everything Counts](../songs/e/everything-counts.md) | In Larger Amounts | 1983 | No remix credit; credited to the original producers. **Also titled "Long Version"** |
 | [Everything Counts](../songs/e/everything-counts.md) | Single Version | 1983 | No remix credit; credited to the original producers |
+| [Flexible](../songs/f/flexible.md) | Deportation Mix | 1985 | No remix credit; credited to the original producers. Length unverified. |
+| [Flexible](../songs/f/flexible.md) | Remixed Extended | 1985 | No remix credit; credited to the original producers. Also titled **Flexible (Extended)**. |
+| [Fly On The Windscreen](../songs/f/fly-on-the-windscreen.md) | Death Mix | 1985 | No remix credit; credited to the original producers. |
+| [Fly On The Windscreen](../songs/f/fly-on-the-windscreen.md) | Extended Version | 1985 | No remix credit; credited to the original producers. |
+| [Fly On The Windscreen](../songs/f/fly-on-the-windscreen.md) | Quiet Mix | 1986 | B-side of "Stripped"; no remix credit, credited to the original producers. |
+| [Fools](../songs/f/fools.md) | Bigger | 1983 | Extended version; no remix credit, credited to the original producers. |
+| [Get The Balance Right](../songs/g/get-the-balance-right.md) | Combination Mix | 1983 | No remix credit; credited to the original producers. |
+| [Going Backwards](../songs/g/going-backwards.md) | Radio Edit | 2017 | No remix credit; credited to the original artist/production team. |
+| [I Feel You](../songs/i/i-feel-you.md) | Seven Inch Mix | 1993 | **Also titled "7\" Mix"**; no remix credit, credited to the original producers |
+| [I Sometimes Wish I Was Dead](../songs/i/i-sometimes-wish-i-was-dead.md) | Flexi-Pop Mix | 1981 | **Titled "Sometimes I Wish I Was Dead" on the Flexipop flexi-disc**; no remix credit, credited to the original producers |
+| [In Your Memory](../songs/i/in-your-memory.md) | Slik Mix | 1984 | **Also titled "Slick Mix"**; no remix credit, credited to the original producers |
+| [It's Called A Heart](../songs/i/its-called-a-heart.md) | Extended | 1985 | No remix credit; credited to the original producers |
+| [Just Can't Get Enough](../songs/j/just-cant-get-enough.md) | Schizo Mix | 1981 | No remix credit; credited to the original producers |
+| [Leave In Silence](../songs/l/leave-in-silence.md) | Longer | 1982 | No remix credit given; credited to the original producers. |
+| [Leave In Silence](../songs/l/leave-in-silence.md) | Quieter | 1982 | No remix credit given; credited to the original producers. Minimal reworking of the single version. |
+| [Love In Itself](../songs/l/love-in-itself.md) | Love In Itself 3 | 1983 | No remix credit given; credited to the original producers. |
+| [Love In Itself](../songs/l/love-in-itself.md) | Love In Itself 4 | 1983 | No remix credit given; credited to the original producers. Guitar-heavy lounge reworking, working name **Cocktail**. |
+| [Master And Servant](../songs/m/master-and-servant.md) | US 7 Inch Version | 1984 | Alternate name: **Edit**. No remix credit given; credited to the original producers. |
+| [Master And Servant](../songs/m/master-and-servant.md) | Slavery Whip Mix | 1984 | No remix credit given; credited to the original producers. |
+| [Master And Servant](../songs/m/master-and-servant.md) | Voxless | 1984 | No remix credit given; credited to the original producers. Largely instrumental version. |
+| [My Joy](../songs/m/my-joy.md) | Slow Slide Mix | 1993 | Alternate name: **12" Mix**; mixed by Steve Lyon and Depeche Mode. |
+| [My Secret Garden](../songs/m/my-secret-garden.md) | Excerpts From | 1982 | No remix credit given; credited to the original producers. Titled **Excerpt From: My Secret Garden** on the original release. |
+| [My Secret Garden](../songs/m/my-secret-garden.md) | Further Excerpts From | 1982 | No remix credit given; credited to the original producers. |
+| [Scum](../songs/s/scum.md) | Frenetic Mix | 2017 |  |
+| [See You](../songs/s/see-you.md) | Extended Version | 1982 | No remix credit given; credited to the original producers |
+| [See You](../songs/s/see-you.md) | Single Version | 1982 | No separate mix credit given; credited to the original producers |
+| [Shout](../songs/s/shout.md) | Rio Mix | 1981 | **Also titled "Rio Remix"** |
+| [So Much Love](../songs/s/so-much-love.md) | Machine Mix | 2017 |  |
+| [To Have And To Hold](../songs/t/to-have-and-to-hold.md) | Spanish Taster | 1987 | B-side version with Spanish spoken passage. |
+| [World In My Eyes](../songs/w/world-in-my-eyes.md) | Single Mix | 1990 | **Also titled "7\" Mix" / "7\" Version" / "Single Version" / "Single Edit"**; no remix credit, credited to the original producers. |
 
 ## Links
 

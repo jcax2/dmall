@@ -22,7 +22,7 @@
 - [Europa Hymn](../songs/e/europa-hymn.md)
 - [Exalt](../songs/e/exalt.md)
 
-**21 songs documented**
+**38 songs documented**
 
 - [Aftermaths](../songs/a/aftermaths.md)
 - [All By Themselves](../songs/a/all-by-themselves.md)
@@ -45,3 +45,20 @@
 - [Elk](../songs/e/elk.md)
 - [Europa Hymn](../songs/e/europa-hymn.md)
 - [Exalt](../songs/e/exalt.md)
+- [Gone](../songs/g/gone.md)
+- [I Cast A Lonesome Shadow](../songs/i/i-cast-a-lonesome-shadow.md)
+- [In A Manner Of Speaking](../songs/i/in-a-manner-of-speaking.md)
+- [In My Other World](../songs/i/in-my-other-world.md)
+- [In My Time Of Dying](../songs/i/in-my-time-of-dying.md)
+- [Islet](../songs/i/islet.md)
+- [Kino](../songs/k/kino.md)
+- [Left Hand Luke And The Beggar Boys](../songs/l/left-hand-luke-and-the-beggar-boys.md)
+- [Life Is Strange](../songs/l/life-is-strange.md)
+- [Lost In The Stars](../songs/l/lost-in-the-stars.md)
+- [Loverman](../songs/l/loverman.md)
+- [Man Made Machine](../songs/m/man-made-machine.md)
+- [Motherless Child](../songs/m/motherless-child.md)
+- [Stardust](../songs/s/stardust.md)
+- [Subterraneans](../songs/s/subterraneans.md)
+- [Tiny Girls](../songs/t/tiny-girls.md)
+- [Uni Rec](../songs/u/uni-rec.md)

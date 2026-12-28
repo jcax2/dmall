@@ -8,11 +8,13 @@
 - :fontawesome-brands-x-twitter: [X](https://x.com/djannamiranda){: target="_blank" rel="noopener"}
 - :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/c/annamusic){: target="_blank" rel="noopener"}
 
-**1 participation**
+**3 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
 | [Cross Whisper](../songs/c/cross-whisper.md) | ANNA Remix | 2026 |  |
+| [Howler](../songs/h/howler.md) | ANNA Remix | 2021 |  |
+| [My Cosmos Is Mine](../songs/m/my-cosmos-is-mine.md) | ANNA Remix | 2023 |  |
 
 ## Links
 
