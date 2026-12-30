@@ -1,6 +1,6 @@
 # Mark Stent
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Mark_Stent){: target="_blank" rel="noopener"}
+English mixing engineer known as Spike Stent, known for work with Depeche Mode, Madonna, U2 and Björk.
 
 **7 participations**
 

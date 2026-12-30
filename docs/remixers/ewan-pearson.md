@@ -1,9 +1,6 @@
 # Ewan Pearson
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ewan_Pearson){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.ewanpearson.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/ewanp){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/ewanpearson){: target="_blank" rel="noopener"}
+British producer, remixer and DJ known for his work with Goldfrapp, The Chemical Brothers and Tracey Thorn.
 
 **5 participations**
 
@@ -20,4 +17,3 @@
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ewan_Pearson){: target="_blank" rel="noopener"}
 - :fontawesome-solid-globe: [Official website](https://www.ewanpearson.com){: target="_blank" rel="noopener"}
 - :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/ewanp){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/ewanpearson){: target="_blank" rel="noopener"}

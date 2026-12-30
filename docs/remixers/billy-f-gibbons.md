@@ -1,6 +1,6 @@
 # Billy F Gibbons
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Billy_Gibbons){: target="_blank" rel="noopener"}
+American guitarist and singer of ZZ Top, who remixed Soothe My Soul with producer Joe Hardy.
 
 **1 participation**
 

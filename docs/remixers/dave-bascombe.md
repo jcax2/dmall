@@ -1,6 +1,6 @@
 # Dave Bascombe
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/David_Bascombe){: target="_blank" rel="noopener"}
+British producer and mixer known for co-producing Tears For Fears' The Seeds Of Love and Depeche Mode's Music For The Masses.
 
 **1 participation**
 

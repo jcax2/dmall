@@ -1,6 +1,6 @@
 # Luke Slater
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Luke_Slater){: target="_blank" rel="noopener"}
+British techno producer, also as Planetary Assault Systems, remixer for Depeche Mode.
 
 **2 participations**
 

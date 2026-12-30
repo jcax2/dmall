@@ -1,7 +1,6 @@
 # Mark Bell
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/LFO_(British_band)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/167-Mark-Bell){: target="_blank" rel="noopener"}
+English electronic musician of LFO, known for producing Björk's Homogenic and Depeche Mode's Exciter.
 
 **2 participations**
 
@@ -12,5 +11,4 @@
 
 ## Links
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/LFO_(British_band)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/167-Mark-Bell){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Mark_Bell_(musician)){: target="_blank" rel="noopener"}

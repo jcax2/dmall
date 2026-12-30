@@ -1,6 +1,6 @@
 # Murk
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Murk_(duo)){: target="_blank" rel="noopener"}
+American house production duo of Oscar Gaetan and Ralph Falcon known for remixes for Madonna, Depeche Mode and others.
 
 **3 participations**
 

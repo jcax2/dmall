@@ -1,6 +1,6 @@
 # Tiefschwarz
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Tiefschwarz){: target="_blank" rel="noopener"}
+German electronic duo of Ali and Basti Schwarz known for house productions and remixes for Depeche Mode, Madonna and others.
 
 **3 participations**
 

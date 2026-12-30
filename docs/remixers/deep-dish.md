@@ -1,6 +1,6 @@
 # Deep Dish
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Deep_Dish){: target="_blank" rel="noopener"}
+Washington DC house duo Dubfire and Sharam, remixers for Madonna and Depeche Mode.
 
 **2 participations**
 

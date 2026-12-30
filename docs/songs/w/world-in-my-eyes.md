@@ -21,6 +21,7 @@ next_url: "../wrong/"
 | Oil Tank Mix | Remix | [François Kevorkian](../../remixers/francois-kevorkian.md) | World In My Eyes single | 1990 | 7:29 |  |
 | Oil Tank Mix (CD Edit) | Edit | [François Kevorkian](../../remixers/francois-kevorkian.md) | World In My Eyes CD single | 1990 | 6:53 | Edited version issued on the CD single. |
 | Oil Tank Mix (Long Version) | Remix | [François Kevorkian](../../remixers/francois-kevorkian.md) | Singles Box Set 5 | 2004 | 7:47 | **Also titled "Oil Tank Mix - Long Version"**; longer intro than the original 12-inch version. |
+| Safar Mix | Remix | [Safar](../../remixers/safar.md) | Only When I Lose Myself CD single | 1998 | 8:30 | Remix and additional production by Safar; originally mixed in 1990. |
 | Single Mix | Edit | [Depeche Mode](../../remixers/depeche-mode.md) / [Flood](../../remixers/flood.md) | World In My Eyes single | 1990 | 3:58 | **Also titled "7\" Mix" / "7\" Version" / "Single Version" / "Single Edit"**; no remix credit, credited to the original producers. |
 
 ---

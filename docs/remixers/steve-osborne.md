@@ -1,6 +1,6 @@
 # Steve Osborne
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Steve_Osborne){: target="_blank" rel="noopener"}
+British producer, one half of Perfecto with Paul Oakenfold, producer for U2 and New Order.
 
 **1 participation**
 

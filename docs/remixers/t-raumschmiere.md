@@ -1,13 +1,6 @@
 # T. Raumschmiere
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/T.Raumschmiere){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](http://t.raumschmiere.com/){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/288082){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://t-raumschmiere.bandcamp.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://facebook.com/t.raumschmiere){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/t.raumschmiere/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/traumschmiere){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](http://www.youtube.com/user/MrTRAUMSCHMIERE){: target="_blank" rel="noopener"}
+T.Raumschmiere is German electropunk and techno musician Marco Haas, based in Berlin and founder of the Shitkatapult label in 1997. His albums include Radio Blackout, Blitzkrieg Pop and I Tank U, and he also works in the projects Stormbow and Shrubbn!!.
 
 **3 participations**
 
@@ -20,10 +13,4 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/T.Raumschmiere){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](http://t.raumschmiere.com/){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/288082){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://t-raumschmiere.bandcamp.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://facebook.com/t.raumschmiere){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/t.raumschmiere/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/traumschmiere){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](http://www.youtube.com/user/MrTRAUMSCHMIERE){: target="_blank" rel="noopener"}

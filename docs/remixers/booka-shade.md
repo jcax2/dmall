@@ -1,6 +1,6 @@
 # Booka Shade
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Booka_Shade){: target="_blank" rel="noopener"}
+German electronic duo of Walter Merziger and Arno Kammermeier known for house productions and remixes for Depeche Mode and Moby.
 
 **5 participations**
 

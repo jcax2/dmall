@@ -1,6 +1,6 @@
 # Paul Woolford
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Paul_Woolford){: target="_blank" rel="noopener"}
+British house/techno DJ/producer, also as Special Request.
 
 **1 participation**
 

@@ -1,7 +1,6 @@
 # Alan Wilder
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Alan_Wilder){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.recoil.co.uk){: target="_blank" rel="noopener"}
+Former Depeche Mode member and Recoil founder, producer/remixer for Curve and Nitzer Ebb.
 
 **27 participations**
 
@@ -38,4 +37,3 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Alan_Wilder){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.recoil.co.uk){: target="_blank" rel="noopener"}

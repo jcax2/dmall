@@ -1,10 +1,6 @@
 # Gareth Jones
 
-- :fontawesome-solid-globe: [Official website](http://www.garethjones.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Gareth_Jones_(music_producer)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2719-Gareth-Jones){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/garethgeniusjones){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/garethjonesnoisemaker){: target="_blank" rel="noopener"}
+Producer/engineer for Depeche Mode, Erasure, Wire and Einsturzende Neubauten.
 
 **20 participations**
 
@@ -33,8 +29,4 @@
 
 ## Links
 
-- :fontawesome-solid-globe: [Official website](http://www.garethjones.com){: target="_blank" rel="noopener"}
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Gareth_Jones_(music_producer)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2719-Gareth-Jones){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/garethgeniusjones){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/garethjonesnoisemaker){: target="_blank" rel="noopener"}

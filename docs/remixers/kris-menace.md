@@ -1,6 +1,6 @@
 # Kris Menace
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Kris_Menace){: target="_blank" rel="noopener"}
+German producer Christophe Hoeffel, collaborator with Alan Braxe and Fred Falke.
 
 **1 participation**
 

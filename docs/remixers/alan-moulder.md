@@ -1,7 +1,6 @@
 # Alan Moulder
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Alan_Moulder){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.alanmoulder.com/music){: target="_blank" rel="noopener"}
+British producer and mixer known for his work with My Bloody Valentine, The Smashing Pumpkins, Nine Inch Nails and Depeche Mode.
 
 **3 participations**
 

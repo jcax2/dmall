@@ -1,13 +1,12 @@
 # Tim Simenon
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Bomb_the_Bass){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2730-Tim-Simenon){: target="_blank" rel="noopener"}
+English producer known as Bomb The Bass and for producing Depeche Mode's Ultra and work with Massive Attack.
 
 **7 participations**
 
 | Song | Version | Year | Notes |
 |---|---|---|---|
-| [Barrel Of A Gun](../songs/b/barrel-of-a-gun.md) | Edit | 1997 | Promotional; no remix credit, credited to the original producer |
+| [Barrel Of A Gun](../songs/b/barrel-of-a-gun.md) | Edit | 1997 | Promotional; **also titled "Radio Version"** on the UK promotional CD RCDBONG25; no remix credit, credited to the original producer |
 | [Enjoy The Silence](../songs/e/enjoy-the-silence.md) | The Quad: Final Mix | 1990 | Four-part mix |
 | [Everything Counts](../songs/e/everything-counts.md) | Bomb The Bass Mix | 1989 | **Also titled "Tim Simenon / Mark Saunders Remix"** |
 | [It's No Good](../songs/i/its-no-good.md) | Radio Edit | 1997 | **Also titled "Radio Version"**; no remix credit, credited to the original producer |
@@ -17,5 +16,4 @@
 
 ## Links
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Bomb_the_Bass){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2730-Tim-Simenon){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Tim_Simenon){: target="_blank" rel="noopener"}

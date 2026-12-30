@@ -1,6 +1,6 @@
 # Architect
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Daniel_Myer){: target="_blank" rel="noopener"}
+Alias of German electronic musician Daniel Myer, founder of Haujobb and collaborator with Recoil's Alan Wilder.
 
 **3 participations**
 

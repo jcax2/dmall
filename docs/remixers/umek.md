@@ -1,6 +1,6 @@
 # Umek
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Umek){: target="_blank" rel="noopener"}
+Slovenian DJ and producer known for techno productions and remixes for Depeche Mode and others.
 
 **1 participation**
 

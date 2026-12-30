@@ -1,6 +1,6 @@
 # Matthew Herbert
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Matthew_Herbert){: target="_blank" rel="noopener"}
+British electronic producer, also as Doctor Rockit and Radio Boy, collaborator with Bjork and Roisin Murphy.
 
 **1 participation**
 

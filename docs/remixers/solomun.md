@@ -1,6 +1,6 @@
 # Solomun
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Solomun){: target="_blank" rel="noopener"}
+Bosnian-German house DJ/producer Mladen Solomun, founder of Diynamic.
 
 **3 participations**
 

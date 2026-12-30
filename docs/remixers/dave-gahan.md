@@ -1,6 +1,6 @@
 # Dave Gahan
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Dave_Gahan){: target="_blank" rel="noopener"}
+Depeche Mode lead singer, solo artist and collaborator with Soulsavers and Kurt Uenala.
 
 **1 participation**
 

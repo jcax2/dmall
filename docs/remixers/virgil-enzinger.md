@@ -1,9 +1,6 @@
 # Virgil Enzinger
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/132231-Virgil-Enzinger){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.virgilenzinger.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/virgil_enzinger/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://icntrl.bandcamp.com/){: target="_blank" rel="noopener"}
+Virgil Enzinger is an Austrian techno producer, live act and DJ from Salzburg, also recording as Primal Plant and founder of the I.CNTRL and U.CNTRL labels. He released on CLR, Planet Rhythm and Nachtstrom, and made the VX project with DJ Xavier Morel.
 
 **1 participation**
 
@@ -14,6 +11,3 @@
 ## Links
 
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/132231-Virgil-Enzinger){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.virgilenzinger.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/virgil_enzinger/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://icntrl.bandcamp.com/){: target="_blank" rel="noopener"}

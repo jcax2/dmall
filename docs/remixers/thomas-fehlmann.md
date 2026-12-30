@@ -1,6 +1,6 @@
 # Thomas Fehlmann
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Thomas_Fehlmann){: target="_blank" rel="noopener"}
+Swiss electronic producer, member of The Orb and Sun Electric.
 
 **3 participations**
 

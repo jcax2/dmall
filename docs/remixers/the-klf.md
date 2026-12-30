@@ -1,6 +1,6 @@
 # The KLF
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/The_KLF){: target="_blank" rel="noopener"}
+British electronic duo of Bill Drummond and Jimmy Cauty, also known as the Justified Ancients of Mu Mu and The Timelords.
 
 **1 participation**
 

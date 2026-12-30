@@ -1,6 +1,6 @@
 # Chris Liebing
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Chris_Liebing){: target="_blank" rel="noopener"}
+German techno DJ/producer, founder of CLR, collaborator with Ralf Hildenbeutel and Speedy J.
 
 **6 participations**
 

@@ -1,15 +1,6 @@
 # Depeche Mode
 
-- :fontawesome-solid-globe: [Official website](https://depechemode.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Depeche_Mode){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2725){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://instagram.com/depechemode){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/depechemode){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://twitter.com/depechemode){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@DepecheMode){: target="_blank" rel="noopener"}
-- :fontawesome-brands-tiktok: [TikTok](https://www.tiktok.com/@depechemode){: target="_blank" rel="noopener"}
-- :fontawesome-brands-spotify: [Spotify](https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX){: target="_blank" rel="noopener"}
-- :fontawesome-brands-discord: [Discord](https://discord.com/invite/depechemode){: target="_blank" rel="noopener"}
+English electronic band formed in Basildon in 1980, produced by Daniel Miller, Flood and others.
 
 **50 participations**
 
@@ -68,13 +59,4 @@
 
 ## Links
 
-- :fontawesome-solid-globe: [Official website](https://depechemode.com){: target="_blank" rel="noopener"}
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Depeche_Mode){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2725){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://instagram.com/depechemode){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/depechemode){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://twitter.com/depechemode){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@DepecheMode){: target="_blank" rel="noopener"}
-- :fontawesome-brands-tiktok: [TikTok](https://www.tiktok.com/@depechemode){: target="_blank" rel="noopener"}
-- :fontawesome-brands-spotify: [Spotify](https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX){: target="_blank" rel="noopener"}
-- :fontawesome-brands-discord: [Discord](https://discord.com/invite/depechemode){: target="_blank" rel="noopener"}

@@ -1,6 +1,6 @@
 # Caspa
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Caspa_(musician)){: target="_blank" rel="noopener"}
+English dubstep producer Gary McCann, founder of Dub Police and known for his collaborations with Rusko.
 
 **1 participation**
 

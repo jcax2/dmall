@@ -1,6 +1,6 @@
 # Thrash
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Kris_Weston){: target="_blank" rel="noopener"}
+British producer Kris Weston, former member of The Orb with Alex Paterson.
 
 **2 participations**
 

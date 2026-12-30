@@ -1,6 +1,6 @@
 # Josh Gabriel
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Gabriel_%26_Dresden){: target="_blank" rel="noopener"}
+American DJ and producer, one half of Gabriel & Dresden, known for trance remixes for Depeche Mode and others.
 
 **2 participations**
 

@@ -1,6 +1,6 @@
 # Mark 'Spike' Stent
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Mark_Stent){: target="_blank" rel="noopener"}
+British mix engineer for Depeche Mode, Madonna, U2 and Oasis.
 
 **2 participations**
 

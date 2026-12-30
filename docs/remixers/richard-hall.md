@@ -1,6 +1,6 @@
 # Richard Hall
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Moby){: target="_blank" rel="noopener"}
+Real name of American electronic musician Moby, remixer for Recoil as Barracuda.
 
 **1 participation**
 

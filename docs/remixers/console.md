@@ -1,6 +1,6 @@
 # Console
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Console_(musician)){: target="_blank" rel="noopener"}
+German electronic project of Martin Gretschmann of The Notwist.
 
 **1 participation**
 

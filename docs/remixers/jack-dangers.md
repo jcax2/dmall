@@ -1,6 +1,6 @@
 # Jack Dangers
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Jack_Dangers){: target="_blank" rel="noopener"}
+English electronic musician, primary member of Meat Beat Manifesto and remixer for David Bowie, Nine Inch Nails and Depeche Mode.
 
 **1 participation**
 

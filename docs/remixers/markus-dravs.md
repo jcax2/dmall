@@ -1,6 +1,6 @@
 # Markus Dravs
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Markus_Dravs){: target="_blank" rel="noopener"}
+English producer and mixer known for work with Brian Eno, Arcade Fire, Coldplay and Depeche Mode remixes.
 
 **1 participation**
 

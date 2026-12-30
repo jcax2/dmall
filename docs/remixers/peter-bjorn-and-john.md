@@ -1,6 +1,6 @@
 # Peter Bjorn And John
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Peter_Bjorn_and_John){: target="_blank" rel="noopener"}
+Swedish indie trio Peter Moren, Bjorn Yttling and John Eriksson.
 
 **1 participation**
 

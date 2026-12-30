@@ -1,9 +1,6 @@
 # Robert Margouleff
 
-- :fontawesome-solid-globe: [Official website](https://www.margouleff.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Robert_Margouleff){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/57946){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/robertmargouleff){: target="_blank" rel="noopener"}
+Robert Margouleff is an American producer, engineer and electronic-music pioneer who, with Malcolm Cecil in Tonto's Expanding Head Band, programmed synthesizers for Stevie Wonder's classic 1970s albums including Innervisions. He also produced Devo's Freedom of Choice (1980).
 
 **5 participations**
 
@@ -17,7 +14,5 @@
 
 ## Links
 
-- :fontawesome-solid-globe: [Official website](https://www.margouleff.com/){: target="_blank" rel="noopener"}
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Robert_Margouleff){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/57946){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/robertmargouleff){: target="_blank" rel="noopener"}

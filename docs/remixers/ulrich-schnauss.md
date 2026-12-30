@@ -1,6 +1,6 @@
 # Ulrich Schnauss
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ulrich_Schnauss){: target="_blank" rel="noopener"}
+German electronic musician and former Tangerine Dream member, known for shoegaze-influenced solo albums and remixes for Depeche Mode and Mojave 3.
 
 **1 participation**
 

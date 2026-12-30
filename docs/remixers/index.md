@@ -30,7 +30,7 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 | [Antony Ryan](antony-ryan.md) | 1 |
 | [Apoptygma Berzerk](apoptygma-berzerk.md) | 1 |
 | [Architect](architect.md) | 3 |
-| [Atom™](atomtm.md) | 2 |
+| [Atom™](atomtm.md) | 3 |
 | [Audion](audion.md) | 2 |
 | [Autolux](autolux.md) | 1 |
 | [Barber](barber.md) | 1 |
@@ -139,6 +139,7 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 | [Flood](flood.md) | 10 |
 | [FM Radio Gods](fm-radio-gods.md) | 1 |
 | [Francis Harris](francis-harris.md) | 1 |
+| [Frankie Knuckles](frankie-knuckles.md) | 2 |
 | [François Kevorkian](francois-kevorkian.md) | 22 |
 | [Freemasons](freemasons.md) | 3 |
 | [Gabe Gurnsey](gabe-gurnsey.md) | 1 |
@@ -329,12 +330,13 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 | [Roland M. Dill](roland-m-dill.md) | 3 |
 | [Rrose](rrose.md) | 1 |
 | [RSS](rss.md) | 1 |
+| [Safar](safar.md) | 1 |
 | [Sander van Doorn](sander-van-doorn.md) | 1 |
 | [Sasha](sasha.md) | 8 |
 | [Schlammpeitziger](schlammpeitziger.md) | 1 |
 | [Sean Oliver](sean-oliver.md) | 1 |
 | [Sebastien Leger](sebastien-leger.md) | 1 |
-| [Shep Pettibone](shep-pettibone.md) | 2 |
+| [Shep Pettibone](shep-pettibone.md) | 3 |
 | [Shrubbn!!](shrubbn.md) | 3 |
 | [Sid LeRock](sid-lerock.md) | 1 |
 | [Sie Medway-Smith](sie-medway-smith.md) | 2 |
@@ -377,7 +379,7 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 | [The KLF](the-klf.md) | 1 |
 | [The Passengerz](the-passengerz.md) | 1 |
 | [The Third Eye Foundation](the-third-eye-foundation.md) | 1 |
-| [Thin White Duke](thin-white-duke.md) | 1 |
+| [Thin White Duke](thin-white-duke.md) | 2 |
 | [Thomas Brinkmann](thomas-brinkmann.md) | 1 |
 | [Thomas Fehlmann](thomas-fehlmann.md) | 3 |
 | [Thrash](thrash.md) | 2 |
@@ -390,7 +392,7 @@ Alphabetical index of remixers, including aliases, so every name can be found ei
 | [Tom Furse](tom-furse.md) | 2 |
 | [Tomcraft](tomcraft.md) | 2 |
 | [Tony Garcia](tony-garcia.md) | 2 |
-| [Trentemøller](trentemller.md) | 3 |
+| [Trentemøller](trentemller.md) | 4 |
 | [Troy Pierce](troy-pierce.md) | 2 |
 | [Truss](truss.md) | 1 |
 | [Tungsten](tungsten.md) | 1 |

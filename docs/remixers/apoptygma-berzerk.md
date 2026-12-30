@@ -1,6 +1,6 @@
 # Apoptygma Berzerk
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Apoptygma_Berzerk){: target="_blank" rel="noopener"}
+Norwegian futurepop project of Stephan Groth, known for collaborations and remixes across the EBM and synthpop scenes.
 
 **1 participation**
 

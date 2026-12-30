@@ -1,10 +1,6 @@
 # Stephan Bodzin
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Stephan_Bodzin){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://stephanbodzin.de){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/49243){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/stephanbodzin){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/StephanBodzinOfficial){: target="_blank" rel="noopener"}
+German techno producer, collaborator with Marc Romboy and Oliver Huntemann.
 
 **2 participations**
 
@@ -16,7 +12,4 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Stephan_Bodzin){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://stephanbodzin.de){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/49243){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/stephanbodzin){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/StephanBodzinOfficial){: target="_blank" rel="noopener"}
+-  [Official site](https://stephanbodzin.de){: target="_blank" rel="noopener"}

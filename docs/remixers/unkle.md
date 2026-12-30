@@ -1,6 +1,6 @@
 # UNKLE
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/UNKLE){: target="_blank" rel="noopener"}
+English electronic project led by James Lavelle, known for Psyence Fiction and remixes for Depeche Mode, Radiohead and others.
 
 **4 participations**
 

@@ -1,6 +1,6 @@
 # Simian Mobile Disco
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Simian_Mobile_Disco){: target="_blank" rel="noopener"}
+English electronic duo of James Ford and Jas Shaw, known for the albums Attack Decay Sustain Release and Whorl.
 
 **2 participations**
 

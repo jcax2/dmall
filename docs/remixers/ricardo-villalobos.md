@@ -1,7 +1,6 @@
 # Ricardo Villalobos
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ricardo_Villalobos){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/3057-Ricardo-Villalobos){: target="_blank" rel="noopener"}
+Chilean-born German DJ and producer, a central figure of minimal techno and microhouse known for Alcachofa and Fizheuer Zieheuer.
 
 **1 participation**
 

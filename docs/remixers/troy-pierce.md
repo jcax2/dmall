@@ -1,9 +1,6 @@
 # Troy Pierce
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/Troy+Pierce){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/troypierce){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/troypiercemusic){: target="_blank" rel="noopener"}
-- :fontawesome-brands-soundcloud: [SoundCloud](https://soundcloud.com/troypierce){: target="_blank" rel="noopener"}
+Troy Pierce is an American minimal-techno DJ and producer from Indiana, associated with Berlin and Richie Hawtin's Minus label. He co-founded Items & Things with Magda and Marc Houle, played with them as Run Stop Restore, and also records as Louderbach.
 
 **2 participations**
 
@@ -14,7 +11,4 @@
 
 ## Links
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/Troy+Pierce){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/troypierce){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/troypiercemusic){: target="_blank" rel="noopener"}
-- :fontawesome-brands-soundcloud: [SoundCloud](https://soundcloud.com/troypierce){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/202075){: target="_blank" rel="noopener"}

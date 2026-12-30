@@ -1,7 +1,6 @@
 # Christian Eigner
 
-- :fontawesome-solid-globe: [Official website](http://www.christian-eigner.com/){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/376579-Christian-Eigner){: target="_blank" rel="noopener"}
+Christian Eigner is an Austrian drummer and composer who has been Depeche Mode's touring drummer since 1997 and a studio and songwriting collaborator of Dave Gahan. He also plays in Compact Space with Daryl Bamonte and Florian Kraemmer and released the solo album Recovery (2005).
 
 **1 participation**
 
@@ -11,5 +10,5 @@
 
 ## Links
 
-- :fontawesome-solid-globe: [Official website](http://www.christian-eigner.com/){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](http://www.christianeigner.com/){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/376579-Christian-Eigner){: target="_blank" rel="noopener"}

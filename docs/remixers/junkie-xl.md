@@ -1,12 +1,6 @@
 # Junkie XL
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Tom_Holkenborg){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://tomholkenborg.com/biography){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/5911-Junkie-XL){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://instagram.com/junkie_xl/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://twitter.com/junkie_xl){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/junkiexl){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/user/junkiexlofficial){: target="_blank" rel="noopener"}
+Junkie XL is an alias of Dutch composer, producer and DJ Tom Holkenborg, who first found fame with big-beat albums and his 2002 remix of Elvis Presley's 'A Little Less Conversation'. He later became a film composer, scoring Mad Max: Fury Road, Deadpool, Tomb Raider and Furiosa, and has collaborated with Hans Zimmer, Tiësto and Robert Smith.
 
 **2 participations**
 
@@ -18,9 +12,5 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Tom_Holkenborg){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://tomholkenborg.com/biography){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/5911-Junkie-XL){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://instagram.com/junkie_xl/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://twitter.com/junkie_xl){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/junkiexl){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/user/junkiexlofficial){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://tomholkenborg.com/){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/5911){: target="_blank" rel="noopener"}

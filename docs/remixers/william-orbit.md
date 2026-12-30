@@ -1,6 +1,6 @@
 # William Orbit
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/William_Orbit){: target="_blank" rel="noopener"}
+British producer and musician, member of Torch Song and Bassomatic, known for producing Madonna's Ray Of Light.
 
 **2 participations**
 

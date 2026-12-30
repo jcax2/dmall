@@ -1,6 +1,6 @@
 # Adrian Sherwood
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Adrian_Sherwood){: target="_blank" rel="noopener"}
+English dub producer and founder of On-U Sound, known for work with African Head Charge, Tackhead and Depeche Mode.
 
 **5 participations**
 

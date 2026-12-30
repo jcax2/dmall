@@ -1,6 +1,6 @@
 # Martin L. Gore
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Martin_Gore){: target="_blank" rel="noopener"}
+English songwriter and founding member of Depeche Mode, also recording solo and as VCMG with Vince Clarke.
 
 **1 participation**
 

@@ -1,7 +1,6 @@
 # Jacques Lu Cont
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/41389){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/stuartpriceofficial){: target="_blank" rel="noopener"}
+Alias of English producer Stuart Price, known for work with Madonna, The Killers, Pet Shop Boys and Depeche Mode.
 
 **4 participations**
 
@@ -14,5 +13,4 @@
 
 ## Links
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/41389){: target="_blank" rel="noopener"}
 - :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/stuartpriceofficial){: target="_blank" rel="noopener"}

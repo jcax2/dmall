@@ -1,6 +1,6 @@
 # Daniel Avery
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Daniel_Avery){: target="_blank" rel="noopener"}
+English electronic producer and DJ known for the albums Drone Logic and Song For Alpha and his fabric residency.
 
 **1 participation**
 

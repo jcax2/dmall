@@ -1,7 +1,6 @@
 # Steve Fitzmaurice
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Steve_Fitzmaurice){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/43356-Steve-Fitzmaurice){: target="_blank" rel="noopener"}
+Irish mixer and producer known for his work with Depeche Mode, U2, Sam Smith and Ian Brown.
 
 **3 participations**
 

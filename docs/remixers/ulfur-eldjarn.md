@@ -1,6 +1,6 @@
 # Úlfur Eldjárn
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/%C3%9Alfur_Eldj%C3%A1rn){: target="_blank" rel="noopener"}
+Icelandic composer and musician, former member of Apparat Organ Quartet, known for his film and television scores.
 
 **1 participation**
 

@@ -1,11 +1,6 @@
 # Chris Avantgarde
 
-- :fontawesome-solid-globe: [Official website](https://www.chrisavantgarde.com/){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2193174-Chris-Avantgarde){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/chrisavantgarde/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/chrisavantgarde){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/chrisavantgarde/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@chrisavantgarde){: target="_blank" rel="noopener"}
+Chris Avantgarde is German producer, DJ and composer Christian Vornweg, based in London, who founded the VNTGRD label in 2014 and later the Hyperreal imprint. He has collaborated with Anyma on 'Consciousness', 'Eternity' and 'Simulation', with Kevin de Vries on 'Killa', and with Adam Beyer on 'Desolate Lands'.
 
 **2 participations**
 
@@ -17,8 +12,4 @@
 ## Links
 
 - :fontawesome-solid-globe: [Official website](https://www.chrisavantgarde.com/){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2193174-Chris-Avantgarde){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/chrisavantgarde/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/chrisavantgarde){: target="_blank" rel="noopener"}
 - :fontawesome-brands-x-twitter: [X](https://x.com/chrisavantgarde/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@chrisavantgarde){: target="_blank" rel="noopener"}

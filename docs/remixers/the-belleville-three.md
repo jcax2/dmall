@@ -1,6 +1,6 @@
 # The Belleville Three
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Belleville_Three){: target="_blank" rel="noopener"}
+Detroit techno pioneers Juan Atkins, Derrick May and Kevin Saunderson.
 
 **2 participations**
 

@@ -1,6 +1,6 @@
 # Pearson Sound
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Pearson_Sound){: target="_blank" rel="noopener"}
+British electronic producer David Kennedy, co-founder of the Hessle Audio label and formerly known as Ramadanman.
 
 **2 participations**
 

@@ -1,6 +1,6 @@
 # Josh Wink
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Josh_Wink){: target="_blank" rel="noopener"}
+American techno/house DJ/producer, founder of Ovum Recordings.
 
 **1 participation**
 

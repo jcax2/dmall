@@ -1,12 +1,6 @@
 # Jlin
 
-- :fontawesome-solid-globe: [Official website](https://jlintheinnovator.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Jlin){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2540938-Jlin){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://jlin.bandcamp.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/jlin_p){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/jlintheinnovator){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/jlin_p){: target="_blank" rel="noopener"}
+Jlin is American electronic musician Jerrilynn Patton from Gary, Indiana, a Planet Mu artist working between footwork and IDM on albums including Dark Energy (2015), Black Origami (2017) and Akoma (2024). She has collaborated with Björk, Philip Glass, Kronos Quartet and Third Coast Percussion.
 
 **1 participation**
 
@@ -16,10 +10,7 @@
 
 ## Links
 
-- :fontawesome-solid-globe: [Official website](https://jlintheinnovator.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Jlin){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](http://en.wikipedia.org/wiki/Jlin){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2540938-Jlin){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://jlin.bandcamp.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/jlin_p){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/jlintheinnovator){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/jlin_p){: target="_blank" rel="noopener"}
+- :fontawesome-brands-bandcamp: [Bandcamp](https://jlin.bandcamp.com/music){: target="_blank" rel="noopener"}
+- :fontawesome-brands-soundcloud: [SoundCloud](https://soundcloud.com/jlinnarlei){: target="_blank" rel="noopener"}

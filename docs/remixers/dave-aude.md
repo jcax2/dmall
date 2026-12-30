@@ -1,6 +1,6 @@
 # Dave Audé
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Dave_Aud%C3%A9){: target="_blank" rel="noopener"}
+American DJ, producer and remixer known for a record number of Billboard Dance Club Songs number ones and remixes for Madonna, Beyoncé and Depeche Mode.
 
 **2 participations**
 

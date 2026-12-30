@@ -1,6 +1,6 @@
 # The BRAT
 
-- :fontawesome-solid-globe: [Official website](https://www.bratproductions.com/){: target="_blank" rel="noopener"}
+American remix production outfit known for promotional radio edits and remixes for Depeche Mode and other pop artists.
 
 **4 participations**
 

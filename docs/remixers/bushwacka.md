@@ -1,8 +1,6 @@
 # Bushwacka
 
-- :fontawesome-solid-globe: [Official website](https://bushwacka.live/){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/4507-Bushwacka!){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/bushwacka){: target="_blank" rel="noopener"}
+Bushwacka! is an alias of British tech-house and breakbeat DJ and producer Matthew Benjamin, who also records as Just Be. He is one half of Layo & Bushwacka! with Layo Paskin, the duo associated with London club The End.
 
 **5 participations**
 
@@ -18,4 +16,3 @@
 
 - :fontawesome-solid-globe: [Official website](https://bushwacka.live/){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/4507-Bushwacka!){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/bushwacka){: target="_blank" rel="noopener"}

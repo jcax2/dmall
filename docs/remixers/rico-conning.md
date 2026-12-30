@@ -1,8 +1,6 @@
 # Rico Conning
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Rico_Conning){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/20978){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://ricoc.bandcamp.com){: target="_blank" rel="noopener"}
+English producer, engineer and guitarist of The Lines and Torch Song, who mixed and produced for Depeche Mode, Erasure, Coil, Swans, Wire and Laibach at Guerilla Studios.
 
 **6 participations**
 
@@ -19,4 +17,3 @@
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Rico_Conning){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/20978){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://ricoc.bandcamp.com){: target="_blank" rel="noopener"}

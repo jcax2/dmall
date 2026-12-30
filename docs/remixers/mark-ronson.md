@@ -1,6 +1,6 @@
 # Mark Ronson
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Mark_Ronson){: target="_blank" rel="noopener"}
+British-American producer and DJ known for collaborations with Amy Winehouse, Bruno Mars, Andrew Wyatt and Lady Gaga.
 
 **1 participation**
 

@@ -1,6 +1,6 @@
 # Daniel Hunt
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Daniel_Hunt){: target="_blank" rel="noopener"}
+English musician, founder of Ladytron, known for productions and remixes for Christina Aguilera and Depeche Mode.
 
 **2 participations**
 

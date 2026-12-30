@@ -1,6 +1,6 @@
 # Pangaea
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Pangaea_(musician)){: target="_blank" rel="noopener"}
+English bass music producer Kevin McAuley, co-founder of Hessle Audio with Ben UFO and Pearson Sound.
 
 **1 participation**
 

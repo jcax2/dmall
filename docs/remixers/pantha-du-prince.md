@@ -1,6 +1,6 @@
 # Pantha Du Prince
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Pantha_Du_Prince){: target="_blank" rel="noopener"}
+German producer Hendrik Weber, known for minimal techno on Dial and Rough Trade and collaborations with The Bell Laboratory.
 
 **2 participations**
 

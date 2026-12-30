@@ -1,6 +1,6 @@
 # The Hacker
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/The_Hacker_(musician)){: target="_blank" rel="noopener"}
+French electro producer Michel Amato, known for his collaborations with Miss Kittin and his Zone label.
 
 **2 participations**
 

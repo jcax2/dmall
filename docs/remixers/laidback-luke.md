@@ -1,6 +1,6 @@
 # Laidback Luke
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Laidback_Luke){: target="_blank" rel="noopener"}
+Dutch DJ/producer Lucas van Scheppingen, founder of Mixmash Records.
 
 **1 participation**
 

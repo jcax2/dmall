@@ -1,6 +1,6 @@
 # Nick Rhodes
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Nick_Rhodes){: target="_blank" rel="noopener"}
+English keyboardist and producer, founding member of Duran Duran, also known for Arcadia and The Devils with Stephen Duffy.
 
 **1 participation**
 

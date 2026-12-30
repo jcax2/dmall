@@ -1,6 +1,6 @@
 # Ivan Ivan
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/45037-Ivan-Ivan){: target="_blank" rel="noopener"}
+American remixer known for 1980s dance mixes for Depeche Mode and other synth-pop acts.
 
 **4 participations**
 

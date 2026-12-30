@@ -1,6 +1,6 @@
 # Jesper Dahlbäck
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Jesper_Dahlbäck){: target="_blank" rel="noopener"}
+Swedish techno producer, also known as The Persuader and Lenk, frequent collaborator with Tiga including co-production of Tiga's Sexor.
 
 **2 participations**
 

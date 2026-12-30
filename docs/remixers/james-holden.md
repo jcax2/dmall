@@ -1,6 +1,6 @@
 # James Holden
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/James_Holden_(producer)){: target="_blank" rel="noopener"}
+English electronic musician and founder of Border Community, known for The Idiots Are Winning and remixes for Depeche Mode, Radiohead and New Order.
 
 **2 participations**
 

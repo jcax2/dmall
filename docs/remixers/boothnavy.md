@@ -1,8 +1,6 @@
 # boothnavy
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/205843-Boothnavy){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://analogcraftsman.bandcamp.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/analogcraftsman/){: target="_blank" rel="noopener"}
+boothnavy is an alias of producer, engineer and musician Tony Norton, credited with the 'Murmuration Remix' of Martin Gore, Cliff Damavandi and Johnnie Lee's 'Cross Whisper' on Mute. Norton also founded Analog Craftsman, a maker of large-format modular synthesizers, in 2012.
 
 **1 participation**
 
@@ -12,6 +10,4 @@
 
 ## Links
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/205843-Boothnavy){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://analogcraftsman.bandcamp.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/analogcraftsman/){: target="_blank" rel="noopener"}
+-  [Official website (Analog Craftsman)](https://analogcraftsman.com/){: target="_blank" rel="noopener"}

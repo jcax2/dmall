@@ -1,7 +1,6 @@
 # Regis
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Regis_(musician)){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/regis.dns){: target="_blank" rel="noopener"}
+English techno producer Karl O'Connor, co-founder of Downwards and British Murder Boys with Surgeon.
 
 **2 participations**
 

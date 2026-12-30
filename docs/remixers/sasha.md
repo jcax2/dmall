@@ -1,6 +1,6 @@
 # Sasha
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Sasha_(dj)){: target="_blank" rel="noopener"}
+British DJ and producer Alexander Coe, known for collaborations with John Digweed and Charlie May (Spooky) and remixes for Depeche Mode and Madonna.
 
 **8 participations**
 

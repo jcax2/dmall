@@ -1,6 +1,6 @@
 # Null + Void
 
-- :fontawesome-brands-bandcamp: [Bandcamp](https://nullandvoid.bandcamp.com/album/cryosleep){: target="_blank" rel="noopener"}
+Alias of producer Kurt Uenala, known for the album Cryosleep featuring Dave Gahan and for his work with Depeche Mode.
 
 **3 participations**
 

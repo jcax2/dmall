@@ -1,6 +1,6 @@
 # Cicada
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Cicada_(band)){: target="_blank" rel="noopener"}
+English electronic group led by Aaron Gilbert, known for the singles The Things You Say and Cut Right Through.
 
 **2 participations**
 

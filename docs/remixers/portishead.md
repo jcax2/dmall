@@ -1,6 +1,6 @@
 # Portishead
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Portishead_(band)){: target="_blank" rel="noopener"}
+English trip-hop band of Beth Gibbons, Geoff Barrow and Adrian Utley, known for Dummy and remixes for Depeche Mode and others.
 
 **2 participations**
 

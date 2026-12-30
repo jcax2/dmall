@@ -1,6 +1,6 @@
 # Ralf Hildenbeutel
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ralf_Hildenbeutel){: target="_blank" rel="noopener"}
+German producer, collaborator with Sven Vath, Chris Liebing and Earth Nation.
 
 **2 participations**
 

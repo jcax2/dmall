@@ -1,6 +1,6 @@
 # Autolux
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Autolux){: target="_blank" rel="noopener"}
+American alternative rock band from Los Angeles, produced by T Bone Burnett and known for the album Future Perfect.
 
 **1 participation**
 

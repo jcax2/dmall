@@ -1,6 +1,6 @@
 # Alex Metric
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Alex_Metric){: target="_blank" rel="noopener"}
+British DJ and producer Alex Drury, known for remixes for Depeche Mode, Phoenix and Gorillaz and for work with Silk City.
 
 **2 participations**
 

@@ -1,6 +1,6 @@
 # Richie Hawtin
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Richie_Hawtin){: target="_blank" rel="noopener"}
+Canadian electronic musician and DJ, also known as Plastikman, founder of the Minus label.
 
 **1 participation**
 

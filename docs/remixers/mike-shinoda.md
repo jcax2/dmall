@@ -1,12 +1,6 @@
 # Mike Shinoda
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Mike_Shinoda){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.mikeshinoda.com){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/86301-Mike-Shinoda){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/m_shinoda){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/mikeshinoda){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/mikeshinoda){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@officialMikeShinoda){: target="_blank" rel="noopener"}
+Mike Shinoda is an American rapper, singer and producer, co-founder, co-lead vocalist and primary songwriter-producer of Linkin Park. He also records solo and as Fort Minor, and co-founded Machine Shop Records.
 
 **1 participation**
 
@@ -17,9 +11,5 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Mike_Shinoda){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.mikeshinoda.com){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://mikeshinoda.com/){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/86301-Mike-Shinoda){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/m_shinoda){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/mikeshinoda){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/mikeshinoda){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@officialMikeShinoda){: target="_blank" rel="noopener"}

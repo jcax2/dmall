@@ -1,6 +1,6 @@
 # Robag Wruhme
 
-- :fontawesome-solid-globe: [Official website](https://robagwruhme.com/bio){: target="_blank" rel="noopener"}
+German producer Gabor Schablitzki, formerly of Wighnomy Brothers, known for releases on Kompakt, Pampa and Freude am Tanzen.
 
 **2 participations**
 

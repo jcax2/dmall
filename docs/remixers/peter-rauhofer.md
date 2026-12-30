@@ -1,6 +1,6 @@
 # Peter Rauhofer
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Peter_Rauhofer){: target="_blank" rel="noopener"}
+Austrian-American DJ and producer, also known as Club 69, known for club remixes for Madonna, Cher and Depeche Mode.
 
 **4 participations**
 

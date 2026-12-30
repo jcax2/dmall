@@ -1,6 +1,6 @@
 # Ralphi Rosario
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ralphi_Rosario){: target="_blank" rel="noopener"}
+American DJ and producer known for house music and remixes for Madonna, Depeche Mode's Dave Gahan and others.
 
 **7 participations**
 

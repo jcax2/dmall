@@ -1,9 +1,6 @@
 # SixToes
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/903078-SixToes){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://sixtoes.bandcamp.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://facebook.com/sixtoes){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/sixtoesmusic){: target="_blank" rel="noopener"}
+English band known for collaborations with Dave Gahan and remixes for Depeche Mode.
 
 **4 participations**
 
@@ -18,5 +15,3 @@
 
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/903078-SixToes){: target="_blank" rel="noopener"}
 - :fontawesome-brands-bandcamp: [Bandcamp](https://sixtoes.bandcamp.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://facebook.com/sixtoes){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/sixtoesmusic){: target="_blank" rel="noopener"}

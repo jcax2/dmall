@@ -1,10 +1,6 @@
 # One Inch Punch
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/One_Inch_Punch_(band)){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://justinwarfield.bandcamp.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/justinwarfield){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/justinwarfieldofficial){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/justinwarfield){: target="_blank" rel="noopener"}
+One Inch Punch was an American alternative duo from Los Angeles consisting of Justin Warfield and Gianni Garofalo, formerly of Justin Warfield Supernaut, active in 1995–1997. Their only album was Tao of the One Inch Punch (1996), and Warfield later formed She Wants Revenge.
 
 **2 participations**
 
@@ -15,8 +11,4 @@
 
 ## Links
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/One_Inch_Punch_(band)){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://justinwarfield.bandcamp.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/justinwarfield){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/justinwarfieldofficial){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/justinwarfield){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/One_Inch_Punch){: target="_blank" rel="noopener"}

@@ -1,6 +1,6 @@
 # Blawan
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Blawan){: target="_blank" rel="noopener"}
+British techno producer Jamie Roberts, one half of Karenn with Pariah.
 
 **2 participations**
 

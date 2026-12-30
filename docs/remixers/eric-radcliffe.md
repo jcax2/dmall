@@ -1,7 +1,6 @@
 # Eric Radcliffe
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Eric_Radcliffe){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/36687-Eric-Radcliffe){: target="_blank" rel="noopener"}
+English engineer and producer, owner of Blackwing Studios, known for early work with Depeche Mode, Yazoo and Fad Gadget.
 
 **1 participation**
 

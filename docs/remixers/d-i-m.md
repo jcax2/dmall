@@ -1,8 +1,6 @@
 # D.I.M.
 
-| Song | Version | Year | Notes |
-|---|---|---|---|
-| [Wrong](../songs/w/wrong.md) | D.I.M. Vs Boys Noize Remix | 2009 |  |
+German electronic producer Andreas Meid, associated with Boysnoize Records.
 
 **1 participation**
 

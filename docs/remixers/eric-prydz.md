@@ -1,6 +1,6 @@
 # Eric Prydz
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Eric_Prydz){: target="_blank" rel="noopener"}
+Swedish DJ and producer, also recording as Pryda and Cirez D, known for Call on Me and remixes for Depeche Mode and Pink Floyd.
 
 **2 participations**
 

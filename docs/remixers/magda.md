@@ -1,6 +1,6 @@
 # Magda
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Magda_(DJ)){: target="_blank" rel="noopener"}
+Polish-American techno DJ and producer Magdalena Chojnacka, associated with Richie Hawtin's Minus label.
 
 **1 participation**
 

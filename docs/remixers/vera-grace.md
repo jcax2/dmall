@@ -1,9 +1,6 @@
 # Vera Grace
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/5388612-Vera-Grace){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/veragraceb){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/veragraceb/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://veragrace.bandcamp.com){: target="_blank" rel="noopener"}
+Vera Grace is a Dutch techno DJ and producer based in Amsterdam and a graduate of the Conservatorium van Amsterdam. Her releases include the debut album INFERNVM (2023) on Deestricted and the Manipulation EP on Sacred Court, and she co-runs the Werkstatt event series at Radion with Semmus.
 
 **1 participation**
 
@@ -13,7 +10,5 @@
 
 ## Links
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/5388612-Vera-Grace){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/veragraceb){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/veragraceb/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://veragrace.bandcamp.com){: target="_blank" rel="noopener"}
+- :fontawesome-brands-bandcamp: [Bandcamp](https://veragrace.bandcamp.com/music){: target="_blank" rel="noopener"}
+- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/veragraceb/){: target="_blank" rel="noopener"}

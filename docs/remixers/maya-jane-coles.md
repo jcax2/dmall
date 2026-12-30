@@ -1,6 +1,6 @@
 # Maya Jane Coles
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Maya_Jane_Coles){: target="_blank" rel="noopener"}
+British house/techno DJ/producer, also as Nocturnal Sunshine.
 
 **1 participation**
 

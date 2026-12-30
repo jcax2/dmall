@@ -1,6 +1,6 @@
 # Motor Bass
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Motorbass){: target="_blank" rel="noopener"}
+French house project of Philippe Zdar and Étienne de Crécy, known for remixes for Depeche Mode and others.
 
 **1 participation**
 

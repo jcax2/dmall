@@ -1,6 +1,6 @@
 # Tim Palmer
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Tim_Palmer_(record_producer)){: target="_blank" rel="noopener"}
+English producer and mixer known for mixing Pearl Jam's Ten and producing The Mission, Tears For Fears and David Bowie's Tin Machine.
 
 **2 participations**
 

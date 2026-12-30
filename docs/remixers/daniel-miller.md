@@ -1,8 +1,6 @@
 # Daniel Miller
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Daniel_Miller_(music_producer)){: target="_blank" rel="noopener"}
-- [Mute Records](https://mute.com){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/9857-Daniel-Miller){: target="_blank" rel="noopener"}
+Mute Records founder and producer for Depeche Mode, Wire and Silicon Teens.
 
 **47 participations**
 
@@ -59,5 +57,3 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Daniel_Miller_(music_producer)){: target="_blank" rel="noopener"}
-- [Mute Records](https://mute.com){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/9857-Daniel-Miller){: target="_blank" rel="noopener"}

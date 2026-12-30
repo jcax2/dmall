@@ -1,6 +1,6 @@
 # Freemasons
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Freemasons_(band)){: target="_blank" rel="noopener"}
+British house production duo James Wiltshire and Russell Small, remixers for Beyonce and Kylie Minogue.
 
 **3 participations**
 

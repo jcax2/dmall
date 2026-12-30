@@ -1,6 +1,6 @@
 # Kangding Ray
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Kangding_Ray){: target="_blank" rel="noopener"}
+French electronic producer David Letellier on Raster-Noton, remixer for Martin Gore.
 
 **1 participation**
 

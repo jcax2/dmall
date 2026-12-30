@@ -1,6 +1,6 @@
 # Renegade Soundwave
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Renegade_Soundwave){: target="_blank" rel="noopener"}
+English electronic group known for In Dub and remixes for Depeche Mode and others.
 
 **1 participation**
 

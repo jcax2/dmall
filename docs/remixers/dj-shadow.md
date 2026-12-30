@@ -1,6 +1,6 @@
 # DJ Shadow
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/DJ_Shadow){: target="_blank" rel="noopener"}
+American producer Josh Davis, known for Endtroducing..... and collaborations with Cut Chemist, Run the Jewels and Depeche Mode.
 
 **1 participation**
 

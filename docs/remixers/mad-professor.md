@@ -1,6 +1,6 @@
 # Mad Professor
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](http://en.wikipedia.org/wiki/Mad_Professor){: target="_blank" rel="noopener"}
+British dub producer Neil Fraser, founder of Ariwa and collaborator of Lee "Scratch" Perry, Massive Attack and Jah Shaka.
 
 **1 participation**
 

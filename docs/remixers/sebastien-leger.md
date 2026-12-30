@@ -1,9 +1,6 @@
 # Sebastien Leger
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/S%C3%A9bastien_L%C3%A9ger){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.sebastienleger.net){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/sebastien_leger/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/sebastienleger){: target="_blank" rel="noopener"}
+Sébastien Léger is a French house DJ and producer and founder of the Mistakes Music and Lost Miracle labels. Known for tracks such as 'Hit Girl', 'Hypnotized' and 'Aqualight', he has remixed artists including Justin Timberlake, Groove Armada, Kylie Minogue and Armand van Helden.
 
 **1 participation**
 
@@ -14,6 +11,5 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/S%C3%A9bastien_L%C3%A9ger){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.sebastienleger.net){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/sebastien_leger/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/sebastienleger){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://sebastien-leger.com/){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/3780){: target="_blank" rel="noopener"}

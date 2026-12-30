@@ -1,6 +1,6 @@
 # Digitalism
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Digitalism_(band)){: target="_blank" rel="noopener"}
+German electronic duo of Jens Moelle and İsmail Tüfekçi known for remixes for Depeche Mode, The White Stripes and others.
 
 **3 participations**
 

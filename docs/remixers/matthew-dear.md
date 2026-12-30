@@ -1,6 +1,6 @@
 # Matthew Dear
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Matthew_Dear){: target="_blank" rel="noopener"}
+American electronic producer, also as Audion, co-founder of Ghostly International.
 
 **2 participations**
 

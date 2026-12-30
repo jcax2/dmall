@@ -1,6 +1,6 @@
 # Minilogue
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Minilogue){: target="_blank" rel="noopener"}
+Swedish electronic duo of Sebastian Mullaert and Marcus Henriksson known for techno productions and remixes for Depeche Mode and others.
 
 **1 participation**
 

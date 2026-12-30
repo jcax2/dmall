@@ -1,6 +1,6 @@
 # Ladytron
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ladytron){: target="_blank" rel="noopener"}
+English electronic band known for albums including 604 and Witching Hour and remixes for Depeche Mode and Christina Aguilera.
 
 **2 participations**
 

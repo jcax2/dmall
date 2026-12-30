@@ -1,9 +1,6 @@
 # Alva Noto
 
-- :fontawesome-solid-globe: [Official website](https://alvanoto.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Carsten_Nicolai){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/3823){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@AlvaNotoOfficial){: target="_blank" rel="noopener"}
+German electronic musician Carsten Nicolai, founder of Raster-Noton and collaborator with Ryuichi Sakamoto and Martin Gore.
 
 **3 participations**
 
@@ -18,4 +15,3 @@
 - :fontawesome-solid-globe: [Official website](https://alvanoto.com/){: target="_blank" rel="noopener"}
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Carsten_Nicolai){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/3823){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@AlvaNotoOfficial){: target="_blank" rel="noopener"}

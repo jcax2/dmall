@@ -1,6 +1,6 @@
 # Alter Ego
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/1291-Alter-Ego?subFilter=Compilations&superFilter=Releases){: target="_blank" rel="noopener"}
+German techno duo of Roman Flügel and Jörn Elling Wuttke, also recording as Acid Jesus and Sensorama.
 
 **2 participations**
 

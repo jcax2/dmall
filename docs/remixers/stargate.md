@@ -1,6 +1,6 @@
 # Stargate
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/StarGate_(production_team)){: target="_blank" rel="noopener"}
+Norwegian production team of Tor Erik Hermansen and Mikkel Eriksen, known for hits with Beyoncé, Rihanna and Katy Perry.
 
 **1 participation**
 

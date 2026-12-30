@@ -1,6 +1,6 @@
 # Skream
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Skream){: target="_blank" rel="noopener"}
+English producer Oliver Jones, early dubstep architect and member of Magnetic Man with Benga and Artwork.
 
 **3 participations**
 

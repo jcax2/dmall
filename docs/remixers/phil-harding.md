@@ -1,8 +1,6 @@
 # Phil Harding
 
-- :fontawesome-solid-globe: [Official website](https://philhardingmusic.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Phil_Harding_(producer)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/26839-Phil-Harding){: target="_blank" rel="noopener"}
+English producer, engineer and remixer of the PWL Hit Factory, known for his remix partnership with Ian Curnow for artists including Depeche Mode, Erasure, Pet Shop Boys and Kylie Minogue.
 
 **5 participations**
 
@@ -16,6 +14,4 @@
 
 ## Links
 
-- :fontawesome-solid-globe: [Official website](https://philhardingmusic.com/){: target="_blank" rel="noopener"}
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Phil_Harding_(producer)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/26839-Phil-Harding){: target="_blank" rel="noopener"}

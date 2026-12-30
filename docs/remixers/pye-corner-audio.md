@@ -1,11 +1,6 @@
 # Pye Corner Audio
 
-- :fontawesome-solid-globe: [Official website](https://pyecorneraudio.wordpress.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Pye_Corner_Audio){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2232791-Pye-Corner-Audio){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://pyecorneraudio.bandcamp.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/dystopian_vectors){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/pyecorneraudio){: target="_blank" rel="noopener"}
+Pye Corner Audio is the hauntology and electronic project of British musician Martin Jenkins, releasing mainly on Ghost Box Records. His albums include Sleep Games (2012), Stasis (2016), Hollow Earth (2019) and Entangled Routes (2021), and he also records as The Head Technician and The House in the Woods.
 
 **1 participation**
 
@@ -15,9 +10,6 @@
 
 ## Links
 
-- :fontawesome-solid-globe: [Official website](https://pyecorneraudio.wordpress.com){: target="_blank" rel="noopener"}
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Pye_Corner_Audio){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://pyecorneraudio.wordpress.com/){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/2232791-Pye-Corner-Audio){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://pyecorneraudio.bandcamp.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/dystopian_vectors){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/pyecorneraudio){: target="_blank" rel="noopener"}

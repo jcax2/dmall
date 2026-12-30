@@ -1,7 +1,6 @@
 # Mark Saunders
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Mark_Saunders_(music_producer)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.marksaunders.com/){: target="_blank" rel="noopener"}
+English producer, mixer and engineer known for work with The Cure, Erasure, Tricky, Neneh Cherry and Bomb The Bass.
 
 **3 participations**
 
@@ -13,5 +12,4 @@
 
 ## Links
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Mark_Saunders_(music_producer)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.marksaunders.com/){: target="_blank" rel="noopener"}
+- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Mark_Saunders_(record_producer)){: target="_blank" rel="noopener"}

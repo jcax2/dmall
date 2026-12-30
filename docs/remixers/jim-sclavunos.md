@@ -1,6 +1,6 @@
 # Jim Sclavunos
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Jim_Sclavunos){: target="_blank" rel="noopener"}
+American drummer and producer, member of Nick Cave and the Bad Seeds and Grinderman.
 
 **1 participation**
 

@@ -1,6 +1,6 @@
 # Carl Craig
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Carl_Craig){: target="_blank" rel="noopener"}
+Detroit techno pioneer and founder of Planet E Communications, known for his work as Paperclip People and Innerzone Orchestra.
 
 **1 participation**
 

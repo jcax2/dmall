@@ -1,8 +1,6 @@
 # Steve Lyon
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Steve_Lyon_(producer)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.steve-lyon.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/stevelyonmusicproducer/){: target="_blank" rel="noopener"}
+Producer/engineer for Depeche Mode, Recoil, The Cure and Siouxsie And The Banshees.
 
 **5 participations**
 
@@ -17,5 +15,3 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Steve_Lyon_(producer)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.steve-lyon.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/stevelyonmusicproducer/){: target="_blank" rel="noopener"}

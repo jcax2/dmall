@@ -1,11 +1,6 @@
 # I Hate Models
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/I_Hate_Models){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/5176527-I-Hate-Models){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/ihatemodels1/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/ihatemodel/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://disco-inferno.bandcamp.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@ihatemodels1){: target="_blank" rel="noopener"}
+I Hate Models is French techno producer and DJ Guillaume Labadie, known for an industrial techno and EBM-influenced sound and a masked public persona. His releases include the Warehouse Memories EP (2016) and the album L'Âge des métamorphoses (2019), and he founded the Disco Inferno label in 2021.
 
 **1 participation**
 
@@ -17,7 +12,4 @@
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/I_Hate_Models){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/5176527-I-Hate-Models){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/ihatemodels1/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/ihatemodel/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://disco-inferno.bandcamp.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@ihatemodels1){: target="_blank" rel="noopener"}
+- :fontawesome-brands-soundcloud: [SoundCloud](https://soundcloud.com/ihatemodels){: target="_blank" rel="noopener"}

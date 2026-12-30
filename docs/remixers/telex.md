@@ -1,9 +1,6 @@
 # Telex
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Telex_(band)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/9221){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://thisistelex.bandcamp.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/this_is_telex){: target="_blank" rel="noopener"}
+Telex are a Belgian synth-pop group formed in Brussels in 1978 by Marc Moulin, Dan Lacksman and Michel Moers, best known for 'Moskow Diskow' and representing Belgium at Eurovision 1980 with 'Euro-Vision'. Sparks' Ron and Russell Mael wrote lyrics for their album Sex (1981).
 
 **3 participations**
 
@@ -17,5 +14,3 @@
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Telex_(band)){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/9221){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://thisistelex.bandcamp.com){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/this_is_telex){: target="_blank" rel="noopener"}

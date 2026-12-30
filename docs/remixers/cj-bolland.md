@@ -1,6 +1,6 @@
 # CJ Bolland
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/C.J._Bolland){: target="_blank" rel="noopener"}
+English-Belgian techno producer Christian Jay Bolland, an early R&S Records signing and prolific remixer of Orbital, Moby and The Prodigy.
 
 **3 participations**
 

@@ -1,6 +1,6 @@
 # Gus Gus
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/GusGus){: target="_blank" rel="noopener"}
+Icelandic electronic collective from Reykjavík, known for members including Biggi Veira and Daníel Ágúst and remixes for Depeche Mode and Björk.
 
 **2 participations**
 

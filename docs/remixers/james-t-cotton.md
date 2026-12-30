@@ -1,6 +1,6 @@
 # James T. Cotton
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Dabrye){: target="_blank" rel="noopener"}
+Alias of American electronic musician Tadd Mullinix, also known as Dabrye, known for remixes for Depeche Mode and others.
 
 **1 participation**
 

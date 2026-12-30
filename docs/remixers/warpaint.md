@@ -1,13 +1,6 @@
 # Warpaint
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Warpaint_(band)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.warpaintwarpaint.com/){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/1460776-Warpaint){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/warpaint/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/warpaintwarpaint){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://twitter.com/_warpaint){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@WarpaintOfficial){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://warpaint.bandcamp.com/){: target="_blank" rel="noopener"}
+Warpaint are a Los Angeles indie and dream-pop band formed in 2004 by Emily Kokal, Theresa Wayman, Jenny Lee Lindberg and drummer Stella Mozgawa. Their albums on Rough Trade include The Fool (2010), Warpaint (2014), Heads Up (2016) and Radiate Like This (2022).
 
 **1 participation**
 
@@ -20,8 +13,3 @@
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Warpaint_(band)){: target="_blank" rel="noopener"}
 - :fontawesome-solid-globe: [Official website](https://www.warpaintwarpaint.com/){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/1460776-Warpaint){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/warpaint/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/warpaintwarpaint){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://twitter.com/_warpaint){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@WarpaintOfficial){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://warpaint.bandcamp.com/){: target="_blank" rel="noopener"}

@@ -1,6 +1,6 @@
 # Turner
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/4622){: target="_blank" rel="noopener"}
+Turner is an alias of Polish-born, Frankfurt-raised producer Paul Kominek, who also records as Pawel. He co-founded Dial Records with Lawrence and Carsten Jost, released Turner albums on Ladomat 2000 including A Pack of Lies (2002) and Slow Abuse (2005), and later founded the Orphanear label.
 
 **1 participation**
 
@@ -10,4 +10,4 @@
 
 ## Links
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/4622){: target="_blank" rel="noopener"}
+-  [Wikipedia (German)](https://de.wikipedia.org/wiki/Paul_Kominek){: target="_blank" rel="noopener"}

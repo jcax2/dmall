@@ -1,13 +1,6 @@
 # Ellen Allien
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ellen_Allien){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.ellenallien.de/){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/4281-Ellen-Allien){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/ellen.allien/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/EllenAllien/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://ellenallien.bandcamp.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/ellenallien){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@EllenAllienTV){: target="_blank" rel="noopener"}
+Ellen Allien is Berlin-based German electronic musician and producer Ellen Fraatz, founder of the BPitch Control and UFO Inc. labels. Her albums include Stadtkind, Berlinette and Thrills, and she runs the We Are Not Alone events in Berlin.
 
 **1 participation**
 
@@ -18,10 +11,5 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ellen_Allien){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.ellenallien.de/){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://www.ellenallien.de/music){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/4281-Ellen-Allien){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/ellen.allien/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/EllenAllien/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://ellenallien.bandcamp.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/ellenallien){: target="_blank" rel="noopener"}
-- :fontawesome-brands-youtube: [YouTube](https://www.youtube.com/@EllenAllienTV){: target="_blank" rel="noopener"}

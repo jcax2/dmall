@@ -1,10 +1,6 @@
 # Innellea
 
-- :fontawesome-solid-globe: [Official website](https://www.innellea.com/){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/4860874-Innellea){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/innellea){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/innellea){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://innellea.bandcamp.com){: target="_blank" rel="noopener"}
+Innellea is German melodic techno producer and DJ Michael Miethig from Munich, originally a duo with Daniel Miethig until 2019, releasing on Afterlife, Diynamic and TAU. His album The Belonging appeared in 2024, and he has collaborated with Kevin de Vries, Colyn and Braev.
 
 **1 participation**
 
@@ -14,8 +10,5 @@
 
 ## Links
 
-- :fontawesome-solid-globe: [Official website](https://www.innellea.com/){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://www.innellea.com/tour-dates){: target="_blank" rel="noopener"}
 - :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/4860874-Innellea){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/innellea){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/innellea){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://innellea.bandcamp.com){: target="_blank" rel="noopener"}

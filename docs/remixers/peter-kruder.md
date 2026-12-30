@@ -1,6 +1,6 @@
 # Peter Kruder
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Peter_Kruder){: target="_blank" rel="noopener"}
+Austrian producer, one half of Kruder & Dorfmeister and member of Peace Orchestra and Voom:Voom.
 
 **2 participations**
 

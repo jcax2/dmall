@@ -1,6 +1,6 @@
 # Catalan FC
 
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/5950){: target="_blank" rel="noopener"}
+French house producer Lionel Catalan, known for Respect Is Burning and collaborations with Sven Love.
 
 **1 participation**
 

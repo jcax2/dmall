@@ -1,6 +1,6 @@
 # Joebot
 
-- [AllMusic](https://www.allmusic.com/artist/joe-joebot-harbinson-mn0002714142){: target="_blank" rel="noopener"}
+American producer Joe Harbinson, remixer for Depeche Mode.
 
 **3 participations**
 
@@ -12,4 +12,4 @@
 
 ## Links
 
-- [AllMusic](https://www.allmusic.com/artist/joe-joebot-harbinson-mn0002714142){: target="_blank" rel="noopener"}
+-  [AllMusic](https://www.allmusic.com/artist/joe-joebot-harbinson-mn0002714142){: target="_blank" rel="noopener"}

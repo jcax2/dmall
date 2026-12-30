@@ -1,6 +1,6 @@
 # Butch Vig
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Butch_Vig){: target="_blank" rel="noopener"}
+American producer and Garbage drummer known for producing Nirvana, Smashing Pumpkins and remixing Depeche Mode.
 
 **2 participations**
 

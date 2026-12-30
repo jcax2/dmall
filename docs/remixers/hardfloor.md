@@ -1,6 +1,6 @@
 # Hardfloor
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Hardfloor){: target="_blank" rel="noopener"}
+German acid techno duo of Oliver Bondzio and Ramon Zenker known for remixes for Depeche Mode, New Order and others.
 
 **2 participations**
 

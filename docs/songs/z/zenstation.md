@@ -9,6 +9,7 @@ prev_url: "../zaat/"
 | Version | Type | Remixer | Release | Year | Length | Notes |
 |---|---|---|---|---|---|---|
 | Single Version | Studio | — | Freelove single | 2001 | 6:24 | Instrumental B-side. |
+| Atom's Stereonerd Remix | Remix | [Atom™](../../remixers/atomtm.md) | Freelove CD single, CDBong32 | 2001 | 5:39 | Remix by Atom™ (Uwe Schmidt). |
 
 ---
 

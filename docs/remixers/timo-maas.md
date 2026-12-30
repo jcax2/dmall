@@ -1,8 +1,6 @@
 # Timo Maas
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Timo_Maas){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/timo.maas/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://timomaas.bandcamp.com){: target="_blank" rel="noopener"}
+German DJ and producer known for collaborations with Martin Buttrich and remixes for Depeche Mode, Madonna and Muse.
 
 **3 participations**
 
@@ -15,5 +13,3 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Timo_Maas){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/timo.maas/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://timomaas.bandcamp.com){: target="_blank" rel="noopener"}

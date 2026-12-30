@@ -1,6 +1,6 @@
 # Philippe Zdar
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Philippe_Zdar){: target="_blank" rel="noopener"}
+French producer, one half of Cassius and Motorbass, known for work with Phoenix, Kanye West and Depeche Mode remixes.
 
 **1 participation**
 

@@ -1,9 +1,6 @@
 # James Ford
 
-- :fontawesome-solid-globe: [Official website](https://www.jamesellisford.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/James_Ford_(musician)){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/290084){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/james_ellis_ford){: target="_blank" rel="noopener"}
+British producer and musician, member of Simian Mobile Disco and producer for Arctic Monkeys, Florence + The Machine and Depeche Mode.
 
 **2 participations**
 

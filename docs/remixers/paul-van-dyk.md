@@ -1,6 +1,6 @@
 # Paul van Dyk
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Paul_van_Dyk){: target="_blank" rel="noopener"}
+German trance DJ and producer, founder of Vandit, known for For An Angel and remixes for Depeche Mode, Madonna and U2.
 
 **6 participations**
 

@@ -1,6 +1,6 @@
 # Air
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Air_(French_band)){: target="_blank" rel="noopener"}
+French electronic duo Nicolas Godin and Jean-Benoit Dunckel, known for Moon Safari and collaborations with Beck and Charlotte Gainsbourg.
 
 **1 participation**
 

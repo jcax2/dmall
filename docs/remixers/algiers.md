@@ -1,6 +1,6 @@
 # Algiers
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Algiers_(band)){: target="_blank" rel="noopener"}
+American experimental rock band from Atlanta, known for blending post-punk, gospel and industrial influences.
 
 **2 participations**
 

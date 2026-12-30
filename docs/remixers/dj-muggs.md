@@ -1,6 +1,6 @@
 # DJ Muggs
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/DJ_Muggs){: target="_blank" rel="noopener"}
+Cypress Hill producer/DJ Lawrence Muggerud, collaborator with Soul Assassins and GZA.
 
 **1 participation**
 

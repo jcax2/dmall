@@ -1,12 +1,6 @@
 # Erol Alkan
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Erol_Alkan){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.erolalkan.co.uk/){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/117051-Erol-Alkan){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/erolalkan/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/erolalkan/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://erolalkan.bandcamp.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/erolalkan){: target="_blank" rel="noopener"}
+Erol Alkan is an English DJ and producer from London, founder of the Phantasy label in 2007 and of the Trash club night, and one half of Beyond the Wizards Sleeve with Richard Norris. He has produced and remixed for Hot Chip, Franz Ferdinand, Justice, Metronomy and Tame Impala.
 
 **2 participations**
 
@@ -18,9 +12,4 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Erol_Alkan){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](https://www.erolalkan.co.uk/){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/117051-Erol-Alkan){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/erolalkan/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/erolalkan/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://erolalkan.bandcamp.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://x.com/erolalkan){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/117051){: target="_blank" rel="noopener"}

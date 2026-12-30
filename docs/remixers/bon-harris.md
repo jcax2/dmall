@@ -1,7 +1,6 @@
 # Bon Harris
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Bon_Harris){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/58909){: target="_blank" rel="noopener"}
+English composer and producer, founding member of Nitzer Ebb, and collaborator with Depeche Mode, Marilyn Manson, The Smashing Pumpkins and Billy Corgan.
 
 **1 participation**
 

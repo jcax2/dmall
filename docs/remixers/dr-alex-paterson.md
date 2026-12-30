@@ -1,6 +1,6 @@
 # Dr. Alex Paterson
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Alex_Paterson){: target="_blank" rel="noopener"}
+Co-founder of The Orb with Jimmy Cauty and Thomas Fehlmann.
 
 **2 participations**
 

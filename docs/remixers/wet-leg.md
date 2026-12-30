@@ -1,6 +1,6 @@
 # Wet Leg
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Wet_Leg){: target="_blank" rel="noopener"}
+English indie rock duo of Rhian Teasdale and Hester Chambers, known for the singles Chaise Longue and Wet Dream.
 
 **1 participation**
 

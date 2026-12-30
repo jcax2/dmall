@@ -1,6 +1,6 @@
 # Tiga
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Tiga_(musician)){: target="_blank" rel="noopener"}
+Canadian DJ and producer, founder of Turbo Recordings, frequent collaborator with Jesper Dahlbäck and remixer of Depeche Mode, LCD Soundsystem and The xx.
 
 **2 participations**
 

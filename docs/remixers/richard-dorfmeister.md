@@ -1,6 +1,6 @@
 # Richard Dorfmeister
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Richard_Dorfmeister){: target="_blank" rel="noopener"}
+Austrian producer, one half of Kruder & Dorfmeister and member of Tosca.
 
 **2 participations**
 

@@ -1,6 +1,6 @@
 # François Kevorkian
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Kevorkian){: target="_blank" rel="noopener"}
+French-American DJ/producer, remixer for Depeche Mode, Kraftwerk and U2, founder of Wave Music.
 
 **22 participations**
 

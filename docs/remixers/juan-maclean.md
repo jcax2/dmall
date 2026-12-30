@@ -1,8 +1,6 @@
 # Juan MacLean
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/The_Juan_MacLean){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](http://www.thejuanmaclean.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/thejuanmaclean/){: target="_blank" rel="noopener"}
+The Juan MacLean is the dance-punk and house project of John MacLean, formerly of Six Finger Satellite, with longtime vocalist Nancy Whang of LCD Soundsystem. A mainstay of DFA Records since 2002, their albums include Less Than Human (2005), The Future Will Come (2009) and In a Dream (2014).
 
 **2 participations**
 
@@ -14,5 +12,5 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/The_Juan_MacLean){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](http://www.thejuanmaclean.com/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/thejuanmaclean/){: target="_blank" rel="noopener"}
+- :fontawesome-solid-globe: [Official website](https://www.thejuanmaclean.com/){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/53081-The-Juan-MacLean){: target="_blank" rel="noopener"}

@@ -1,6 +1,6 @@
 # Morel
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Richard_Morel){: target="_blank" rel="noopener"}
+Morel is American singer-songwriter, DJ and producer Richard Morel, who also records as Pink Noise and founded Outsider Music. A longtime Deep Dish collaborator as co-producer and vocalist, he also plays in Blowoff with Bob Mould and released the albums Queen of the Highway (2002) and The Death of the Paperboy (2008).
 
 **4 participations**
 
@@ -14,3 +14,4 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Richard_Morel){: target="_blank" rel="noopener"}
+- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/22419-Richard-Morel){: target="_blank" rel="noopener"}

@@ -1,6 +1,6 @@
 # Douglas J. McCarthy
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Douglas_McCarthy){: target="_blank" rel="noopener"}
+English singer of Nitzer Ebb and Recoil collaborator who co-remixed Should Be Higher.
 
 **1 participation**
 

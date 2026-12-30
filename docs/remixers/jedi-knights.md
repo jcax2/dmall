@@ -1,6 +1,6 @@
 # Jedi Knights
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Jedi_Knights){: target="_blank" rel="noopener"}
+British electro duo Tom Middleton and Mark Pritchard, also of Global Communication.
 
 **1 participation**
 

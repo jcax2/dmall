@@ -1,6 +1,6 @@
 # Jon Marsh
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/The_Beloved){: target="_blank" rel="noopener"}
+English musician and DJ, founder and frontman of The Beloved, known for the singles The Sun Rising and Sweet Harmony.
 
 **2 participations**
 

@@ -1,6 +1,6 @@
 # Danny Tenaglia
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Danny_Tenaglia){: target="_blank" rel="noopener"}
+American DJ and producer known for house music and remixes for Madonna, Depeche Mode and others.
 
 **5 participations**
 

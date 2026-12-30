@@ -1,9 +1,6 @@
 # Bertrand Burgalat
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Bertrand_Burgalat){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](http://www.tricatel.com){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](http://www.discogs.com/artist/2276-Bertrand-Burgalat){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://bertrandburgalat1.bandcamp.com){: target="_blank" rel="noopener"}
+French producer/arranger, founder of Tricatel, collaborator with Air and April March.
 
 **2 participations**
 
@@ -15,6 +12,3 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Bertrand_Burgalat){: target="_blank" rel="noopener"}
-- :fontawesome-solid-globe: [Official website](http://www.tricatel.com){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](http://www.discogs.com/artist/2276-Bertrand-Burgalat){: target="_blank" rel="noopener"}
-- :fontawesome-brands-bandcamp: [Bandcamp](https://bertrandburgalat1.bandcamp.com){: target="_blank" rel="noopener"}

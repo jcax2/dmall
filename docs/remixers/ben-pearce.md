@@ -1,10 +1,6 @@
 # Ben Pearce
 
-- :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ben_Pearce){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/1524350-Ben-Pearce){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/benpearcedj/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/benpearcemusic){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://twitter.com/BenPearceDJ){: target="_blank" rel="noopener"}
+Ben Pearce is an English deep-house DJ and producer from Manchester who co-founded the Purp & Soul label and agency with Chris Farnworth. He is best known for the UK Top 10 single 'What I Might Do' (2013) and the Pomelo EP (2016).
 
 **1 participation**
 
@@ -15,7 +11,3 @@
 ## Links
 
 - :fontawesome-brands-wikipedia-w: [Wikipedia](https://en.wikipedia.org/wiki/Ben_Pearce){: target="_blank" rel="noopener"}
-- :fontawesome-solid-compact-disc: [Discogs](https://www.discogs.com/artist/1524350-Ben-Pearce){: target="_blank" rel="noopener"}
-- :fontawesome-brands-instagram: [Instagram](https://www.instagram.com/benpearcedj/){: target="_blank" rel="noopener"}
-- :fontawesome-brands-facebook: [Facebook](https://www.facebook.com/benpearcemusic){: target="_blank" rel="noopener"}
-- :fontawesome-brands-x-twitter: [X](https://twitter.com/BenPearceDJ){: target="_blank" rel="noopener"}
